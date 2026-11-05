@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Question / mark-scheme pairs</title>
+<style>
+*{box-sizing:border-box}body{font:15px system-ui;background:#edf1f5;color:#172536;margin:20px}h1{margin:12px 0}h2{font-size:19px}a{color:#1555a0}button,input,select{font:inherit;padding:7px;border:1px solid #aab7c4;border-radius:4px;max-width:100%}button{cursor:pointer;background:white}button:disabled{opacity:.55;cursor:default}label{display:grid;gap:4px}input[type=number]{width:90px}fieldset{border:0;padding:0;min-width:0}.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:20px}aside{position:sticky;top:12px;align-self:start;max-height:85vh;overflow:auto}#list button{display:block;width:100%;margin:5px 0;text-align:left}#list button.active{border:2px solid #1668be;background:#e4f0ff}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.panel{min-width:0;background:white;border:1px solid #ccd5df;padding:12px}.panel img{width:100%;display:block}#status{font-weight:600;min-height:24px}#issues{white-space:pre-wrap;padding:12px;background:#fff6e6}#note{width:min(650px,90vw)}pre{white-space:pre-wrap;overflow-wrap:anywhere}details{margin:12px 0}#stage{position:relative;max-width:1100px;line-height:0;touch-action:none;cursor:crosshair;user-select:none}#original{width:100%;display:block;pointer-events:none}#box{position:absolute;border:2px solid #0875e1;background:#0875e120;pointer-events:none}small{display:block;color:#465466}#source,#run{max-width:min(900px,90vw)}@media(max-width:950px){.layout,.pair{grid-template-columns:1fr}aside{position:static;max-height:210px}}
+</style>
+<a href="/">← PDF extractor</a> · <a id="questionReview">Question boundary review</a>
+<h1>Question / mark-scheme pairs</h1>
+<fieldset id="controls"><div class="toolbar"><label>Existing question-paper extraction<select id="run"></select></label><button id="openRun">Open paper</button></div>
+<div class="toolbar"><label>Mark-scheme PDF in data/input/<select id="source"></select></label><button id="extract">Extract mark scheme & propose pairs</button></div></fieldset>
+<p id="summary"></p><p><a id="manifest" target="_blank">JSON manifest</a></p>
+<details><summary>Document matching evidence and paper checks</summary><pre id="evidence"></pre></details>
+<p id="status" role="status" aria-live="polite">Loading…</p>
+<div class="layout"><aside><label><span><input id="flagged" type="checkbox"> Only flagged pairs</span></label><div id="list"></div></aside>
+<main><fieldset id="editor">
+<h2 id="title"></h2><div id="issues"></div>
+<div class="toolbar"><label>Proposed entry<select id="entry"></select></label><button id="assign">Correct assignment</button><button id="approve">Approve pair</button><button id="reopen">Reopen approval</button></div>
+<label>Verification note (required to override inconsistent identity/number)<input id="note" type="text" maxlength="2000"></label>
+<div class="pair"><section class="panel"><h2>Question</h2><div class="toolbar"><label>Question segment<select id="questionSegment"></select></label><span id="questionLinks"></span></div><img id="questionImage" alt="Question extraction"></section><section class="panel"><h2>Mark scheme</h2><div class="toolbar"><label>Scheme segment<select id="segments"></select></label><label>Format<select id="format"><option value="svg">SVG</option><option value="png">PNG</option></select></label></div><p id="schemeLinks"></p><img id="schemeImage" alt="Mark-scheme extraction"><p id="missing"></p></section></div>
+<details id="boundaryEditor"><summary>Correct mark-scheme boundaries / continuation segments</summary>
+<p>Compare the saved extract above with the original page below. Draw a replacement rectangle or edit its coordinates, then save. Use the new-region checkbox to add a continuation without replacing the current segment.</p>
+<div class="toolbar"><label>Entry question number<input id="entryNumber" type="number" min="1" max="999"></label><button id="save">Save & re-export this entry</button></div>
+<div class="toolbar"><label>Original scheme page<input id="page" type="number" min="1"></label><button id="showPage">Show page</button><button id="addSegment">Add rectangle as a segment</button><button id="removeSegment">Remove selected segment</button></div>
+<label><span><input id="newRegion" type="checkbox"> Draw a new segment without replacing the selected one</span></label>
+<div class="toolbar"><label>Left<input id="x0" type="number" step="0.1"></label><label>Top<input id="y0" type="number" step="0.1"></label><label>Right<input id="x1" type="number" step="0.1"></label><label>Bottom<input id="y1" type="number" step="0.1"></label><button id="apply">Apply coordinates</button></div>
+<div id="stage"><img id="original" alt="Original mark-scheme page"><div id="box" hidden></div></div>
+<p>A missed entry can be created from the current rectangle and assigned to this question. Existing entries and previous revisions remain available.</p>
+<button id="addEntry">Create entry from this rectangle</button>
+</details></fieldset></main></div>
+<script>
+const $=id=>document.getElementById(id);let run=new URLSearchParams(location.search).get('run'),manifest,markSource=null,currentId,draft=[],index=0,rect=null,info=null,displayedPage=null,dirty=false,busy=false,anchor=null,generation=0;
+const question=()=>manifest?.questions.find(q=>q.id===currentId), batch=()=>manifest?.mark_scheme;
+const entry=()=>batch()?.entries.find(e=>e.id===question()?.mark_scheme?.entry_id);
+function opt(parent,value,text){const o=document.createElement('option');o.value=value;o.textContent=text;parent.append(o);}
+function status(text){$('status').textContent=text;}
+function asset(path){return '/output/'+[manifest.run,path].join('/').split('/').map(encodeURIComponent).join('/');}
+async function api(url,options){const r=await fetch(url,options),data=await r.json();if(!r.ok)throw Error(data.error||'Request failed');return data;}
+function summary(){
+ $('questionReview').href='/review?run='+encodeURIComponent(run);$('manifest').href=asset('manifest.json');
+ const b=batch();$('summary').textContent=b?`${b.summary.total_questions} questions · ${b.summary.with_extracted_mark_schemes} with exports · ${b.summary.automatically_matched} automatically matched · ${b.summary.requiring_manual_review} flagged · ${b.summary.pending_approval} awaiting approval`:'Choose the matching mark-scheme PDF and extract it. Existing question files will be preserved.';
+ $('evidence').textContent=b?JSON.stringify({identity_check:b.identity_check,validation:b.validation,general_table_instructions:b.general_table_instructions},null,2):'No mark scheme imported.';
+ $('list').replaceChildren();for(const q of manifest.questions){const l=q.mark_scheme;if($('flagged').checked&&!l?.needs_review)continue;const b=document.createElement('button');b.textContent=`Q${q.number} · ${q.total_marks??'?'} marks${l?.verification_status?.startsWith('approved')?' ✓':l?.needs_review?' ⚑':''}`;b.className=currentId===q.id?'active':'';b.onclick=()=>{if(busy)return;if(dirty){status('Save your edits before switching pairs, or reload to discard drafts.');return;}selectQuestion(q.id);};$('list').append(b);}
+}
+function links(element,segment){element.replaceChildren();if(!segment?.files)return;for(const [label,key] of [['PDF','pdf'],['PNG / SVG','comparison']]){const a=document.createElement('a');a.href=asset(segment.files[key]);a.target='_blank';a.rel='noopener';a.textContent=label;element.append(a,' · ');}}
+function questionPreview(){const s=question()?.segments[Number($('questionSegment').value)];if(s?.files){$('questionImage').src=asset(s.files[$('format').value]);$('questionImage').hidden=false;}else{$('questionImage').hidden=true;}links($('questionLinks'),s);}
+function schemePreview(){const s=entry()?.segments[index];$('schemeImage').hidden=!s?.files;if(s?.files)$('schemeImage').src=asset(s.files[$('format').value]);else $('schemeImage').removeAttribute('src');links($('schemeLinks'),s);$('missing').textContent=s?.files?'Saved export. Boundary drafts take effect after saving.':'No exported entry assigned. Correct the assignment or create a region below.';}
+function segmentOptions(){$('segments').replaceChildren();draft.forEach((s,i)=>opt($('segments'),i,`${i+1}: page ${s.page}`));$('segments').value=index;}
+async function selectQuestion(id){
+ currentId=id;dirty=false;index=0;const q=question(),e=entry(),l=q?.mark_scheme;draft=e?e.segments.map(s=>({page:s.page,bbox:[...s.bbox]})):[];
+ $('title').textContent=q?`Question ${q.number}`:'No question records';$('issues').textContent=l?`Status: ${l.verification_status} · Match: ${l.match_method}\n${l.problems.join('\n')||'No automatic issues. Inspect the actual guidance before approving.'}${l.approval_invalidated?'\n'+l.approval_invalidated:''}`:'Extract a mark scheme to propose a match.';
+ $('note').value=l?.approval_note??'';$('entryNumber').value=e?.number??q?.number??1;
+ $('entry').replaceChildren();opt($('entry'),'','No entry');for(const item of batch()?.entries??[])opt($('entry'),item.id,`Entry ${item.number} · pages ${item.original_pages.join(', ')} · ${item.id.slice(-6)}`);$('entry').value=l?.entry_id??'';
+ for(const id of ['save','approve','reopen','removeSegment','addSegment'])$(id).disabled=!e;
+ for(const id of ['assign','addEntry'])$(id).disabled=!batch();
+ $('questionSegment').replaceChildren();q?.segments.forEach((s,i)=>opt($('questionSegment'),i,`${i+1}: page ${s.page}`));
+ segmentOptions();summary();questionPreview();schemePreview();rect=draft[0]?[...draft[0].bbox]:null;$('page').value=draft[0]?.page??1;
+ if(batch()&&$('boundaryEditor').open)await showPage();else{info=null;$('original').removeAttribute('src');$('box').hidden=true;}
+}
+function setDirty(){dirty=true;status('Unsaved mark-scheme boundary changes. Save this entry to regenerate its files.');}
+function drawBox(){if(!info||!rect){$('box').hidden=true;return;}const [a,b,c,d]=rect;Object.assign($('box').style,{left:`${a/info.width*100}%`,top:`${b/info.height*100}%`,width:`${(c-a)/info.width*100}%`,height:`${(d-b)/info.height*100}%`});$('box').hidden=false;['x0','y0','x1','y1'].forEach((id,i)=>$(id).value=Number(rect[i].toFixed(3)));}
+async function showPage(){
+ const version=++generation;info=null;displayedPage=null;anchor=null;$('original').removeAttribute('src');$('box').hidden=true;
+ if(markSource===null){status('Restore the imported mark-scheme PDF to data/input/ and restart to edit.');return;}
+ const page=Number($('page').value);try{const meta=await api(`/api/page?source=${markSource}&page=${page}`),img=new Image();img.src=`/api/preview?source=${markSource}&page=${page}`;await img.decode();if(version!==generation)return;info=meta;displayedPage=page;$('page').max=meta.pages;$('original').src=img.src;if(!rect||draft[index]?.page!==page)rect=[20,20,meta.width-20,meta.height-20];drawBox();}catch(error){status(error.message);}
+}
+function applyRect(){if(draft[index]&&!$('newRegion').checked&&draft[index].page===displayedPage){draft[index]={page:displayedPage,bbox:[...rect]};setDirty();}drawBox();}
+function point(e){const b=$('original').getBoundingClientRect();return [Math.max(0,Math.min(info.width,(e.clientX-b.left)/b.width*info.width)),Math.max(0,Math.min(info.height,(e.clientY-b.top)/b.height*info.height))];}
+function drag(e){if(!anchor||!info)return;const p=point(e);rect=[Math.min(anchor[0],p[0]),Math.min(anchor[1],p[1]),Math.max(anchor[0],p[0]),Math.max(anchor[1],p[1])];drawBox();}
+$('stage').onpointerdown=e=>{if(!info||busy||e.button!==0)return;e.preventDefault();anchor=point(e);$('stage').setPointerCapture(e.pointerId);};$('stage').onpointermove=drag;$('stage').onpointerup=e=>{if(!anchor)return;drag(e);anchor=null;applyRect();};$('stage').onpointercancel=()=>anchor=null;
+$('showPage').onclick=showPage;$('boundaryEditor').ontoggle=()=>{if($('boundaryEditor').open&&!info&&batch())showPage();};
+$('apply').onclick=()=>{if(!info)return;rect=['x0','y0','x1','y1'].map(id=>Number($(id).value));applyRect();};
+$('segments').onchange=async()=>{index=Number($('segments').value);rect=[...draft[index].bbox];$('page').value=draft[index].page;schemePreview();if($('boundaryEditor').open)await showPage();};
+$('questionSegment').onchange=questionPreview;$('format').onchange=()=>{questionPreview();schemePreview();};$('entryNumber').onchange=setDirty;$('flagged').onchange=summary;
+$('addSegment').onclick=()=>{if(!info||!rect)return;draft.push({page:displayedPage,bbox:[...rect]});index=draft.length-1;segmentOptions();schemePreview();setDirty();};
+$('removeSegment').onclick=()=>{if(draft.length<2){status('Keep one segment, or unassign the entry using Correct assignment.');return;}draft.splice(index,1);index=Math.max(0,index-1);segmentOptions();schemePreview();rect=[...draft[index].bbox];$('page').value=draft[index].page;showPage();setDirty();};
+async function edit(action,extra={}){
+ if(dirty&&action!=='save'){status('Save boundary edits first. Enable the new-region checkbox when creating a separate entry.');return;}if(markSource===null){status('Imported source PDF is unavailable.');return;}
+ busy=true;$('editor').disabled=true;$('controls').disabled=true;status('Saving pair / exporting affected entry…');
+ try{const result=await api('/api/mark-scheme/edit',{method:'POST',headers:{'Content-Type':'application/json','X-Local-Token':'__TOKEN__'},body:JSON.stringify({source:markSource,run,revision:manifest.revision,id:currentId,action,...extra})});manifest=result.manifest;await selectQuestion(currentId);status('Saved. Question files and unrelated entry exports are unchanged.');}catch(error){status(error.message);}finally{busy=false;$('editor').disabled=false;$('controls').disabled=false;}
+}
+$('save').onclick=()=>edit('save',{number:Number($('entryNumber').value),segments:draft});$('assign').onclick=()=>edit('assign',{entry_id:$('entry').value||null});$('approve').onclick=()=>edit('approve',{note:$('note').value});$('reopen').onclick=()=>edit('reopen');$('addEntry').onclick=()=>{if(info&&rect)edit('add',{number:Number($('entryNumber').value),segments:[{page:displayedPage,bbox:rect}]});};
+async function loadRun(){if(dirty){status('Save edits or reload before changing papers.');return;}run=$('run').value;if(!run){status('Extract a question paper first from the start page.');return;}try{const data=await api('/api/run?run='+encodeURIComponent(run));manifest=data.manifest;markSource=data.mark_source;if(markSource!==null)$('source').value=markSource;history.replaceState(null,'','/pairs?run='+encodeURIComponent(run));await selectQuestion(manifest.questions[0]?.id);status('Ready. Automatic matching is a proposal; approval requires visual review.');}catch(error){status(error.message);}}
+$('openRun').onclick=loadRun;
+$('extract').onclick=async()=>{if(!manifest||dirty){status('Open a question paper and save drafts first.');return;}busy=true;$('controls').disabled=true;$('editor').disabled=true;status('Detecting tables, exporting entries and verifying document identity locally…');try{const result=await api('/api/mark-scheme/extract',{method:'POST',headers:{'Content-Type':'application/json','X-Local-Token':'__TOKEN__'},body:JSON.stringify({source:Number($('source').value),run,revision:manifest.revision})});manifest=result.manifest;markSource=result.mark_source;await selectQuestion(manifest.questions[0]?.id);status('Extraction complete. Inspect proposed pairs and approve them individually.');}catch(error){status(error.message);}finally{busy=false;$('controls').disabled=false;$('editor').disabled=false;}};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+(async()=>{try{const [runs,sources]=await Promise.all([api('/api/papers'),api('/api/sources')]);for(const r of runs)opt($('run'),r.run,`${r.source_label} — ${r.created_at}`);for(const s of sources)opt($('source'),s.id,s.name);const likely=sources.find(s=>/_MS\.pdf$/i.test(s.name));if(likely)$('source').value=likely.id;if(run)$('run').value=run;await loadRun();}catch(error){status(error.message);}})();
+</script></html>

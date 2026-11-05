@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local PDF region extractor</title>
+<style>
+body{font:16px system-ui;margin:24px;background:#edf1f5;color:#172536}h1{margin-bottom:8px}.controls{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:20px 0}label{display:grid;gap:6px}select,input,button{font:inherit;padding:8px}select{max-width:min(650px,90vw)}input{width:85px}button{cursor:pointer}button:disabled{cursor:default}#stage{position:relative;width:fit-content;max-width:100%;touch-action:none;user-select:none;background:white;line-height:0}#preview{display:block;max-width:100%;height:auto;pointer-events:none}#selection{position:absolute;box-sizing:border-box;border:2px solid #0875e1;background:#0875e126;pointer-events:none}#status{min-height:24px}a{color:#164f9e}#result{white-space:pre-wrap;line-height:1.5}#stage.ready{cursor:crosshair}
+</style>
+<h1>PDF region extractor</h1>
+<p><a href="/pairs">Extract and review question / mark-scheme pairs →</a></p>
+<p>All processing stays on this computer. Choose a page, then drag a rectangle around a question or diagram.</p>
+<div class="controls">
+<label>PDF (including ZIP entries)<select id="source"></select></label>
+<label>Page<input id="page" type="number" min="1" value="1"></label>
+<button id="load">Load page</button><span id="pages"></span>
+<label>PNG DPI<input id="dpi" type="number" min="72" max="600" value="300"></label>
+<button id="export" disabled>Export selection</button>
+<button id="extractAll">Extract All Questions</button>
+<button id="resume">Review previous extraction</button>
+</div>
+<p id="status" role="status" aria-live="polite">Loading input list…</p>
+<div id="result"></div>
+<div id="stage"><img id="preview" alt="PDF page preview"><div id="selection" hidden></div></div>
+<script>
+const $ = id => document.getElementById(id);
+let dimensions, selected, anchor, activePage, activeSource, generation = 0;
+async function api(url, options) {
+  const response = await fetch(url, options); const data = await response.json();
+  if (!response.ok) throw new Error(data.error || 'Request failed'); return data;
+}
+function clearSelection() { selected = null; anchor = null; $('selection').hidden = true; $('export').disabled = true; }
+async function loadPage() {
+  const current = ++generation;
+  clearSelection(); dimensions = null; $('stage').classList.remove('ready'); $('preview').removeAttribute('src');
+  $('result').replaceChildren(); $('status').textContent = 'Rendering page…';
+  const source = $('source').value, page = Number($('page').value);
+  try {
+    const query = new URLSearchParams({source, page});
+    const metadata = await api('/api/page?' + query);
+    if (current !== generation) return;
+    const img = new Image(); img.src = '/api/preview?' + query;
+    await img.decode();
+    if (current !== generation) return;
+    $('preview').src = img.src; dimensions = metadata; activePage = page; activeSource = source;
+    $('pages').textContent = `of ${metadata.pages}`; $('page').max = metadata.pages;
+    $('stage').classList.add('ready'); $('status').textContent = 'Drag a rectangle on the page. Draw again to replace it.';
+  } catch (error) { if (current === generation) $('status').textContent = error.message; }
+}
+function point(event) {
+  const bounds = $('preview').getBoundingClientRect();
+  return [Math.max(0,Math.min(1,(event.clientX-bounds.left)/bounds.width)), Math.max(0,Math.min(1,(event.clientY-bounds.top)/bounds.height))];
+}
+function draw(event) {
+  if (!anchor) return;
+  const p = point(event); selected = [Math.min(anchor[0],p[0]),Math.min(anchor[1],p[1]),Math.max(anchor[0],p[0]),Math.max(anchor[1],p[1])];
+  const [x0,y0,x1,y1] = selected;
+  Object.assign($('selection').style,{left:`${x0*100}%`,top:`${y0*100}%`,width:`${(x1-x0)*100}%`,height:`${(y1-y0)*100}%`});
+  $('selection').hidden = false;
+}
+$('stage').addEventListener('pointerdown', event => {
+  if (!dimensions || event.button !== 0) return;
+  event.preventDefault(); clearSelection(); anchor = point(event); $('stage').setPointerCapture(event.pointerId); draw(event);
+});
+$('stage').addEventListener('pointermove', draw);
+$('stage').addEventListener('pointerup', event => {
+  if (!anchor) return; draw(event); anchor = null;
+  const w = (selected[2]-selected[0])*dimensions.width, h = (selected[3]-selected[1])*dimensions.height;
+  $('export').disabled = w < 1 || h < 1;
+  $('status').textContent = `Selection: ${w.toFixed(1)} × ${h.toFixed(1)} PDF points. ${w < 1 || h < 1 ? 'Draw a larger rectangle.' : 'Ready to export.'}`;
+});
+$('stage').addEventListener('pointercancel', clearSelection);
+$('extractAll').onclick = async () => {
+  if (!$('source').value) return;
+  const source = Number($('source').value);
+  $('extractAll').disabled = true;
+  $('status').textContent = 'Detecting and exporting all questions locally. A full paper can take a minute; keep this tab open…';
+  try {
+    const data = await api('/api/extract-all', {method:'POST', headers:{'Content-Type':'application/json','X-Local-Token':'__TOKEN__'},body:JSON.stringify({source,dpi:Number($('dpi').value)})});
+    location.href = '/review?run=' + encodeURIComponent(data.manifest.run);
+  } catch (error) { $('status').textContent = error.message; }
+  finally { $('extractAll').disabled = false; }
+};
+$('resume').onclick = async () => {
+  try {
+    const runs = await api('/api/runs?source=' + $('source').value);
+    if (!runs.length) { $('status').textContent = 'No previous extraction for this PDF.'; return; }
+    $('result').replaceChildren();
+    for (const run of runs) {
+      const link = document.createElement('a'); link.href = '/review?run=' + encodeURIComponent(run.run);
+      link.textContent = run.created_at + ' — ' + run.summary.current_questions + ' questions';
+      $('result').append(link, document.createElement('br'));
+    }
+  } catch(error) { $('status').textContent = error.message; }
+};
+$('load').onclick = loadPage;
+$('source').onchange = () => { $('page').value = 1; loadPage(); };
+$('page').onchange = loadPage;
+$('export').onclick = async () => {
+  if (!selected || !dimensions) return;
+  const request = {source:activeSource, page:activePage, dpi:Number($('dpi').value), rect:selected.map((v,i)=>v*(i%2 ? dimensions.height : dimensions.width))};
+  $('export').disabled = true; $('load').disabled = true; $('source').disabled = true; $('page').disabled = true;
+  $('status').textContent = 'Exporting PDF, PNG and SVG…';
+  try {
+    const data = await api('/api/export',{method:'POST',headers:{'Content-Type':'application/json','X-Local-Token':'__TOKEN__'},body:JSON.stringify(request)});
+    const a = data.analysis;
+    $('result').textContent = `Vector paths: ${a.contains_vector_paths ? 'yes' : 'no'} (${a.vector_path_count}) · Raster images: ${a.contains_raster_images ? 'yes' : 'no'} (${a.raster_image_count}) · Text: ${a.contains_text ? 'yes' : 'no'} (${a.text_span_count} spans)\nSaved to ${data.folder}\n`;
+    const link = document.createElement('a'); link.href = data.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'Open PNG / SVG comparison'; $('result').append(link);
+    $('status').textContent = 'Export complete. Counts use object bounding boxes; see the report for limitations.';
+  } catch (error) { $('status').textContent = error.message; }
+  finally { $('export').disabled = !selected; $('load').disabled = false; $('source').disabled = false; $('page').disabled = false; }
+};
+(async () => {
+  try {
+    const list = await api('/api/sources');
+    for (const source of list) { const option = document.createElement('option'); option.value = source.id; option.textContent = source.name; $('source').append(option); }
+    if (list.length) await loadPage();
+    else { $('status').textContent = 'No PDFs found. Add PDF or ZIP files to data/input/ and restart the tool.'; $('load').disabled = true; }
+  } catch (error) { $('status').textContent = error.message; }
+})();
+</script>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review extracted questions</title>
+<style>
+*{box-sizing:border-box}body{font:15px system-ui;margin:20px;color:#172536;background:#edf1f5}a{color:#1555a0}h1{margin:10px 0}h2{font-size:19px}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px}aside{max-height:85vh;overflow:auto;position:sticky;top:12px;align-self:start}button,input,select{font:inherit;padding:7px;border:1px solid #aab7c4;border-radius:4px}button{cursor:pointer;background:#fff}button:disabled{opacity:.5;cursor:wait}input[type=number]{width:90px}#questions button{display:block;width:100%;text-align:left;margin:5px 0}#questions button.active{border:2px solid #1668be;background:#e4f0ff}.flag{color:#8b3e00}fieldset{border:0;padding:0;min-width:0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}label{display:grid;gap:4px}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.panel{min-width:0;background:white;padding:12px;border:1px solid #ccd5df}#stage{position:relative;line-height:0;touch-action:none;user-select:none;cursor:crosshair}#original{width:100%;display:block;pointer-events:none}#box{position:absolute;border:2px solid #0875e1;background:#0875e120;pointer-events:none}.warning-box{position:absolute;border:1px dashed #c43a1b;background:#ff6e0020;pointer-events:none}#crop{width:100%;display:block}pre{white-space:pre-wrap;overflow-wrap:anywhere}#status{min-height:24px;font-weight:600}#problems{white-space:pre-wrap;background:#fff6e6;padding:10px}details{margin:12px 0}#instructions{white-space:pre-wrap}small{display:block;color:#465466}@media(max-width:950px){.layout{grid-template-columns:1fr}aside{position:static;max-height:220px}.comparison{grid-template-columns:1fr}} 
+</style>
+<a href="/">← Manual extraction / choose another paper</a>
+<p><a id="pairsLink">Extract / review paired mark schemes →</a></p>
+<h1>Review extracted questions</h1><p id="paper"></p><p id="summary"></p>
+<p><a id="manifest" target="_blank">Open JSON manifest</a></p>
+<details><summary>Paper checks and shared instructions</summary><pre id="validation"></pre><p id="instructions"></p></details>
+<p id="status" role="status" aria-live="polite">Loading extraction…</p>
+<div class="layout"><aside><label><span><input id="flagged" type="checkbox"> Only needs review</span></label><div id="questions"></div></aside>
+<main><fieldset id="editor">
+<div class="toolbar"><label>Question number<input id="number" type="number" min="1" max="999"></label><label>Segment<select id="segments"></select></label><button id="save">Save & re-export this question</button><button id="reviewed">Mark visually reviewed</button></div>
+<div id="problems"></div>
+<p>Drag a rectangle on the original page to replace the selected segment. Coordinates are PDF points. Blue is the draft crop; dashed orange boxes indicate possibly excluded content. Save to regenerate only this question.</p>
+<div class="toolbar"><label>Original page<input id="page" type="number" min="1"></label><button id="loadPage">Show page</button><button id="addSegment">Add this rectangle as another segment</button><button id="removeSegment">Remove selected segment</button></div>
+<label><span><input id="newRegion" type="checkbox"> Draw a new segment/question without changing the selected segment</span></label>
+<div class="toolbar" id="coordinates"><label>Left<input id="x0" type="number" step="0.1"></label><label>Top<input id="y0" type="number" step="0.1"></label><label>Right<input id="x1" type="number" step="0.1"></label><label>Bottom<input id="y1" type="number" step="0.1"></label><button id="apply">Apply coordinates</button></div>
+<div class="comparison"><section class="panel"><h2>Original page</h2><div id="stage"><img id="original" alt="Original PDF page"><div id="warnings"></div><div id="box" hidden></div></div></section><section class="panel"><h2>Saved extraction</h2><div class="toolbar"><label>Preview format<select id="format"><option value="svg">SVG</option><option value="png">PNG</option></select></label><span id="links"></span></div><p id="previewNote"></p><img id="crop" alt="Saved question segment"></section></div>
+<details open><summary>Fix grouping or add a missing question</summary>
+<p>Save boundary edits before merging or splitting. These actions preserve previous manifest revisions and regenerate only affected questions. Question numbers are not automatically renumbered.</p>
+<div class="toolbar"><label>Merge into this question from<select id="mergeTarget"></select></label><button id="merge">Merge segments</button></div>
+<div class="toolbar"><label>New question number<input id="newNumber" type="number" min="1" max="999"></label><label>Split Y (optional)<input id="splitY" type="number" step="0.1" placeholder="point"></label><button id="split">Split question</button></div>
+<small>With Split Y: divide the selected segment horizontally and move its lower half plus later segments to the new question. Without Split Y: move the selected segment and later ones to the new question.</small>
+<div class="toolbar"><label>Missing question number<input id="addNumber" type="number" min="1" max="999"></label><button id="addQuestion">Create question from current rectangle</button></div>
+</details>
+</fieldset></main></div>
+<script>
+const $=id=>document.getElementById(id), run=new URLSearchParams(location.search).get('run');
+let manifest, source, currentId, draft=[], index=0, rect=null, pageInfo=null, displayedPage=null, anchor=null, dirty=false, generation=0, busy=false;
+const question=()=>manifest.questions.find(q=>q.id===currentId);
+function asset(path){return '/output/'+manifest.run.split('/').map(encodeURIComponent).join('/')+'/'+path.split('/').map(encodeURIComponent).join('/');}
+async function api(url,options){const r=await fetch(url,options),data=await r.json();if(!r.ok)throw new Error(data.error||'Request failed');return data;}
+function status(text){$('status').textContent=text;}
+function option(parent,value,text){const o=document.createElement('option');o.value=value;o.textContent=text;parent.append(o);}
+function setDirty(){dirty=true;status('Unsaved boundary changes. Save & re-export to update the files.');}
+function summary(){
+ $('pairsLink').href='/pairs?run='+encodeURIComponent(manifest.run);
+ $('paper').textContent=manifest.source_label;
+ const s=manifest.summary;$('summary').textContent=`${s.detected} initially detected · ${s.current_questions} current questions · ${s.successfully_extracted} exported · ${s.flagged_for_review} need review · ${s.multi_page_questions} span pages`;
+ $('manifest').href=asset('manifest.json');
+ $('validation').textContent=manifest.validation.problems.length?manifest.validation.problems.join('\n'):'No automatic paper-level issues found. This does not establish visual accuracy.';
+ $('instructions').textContent='Shared paper instructions:\n'+manifest.shared_instructions.join('\n');
+ $('questions').replaceChildren();
+ for(const q of manifest.questions){
+  if($('flagged').checked&&!q.needs_review)continue;
+  const b=document.createElement('button');b.textContent=`Q${q.number} · ${q.total_marks??'?'} marks · p${q.original_pages.join(', ')}${q.needs_review?' ⚑':q.reviewed?' ✓':''}`;
+  b.className=q.id===currentId?'active':'';b.onclick=()=>{if(busy)return;if(dirty){status('Save your edits before switching questions, or reload to discard them.');return;}selectQuestion(q.id);};$('questions').append(b);
+ }
+}
+function segmentOptions(){
+ $('segments').replaceChildren();draft.forEach((s,i)=>option($('segments'),i,`${i+1}: page ${s.page}`));$('segments').value=index;
+}
+async function selectQuestion(id){
+ currentId=id;index=0;dirty=false;const q=question();draft=q?q.segments.map(s=>({page:s.page,bbox:[...s.bbox]})):[];
+ $('number').value=q?.number??1;$('newNumber').value=(q?.number??0)+1;$('addNumber').value=Math.max(0,...manifest.questions.map(q=>q.number))+1;
+ $('problems').textContent=q?`Confidence: ${q.confidence} (heuristic). ${q.reviewed?'Marked visually reviewed.':''}\n${q.problems.join('\n')||'No automatic issues; inspect before accepting.'}`:'No questions found. Load a page, draw a rectangle, then create a question.';
+ $('reviewed').textContent=q?.reviewed?'Reopen review':'Mark visually reviewed';
+ $('mergeTarget').replaceChildren();for(const other of manifest.questions)if(other.id!==id)option($('mergeTarget'),other.id,`Q${other.number}`);
+ for(const name of ['save','reviewed','split','merge','removeSegment','addSegment'])$(name).disabled=!q;
+ segmentOptions();summary();await selectSegment();
+}
+async function selectSegment(){
+ const s=draft[index];$('page').value=s?.page??1;rect=s?[...s.bbox]:null;await showPage();savedPreview();
+}
+function savedPreview(){
+ const s=question()?.segments[index];$('links').replaceChildren();
+ if(s?.files){$('crop').src=asset(s.files[$('format').value]);$('crop').hidden=false;
+  for(const [label,key] of [['PDF','pdf'],['PNG / SVG comparison','comparison']]){const a=document.createElement('a');a.href=asset(s.files[key]);a.target='_blank';a.rel='noopener';a.textContent=label;$('links').append(a,' · ');}
+ }else{$('crop').removeAttribute('src');$('crop').hidden=true;}
+ $('previewNote').textContent='This is the last saved export. Draft boundary changes appear on the original until saved.';
+}
+function drawBox(){
+ if(!pageInfo||!rect){$('box').hidden=true;return;}
+ const [x0,y0,x1,y1]=rect;
+ Object.assign($('box').style,{left:`${100*x0/pageInfo.width}%`,top:`${100*y0/pageInfo.height}%`,width:`${100*(x1-x0)/pageInfo.width}%`,height:`${100*(y1-y0)/pageInfo.height}%`});$('box').hidden=false;
+ ['x0','y0','x1','y1'].forEach((id,i)=>$(id).value=Number(rect[i].toFixed(3)));
+}
+async function showPage(){
+ const version=++generation;pageInfo=null;displayedPage=null;anchor=null;$('original').removeAttribute('src');$('box').hidden=true;$('warnings').replaceChildren();
+ if(source===null){status('Source PDF is unavailable. Restore it to data/input/ and restart to edit. Saved previews remain available.');return;}
+ const page=Number($('page').value);
+ try{
+  const info=await api(`/api/page?source=${source}&page=${page}`),img=new Image();img.src=`/api/preview?source=${source}&page=${page}`;await img.decode();
+  if(version!==generation)return;pageInfo=info;displayedPage=page;$('original').src=img.src;$('page').max=info.pages;
+  if(!rect||draft[index]?.page!==page)rect=[...manifest.pages[page-1].body];drawBox();
+  for(const warning of manifest.validation.uncovered_content.filter(w=>w.page===page)){
+   const el=document.createElement('div'),b=warning.bbox;el.className='warning-box';Object.assign(el.style,{left:`${b[0]/info.width*100}%`,top:`${b[1]/info.height*100}%`,width:`${(b[2]-b[0])/info.width*100}%`,height:`${(b[3]-b[1])/info.height*100}%`});$('warnings').append(el);
+  }
+ }catch(error){status(error.message);}
+}
+function applyRect(){if(draft[index]&&!$('newRegion').checked&&draft[index].page===displayedPage){draft[index]={page:displayedPage,bbox:[...rect]};segmentOptions();setDirty();}drawBox();}
+function point(e){const b=$('original').getBoundingClientRect();return [Math.max(0,Math.min(pageInfo.width,(e.clientX-b.left)/b.width*pageInfo.width)),Math.max(0,Math.min(pageInfo.height,(e.clientY-b.top)/b.height*pageInfo.height))];}
+function drag(e){if(!anchor||!pageInfo)return;const p=point(e);rect=[Math.min(p[0],anchor[0]),Math.min(p[1],anchor[1]),Math.max(p[0],anchor[0]),Math.max(p[1],anchor[1])];drawBox();}
+$('stage').onpointerdown=e=>{if(!pageInfo||busy||e.button!==0)return;e.preventDefault();anchor=point(e);$('stage').setPointerCapture(e.pointerId);};
+$('stage').onpointermove=drag;$('stage').onpointerup=e=>{if(!anchor)return;drag(e);anchor=null;applyRect();};$('stage').onpointercancel=()=>anchor=null;
+$('loadPage').onclick=showPage;
+$('apply').onclick=()=>{if(!pageInfo)return;rect=['x0','y0','x1','y1'].map(id=>Number($(id).value));applyRect();};
+$('segments').onchange=()=>{index=Number($('segments').value);selectSegment();};$('format').onchange=savedPreview;$('flagged').onchange=summary;$('number').onchange=setDirty;
+$('addSegment').onclick=()=>{if(!pageInfo||!rect)return;draft.push({page:displayedPage,bbox:[...rect]});index=draft.length-1;segmentOptions();setDirty();savedPreview();};
+$('removeSegment').onclick=()=>{if(draft.length<2){status('Keep at least one segment. Merge a false detection into another question to remove its separate entry.');return;}draft.splice(index,1);index=Math.max(0,index-1);segmentOptions();setDirty();selectSegment();};
+async function edit(action,extra={}){
+ if(source===null){status('Restore the source PDF before editing.');return;}
+ if(dirty&&action!=='save'){status('Save boundary edits first. To draw a missing question without editing this one, enable the new-region checkbox.');return;}
+ busy=true;$('editor').disabled=true;status('Saving and exporting affected questions…');
+ try{
+  const result=await api('/api/edit',{method:'POST',headers:{'Content-Type':'application/json','X-Local-Token':'__TOKEN__'},body:JSON.stringify({source,run,revision:manifest.revision,id:currentId,action,...extra})});
+  manifest=result.manifest;dirty=false;await selectQuestion(currentId??manifest.questions[0]?.id);status('Saved. Only affected questions were re-exported.');
+ }catch(error){status(error.message);}finally{busy=false;$('editor').disabled=false;}
+}
+$('save').onclick=()=>edit('save',{number:Number($('number').value),segments:draft});
+$('reviewed').onclick=()=>edit('review',{reviewed:!question()?.reviewed});
+$('merge').onclick=()=>edit('merge',{other_id:$('mergeTarget').value});
+$('split').onclick=()=>edit('split',{number:Number($('newNumber').value),segment_index:index,y:$('splitY').value===''?null:Number($('splitY').value)});
+$('addQuestion').onclick=()=>{if(!pageInfo||!rect)return;edit('add',{number:Number($('addNumber').value),segments:[{page:displayedPage,bbox:rect}]});};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+(async()=>{try{const data=await api('/api/run?run='+encodeURIComponent(run));manifest=data.manifest;source=data.source;await selectQuestion(manifest.questions[0]?.id);if(source!==null)status('Ready to review. Automatic checks do not replace visual inspection.');}catch(error){status(error.message);$('editor').disabled=true;}})();
+</script></html>

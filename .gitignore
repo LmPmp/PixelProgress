@@ -39,3 +39,17 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Edexcel PDFs and extracted files
+/data/input/
+/data/output/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
