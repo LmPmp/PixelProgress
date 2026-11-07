@@ -73,6 +73,18 @@ In the review page:
 
 Save pending boundary edits before switching questions, merging, splitting, adding a different question or marking reviewed. Reload the review page to discard unsaved drafts. Edits from stale tabs are rejected: reload to obtain the latest revision. Changing the source PDF invalidates editing that run; extract it again instead. The source file must remain available in `data/input/` for original-page previews and corrections.
 
+### Review topic classifications
+
+With the local server running, open **http://127.0.0.1:8765/classifications** or choose **Review topic classifications** from the extractor and pair-review pages. The page loads the classifications in `data/classifications/2023-jan-1h.json`, the approved January 2023 Paper 1H question/mark-scheme assets, and the existing taxonomy. The browser receives the 39 topic labels only; it does not use skill-level taxonomy entries.
+
+Select a question in the left list. Its question SVG and corresponding mark-scheme SVG appear side by side; use the segment selectors and PDF links for multi-page entries. Edit the primary topic, secondary topic checkboxes, difficulty and justification, then choose **Save changes**. Saving always sets the record back to pending. Choose **Approve classification** as a separate action after saving. The progress counter updates as approvals are saved, and approval advances to the next pending question. Changes are written atomically to the classification JSON; no database or external service is used.
+
+The reviewer validates topic IDs against `data/taxonomy/4ma1.json` and refuses invalid IDs, duplicate secondary topics, primary/secondary duplication and ratings outside 1–5. To verify persistence and edit/approval behavior, run:
+
+```sh
+.venv/bin/python -m unittest discover -s scripts/pdf_processing -p 'test_classification_review.py' -v
+```
+
 ### Detection approach
 
 `detection.py` combines several independent cues:

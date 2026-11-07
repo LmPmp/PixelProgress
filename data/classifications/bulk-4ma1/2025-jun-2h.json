@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy": "data/taxonomy/4ma1.json",
+  "source_manifest": "data/output/papers/4MA1_2025_June_2H_QP-73abf37749/20261106T231355-4b9e47/manifest.json",
+  "series": "June",
+  "year": 2025,
+  "paper_code": "4MA1",
+  "variant": "2H",
+  "classifications": [
+    {
+      "question_id": "73abf37749e4-q18-ef37e3",
+      "primary_topic_id": "topic-1-4",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    }
+  ]
+}

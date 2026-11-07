@@ -49,6 +49,34 @@ __pycache__/
 /data/input/
 /data/output/
 
+# Copyrighted exam materials are retained locally and regenerated from source PDFs.
+*.pdf
+*.zip
+/data/taxonomy/*.pdf
+/data/website/*.png
+/public/question-bank/assets/
+/public/question-bank/compact/
+/public/question-bank/.generated-by-4ma1-importer
+
+# Python environments, test caches, and local credentials
+/venv/
+**/venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sqlite3
+*.db
+*.key
+*.p12
+credentials*.json
+service-account*.json
+
+# Local scratch/test artifacts
+/codex-test.txt
+/*bodyChildren:*
+
 # Environment variables
 .env
 .env.local

@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy": "data/taxonomy/4ma1.json",
+  "source_manifest": "data/output/papers/Edexcel_iGCSE-Mathematics-A_paper-1H1_2023-Jan_QP-9745c82734/20261105T202356-ce6a22/manifest.json",
+  "classifications": [
+    {
+      "question_id": "9745c82734c2-q01-10522a",
+      "primary_topic_id": "topic-6-2",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "justification": "The task estimates a mean from grouped frequency intervals using class midpoints and frequencies; the mark scheme confirms the weighted-mean method.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q02-94fae1",
+      "primary_topic_id": "topic-2-4",
+      "secondary_topic_ids": [
+        "topic-2-2"
+      ],
+      "difficulty": 2,
+      "justification": "Solving the equation requires expanding a bracket, collecting terms and isolating the unknown; the final assessed outcome is a linear equation solution.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q03-14d87d",
+      "primary_topic_id": "topic-4-5",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "justification": "The candidate constructs the perpendicular bisector of a given segment using ruler and compasses; the mark scheme awards construction arcs and the bisector.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q04-cd07b8",
+      "primary_topic_id": "topic-4-2",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "justification": "The unknown interior angle is found from the interior-angle sum of a pentagon, with the right angle and four given angles.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q05-ee913c",
+      "primary_topic_id": "topic-1-7",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "justification": "Two linked ratios are combined into a three-part ratio and used to share a total quantity.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q06-39f5d4",
+      "primary_topic_id": "topic-1-6",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "Part (a) calculates a percentage increase relative to a starting amount; part (b) reverses a 15% depreciation to recover the original value.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q07-79f682",
+      "primary_topic_id": "topic-6-3",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "The probabilities in a mutually exclusive table determine an unknown probability ratio, which is converted to a count using the known group frequency.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q08-eda17f",
+      "primary_topic_id": "topic-4-8",
+      "secondary_topic_ids": [
+        "topic-4-9"
+      ],
+      "difficulty": 3,
+      "justification": "The right-triangle trigonometric ratio determines the diameter from a side and angle, then semicircle perimeter uses the diameter and half-circumference.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q09-0f5a41",
+      "primary_topic_id": "topic-1-9",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "justification": "Both parts convert or calculate with powers of ten and express a result in standard form.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q10-5befcf",
+      "primary_topic_id": "topic-2-8",
+      "secondary_topic_ids": [
+        "topic-2-2"
+      ],
+      "difficulty": 3,
+      "justification": "Parts (b) and (c) read and solve linear inequalities, while part (a) factorises a quadratic expression.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q11-fb4d34",
+      "primary_topic_id": "topic-2-8",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "The shaded Cartesian region and its three boundary lines are used to state the corresponding inequalities, including their directions.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q12-bd79e0",
+      "primary_topic_id": "topic-1-4",
+      "secondary_topic_ids": [],
+      "difficulty": 2,
+      "justification": "The two parts use laws of indices to determine an unknown exponent, including a quotient of negative powers.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q13-314919",
+      "primary_topic_id": "topic-2-2",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "The expression combines expansion of a squared binomial with multiplication by a monomial and simplification.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q14-5fb65c",
+      "primary_topic_id": "topic-3-3",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "The question asks for values and a plotted curve for a specified non-linear function over a domain; the supplied grid is part of the graph task.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q15-ac1abe",
+      "primary_topic_id": "topic-6-3",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "A two-stage probability tree models drawing without replacement; the later parts calculate same-type and mixed-type outcomes.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q16-25d5ed",
+      "primary_topic_id": "topic-4-8",
+      "secondary_topic_ids": [
+        "topic-4-1"
+      ],
+      "difficulty": 4,
+      "justification": "The mark scheme uses the sine rule, straight-line/vertically-opposite angle facts, then the cosine rule to find a side in the second triangle.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q17-97b44b",
+      "primary_topic_id": "topic-2-5",
+      "secondary_topic_ids": [],
+      "difficulty": 3,
+      "justification": "The question states inverse proportion and uses a known pair to determine the constant before expressing y in terms of x and c.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q18-9fc471",
+      "primary_topic_id": "topic-3-2",
+      "secondary_topic_ids": [],
+      "difficulty": 4,
+      "justification": "The parts require an inverse function, evaluation of a function, and composition of two functions using the specified notation.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q19-c0aaf0",
+      "primary_topic_id": "topic-1-8",
+      "secondary_topic_ids": [],
+      "difficulty": 4,
+      "justification": "The acceleration formula is evaluated using upper and lower bounds for rounded measurements, then the result is rounded only when both bounds support it.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q20-f57513",
+      "primary_topic_id": "topic-3-4",
+      "secondary_topic_ids": [
+        "topic-4-10"
+      ],
+      "difficulty": 5,
+      "justification": "The cylinder volume is expressed in one variable and differentiated to find and evaluate a maximum; cylinder volume is the geometric model.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q21-94180d",
+      "primary_topic_id": "topic-4-9",
+      "secondary_topic_ids": [
+        "topic-4-4",
+        "topic-4-10"
+      ],
+      "difficulty": 5,
+      "justification": "The shaded circular segment area is found as sector minus triangle, then multiplied by the flow distance from speed and time to obtain volume.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q22-1d7eb9",
+      "primary_topic_id": "topic-3-1",
+      "secondary_topic_ids": [
+        "topic-2-2"
+      ],
+      "difficulty": 4,
+      "justification": "The arithmetic nth-term relation determines n, and the arithmetic-series sum is simplified into the requested factored form.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q23-64c39b",
+      "primary_topic_id": "topic-4-2",
+      "secondary_topic_ids": [
+        "topic-3-3"
+      ],
+      "difficulty": 5,
+      "justification": "The kite properties locate the midpoint and perpendicular diagonal; coordinate geometry, gradients and a straight-line equation produce AC.",
+      "review_status": "approved"
+    },
+    {
+      "question_id": "9745c82734c2-q24-a218e3",
+      "primary_topic_id": "topic-5-1",
+      "secondary_topic_ids": [],
+      "difficulty": 5,
+      "justification": "The solution expresses paths and intersection points with vectors, compares coefficients on the straight line OCE, and obtains the ratio OC:CE.",
+      "review_status": "approved"
+    }
+  ]
+}

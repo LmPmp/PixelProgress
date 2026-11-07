@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0.0",
+  "taxonomy": "data/taxonomy/4ma1.json",
+  "source_manifest": "data/output/papers/4MA1_2024_June_1H_QP-f47d164279/20261106T231331-80de99/manifest.json",
+  "series": "June",
+  "year": 2024,
+  "paper_code": "4MA1",
+  "variant": "1H",
+  "classifications": [
+    {
+      "question_id": "f47d164279ee-q01-69f345",
+      "primary_topic_id": "topic-3-1",
+      "difficulty": 2,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q03-9930ca",
+      "primary_topic_id": "topic-1-1",
+      "difficulty": 2,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q04-d3a4a9",
+      "primary_topic_id": "topic-1-6",
+      "difficulty": 3,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q05-1da3c6",
+      "primary_topic_id": "topic-4-2",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-4-1"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q06-545d6d",
+      "primary_topic_id": "topic-2-2",
+      "difficulty": 2,
+      "secondary_topic_ids": [
+        "topic-2-4"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q07-a5ad22",
+      "primary_topic_id": "topic-1-5",
+      "difficulty": 2,
+      "secondary_topic_ids": [
+        "topic-6-3"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q08-29d3c0",
+      "primary_topic_id": "topic-4-10",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-4-4"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q09-4f85ef",
+      "primary_topic_id": "topic-1-9",
+      "difficulty": 2,
+      "secondary_topic_ids": [
+        "topic-1-4"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q10-134cd1",
+      "primary_topic_id": "topic-1-4",
+      "difficulty": 2,
+      "secondary_topic_ids": [
+        "topic-2-2"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q11-ca886d",
+      "primary_topic_id": "topic-4-8",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-4-1"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q12-21f373",
+      "primary_topic_id": "topic-2-2",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-2-7"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q13-9913ba",
+      "primary_topic_id": "topic-6-3",
+      "difficulty": 3,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q14-a3f712",
+      "primary_topic_id": "topic-1-7",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-1-6"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q15-914eaf",
+      "primary_topic_id": "topic-2-2",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-2-4"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q16-812832",
+      "primary_topic_id": "topic-6-3",
+      "difficulty": 3,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q17-d61af0",
+      "primary_topic_id": "topic-1-2",
+      "difficulty": 3,
+      "secondary_topic_ids": [
+        "topic-1-4"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q18-93aef3",
+      "primary_topic_id": "topic-3-4",
+      "difficulty": 4,
+      "secondary_topic_ids": [
+        "topic-3-3"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q19-0a38a6",
+      "primary_topic_id": "topic-4-8",
+      "difficulty": 4,
+      "secondary_topic_ids": [
+        "topic-4-9"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q20-eb8a7d",
+      "primary_topic_id": "topic-4-9",
+      "difficulty": 4,
+      "secondary_topic_ids": [
+        "topic-4-6"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q21-ecb192",
+      "primary_topic_id": "topic-3-3",
+      "difficulty": 2,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q22-8e7b28",
+      "primary_topic_id": "topic-6-1",
+      "difficulty": 3,
+      "secondary_topic_ids": [],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    },
+    {
+      "question_id": "f47d164279ee-q23-f8f2a6",
+      "primary_topic_id": "topic-4-10",
+      "difficulty": 5,
+      "secondary_topic_ids": [
+        "topic-4-9"
+      ],
+      "review_status": "auto_validated",
+      "automatic_validation": {
+        "passed": true,
+        "validator": "bulk-4ma1-v1",
+        "classified_by": "Codex mathematical review"
+      }
+    }
+  ]
+}

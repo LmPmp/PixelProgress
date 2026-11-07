@@ -145,6 +145,7 @@ def export_region(doc, number, coordinates, dpi, source_label, output_root=OUTPU
 def make_handler(catalog, token):
     import papers
     import mark_schemes
+    import classification_review
 
     class Handler(BaseHTTPRequestHandler):
         def respond(self, content, content_type='application/json', status=200):
@@ -171,8 +172,31 @@ def make_handler(catalog, token):
                     return self.respond((ASSETS / 'selector.html').read_text().replace('__TOKEN__', token), 'text/html; charset=utf-8')
                 if url.path == '/pairs':
                     return self.respond((ASSETS / 'pairs.html').read_text().replace('__TOKEN__', token), 'text/html; charset=utf-8')
+                if url.path == '/classifications':
+                    return self.respond((ASSETS / 'classifications.html').read_text().replace('__TOKEN__', token), 'text/html; charset=utf-8')
                 if url.path == '/review':
                     return self.respond((ASSETS / 'review.html').read_text().replace('__TOKEN__', token), 'text/html; charset=utf-8')
+                if url.path == '/api/classifications':
+                    state = classification_review.read_state()
+                    manifest = state['manifest']
+                    run = manifest['run']
+                    questions = []
+                    for question in manifest['questions']:
+                        scheme = question.get('mark_scheme') or {}
+                        questions.append({
+                            'id': question['id'], 'number': question['number'],
+                            'total_marks': question.get('total_marks'),
+                            'segments': [{'page': s['page'], 'files': s.get('files', {})} for s in question['segments']],
+                            'mark_scheme': {'segments': [{'page': s['page'], 'files': s.get('files', {})}
+                                                         for s in scheme.get('segments', [])]}
+                        })
+                    topics = [{'id': topic['id'], 'name': topic['name'], 'area': area['name']}
+                              for area in state['taxonomy']['areas'] for topic in area['topics']]
+                    return self.respond({'classification': state['classification'], 'topics': topics,
+                                         'areas': [{'id': area['id'], 'name': area['name']}
+                                                   for area in state['taxonomy']['areas']],
+                                         'questions': questions, 'run': run,
+                                         'paper': manifest.get('metadata', {})})
                 if url.path == '/api/run':
                     manifest = papers.read_run(OUTPUT, query['run'][0])
                     source_id = next((i for i,s in enumerate(catalog) if s[0] == manifest['source_label']), None)
@@ -209,13 +233,19 @@ def make_handler(catalog, token):
         def do_POST(self):
             if not self.valid_host() or self.headers.get('X-Local-Token') != token:
                 return self.respond({'error': 'Invalid local request'}, status=403)
-            if self.path not in ('/api/export', '/api/extract-all', '/api/edit', '/api/mark-scheme/extract', '/api/mark-scheme/edit'):
+            if self.path not in ('/api/export', '/api/extract-all', '/api/edit', '/api/mark-scheme/extract', '/api/mark-scheme/edit', '/api/classifications/edit', '/api/classifications/approve'):
                 return self.respond({'error': 'Not found'}, status=404)
             try:
                 length = int(self.headers.get('Content-Length', 0))
                 if not 0 < length <= 131072:
                     raise ValueError('Invalid request length.')
                 data = json.loads(self.rfile.read(length))
+                if self.path == '/api/classifications/edit':
+                    state = classification_review.update_classification(data['question_id'], data['updates'])
+                    return self.respond({'classification': state['classification']})
+                if self.path == '/api/classifications/approve':
+                    state = classification_review.approve_classification(data['question_id'])
+                    return self.respond({'classification': state['classification']})
                 source_id = int(data['source'])
                 if not 0 <= source_id < len(catalog):
                     raise ValueError('Unknown PDF.')

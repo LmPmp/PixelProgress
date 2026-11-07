@@ -1,0 +1,3078 @@
+{
+  "schema_version": "1.0.0",
+  "qualification_code": "4MA1",
+  "qualification": "Pearson Edexcel International GCSE Mathematics A",
+  "source": {
+    "title": "Pearson Edexcel International GCSE in Mathematics (Specification A)",
+    "issue": "Issue 2, November 2017",
+    "file": "international-gcse-in-mathematics-spec-a.pdf",
+    "url": "https://qualifications.pearson.com/content/dam/pdf/International%20GCSE/Mathematics%20A/2016/Specification%20and%20sample%20assessments/international-gcse-in-mathematics-spec-a.pdf",
+    "reference_convention": "Section number followed by the official syllabus statement letter (for example 2.2B). Foundation-tier statements are included for both tiers because Higher Tier content assumes Foundation Tier knowledge."
+  },
+  "areas": [
+    {
+      "id": "number",
+      "name": "Number",
+      "topics": [
+        {
+          "id": "topic-1-1",
+          "specification_section": "1.1",
+          "name": "Integers",
+          "skills": [
+            {
+              "id": "4ma1-1-1-a",
+              "name": "Use positive, negative and zero integers",
+              "specification_references": [
+                "1.1A"
+              ],
+              "specification_statement": "Understand and use positive, negative and zero integers",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-b",
+              "name": "Place value",
+              "specification_references": [
+                "1.1B"
+              ],
+              "specification_statement": "Understand place value",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-c",
+              "name": "Directed numbers in context",
+              "specification_references": [
+                "1.1C"
+              ],
+              "specification_statement": "Use directed numbers in practical situations",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-d",
+              "name": "Order integers",
+              "specification_references": [
+                "1.1D"
+              ],
+              "specification_statement": "Order integers",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-e",
+              "name": "Four operations with integers",
+              "specification_references": [
+                "1.1E"
+              ],
+              "specification_statement": "Use addition, subtraction, multiplication and division",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-f",
+              "name": "Order of operations",
+              "specification_references": [
+                "1.1F"
+              ],
+              "specification_statement": "Use brackets and the hierarchy of operations",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-g",
+              "name": "Integer vocabulary",
+              "specification_references": [
+                "1.1G"
+              ],
+              "specification_statement": "Use odd, even, prime, factor and multiple terminology",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-1-h",
+              "name": "Prime factors, common factors and multiples",
+              "specification_references": [
+                "1.1H"
+              ],
+              "specification_statement": "Identify prime factors, common factors and common multiples",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-2",
+          "specification_section": "1.2",
+          "name": "Fractions",
+          "skills": [
+            {
+              "id": "4ma1-1-2-a",
+              "name": "Equivalent and simplified fractions",
+              "specification_references": [
+                "1.2A"
+              ],
+              "specification_statement": "Understand equivalent fractions and simplify by cancelling common factors",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-b",
+              "name": "Mixed numbers and vulgar fractions",
+              "specification_references": [
+                "1.2B"
+              ],
+              "specification_statement": "Understand and use mixed numbers and vulgar fractions",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-c",
+              "name": "Common denominators",
+              "specification_references": [
+                "1.2C"
+              ],
+              "specification_statement": "Identify common denominators",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-d",
+              "name": "Order fractions and find a fraction of a quantity",
+              "specification_references": [
+                "1.2D"
+              ],
+              "specification_statement": "Order fractions and calculate a given fraction of a given quantity",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-e",
+              "name": "Express one number as a fraction of another",
+              "specification_references": [
+                "1.2E"
+              ],
+              "specification_statement": "Express a given number as a fraction of another number",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-f",
+              "name": "Add and subtract fractions",
+              "specification_references": [
+                "1.2F"
+              ],
+              "specification_statement": "Use common denominators to add and subtract fractions and mixed numbers",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-g",
+              "name": "Convert fractions to decimals and percentages",
+              "specification_references": [
+                "1.2G"
+              ],
+              "specification_statement": "Convert a fraction to a decimal or percentage",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-h",
+              "name": "Unit fractions as multiplicative inverses",
+              "specification_references": [
+                "1.2H"
+              ],
+              "specification_statement": "Understand and use unit fractions as multiplicative inverses",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-2-i",
+              "name": "Multiply and divide fractions",
+              "specification_references": [
+                "1.2I"
+              ],
+              "specification_statement": "Multiply and divide fractions and mixed numbers",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-3",
+          "specification_section": "1.3",
+          "name": "Decimals",
+          "skills": [
+            {
+              "id": "4ma1-1-3-a",
+              "name": "Recurring decimals as fractions",
+              "specification_references": [
+                "1.3A"
+              ],
+              "specification_statement": "Convert recurring decimals to fractions",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-3-b",
+              "name": "Decimal notation and place value",
+              "specification_references": [
+                "1.3A",
+                "1.3B"
+              ],
+              "specification_statement": "Use decimal notation and understand place value",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-3-c",
+              "name": "Order decimals",
+              "specification_references": [
+                "1.3C"
+              ],
+              "specification_statement": "Order decimals",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-3-d",
+              "name": "Convert decimals to fractions or percentages",
+              "specification_references": [
+                "1.3D"
+              ],
+              "specification_statement": "Convert terminating decimals to fractions or percentages",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-3-e",
+              "name": "Terminating decimals are fractions",
+              "specification_references": [
+                "1.3E"
+              ],
+              "specification_statement": "Recognise that a terminating decimal is a fraction",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-4",
+          "specification_section": "1.4",
+          "name": "Powers and roots",
+          "skills": [
+            {
+              "id": "4ma1-1-4-a",
+              "name": "Surds",
+              "specification_references": [
+                "1.4A",
+                "1.4B"
+              ],
+              "specification_statement": "Understand and use surds, including rationalising a denominator",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-4-b",
+              "name": "Fractional and negative indices",
+              "specification_references": [
+                "1.4C"
+              ],
+              "specification_statement": "Use index laws with integer, fractional, negative and zero powers",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-4-c",
+              "name": "Square and cube numbers and roots",
+              "specification_references": [
+                "1.4A",
+                "1.4B"
+              ],
+              "specification_statement": "Identify square and cube numbers and calculate squares, roots, cubes and cube roots",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-4-d",
+              "name": "Integer index laws",
+              "specification_references": [
+                "1.4C"
+              ],
+              "specification_statement": "Use index notation and index laws for multiplication and division of positive and negative integer powers, including zero",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-4-e",
+              "name": "Prime factorisation",
+              "specification_references": [
+                "1.4D"
+              ],
+              "specification_statement": "Express integers as products of powers of prime factors",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-4-f",
+              "name": "Highest common factor and lowest common multiple",
+              "specification_references": [
+                "1.4E"
+              ],
+              "specification_statement": "Find HCFs and LCMs",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-5",
+          "specification_section": "1.5",
+          "name": "Set language and notation",
+          "skills": [
+            {
+              "id": "4ma1-1-5-foundation-a",
+              "name": "Set definition",
+              "specification_references": [
+                "1.5A"
+              ],
+              "specification_statement": "Understand the definition of a set.",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-foundation-b",
+              "name": "Set notation",
+              "specification_references": [
+                "1.5B"
+              ],
+              "specification_statement": "Use the set notation ∪, ∩, ∈ and ∉.",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-foundation-c",
+              "name": "Universal and empty sets",
+              "specification_references": [
+                "1.5C"
+              ],
+              "specification_statement": "Understand the universal set, the empty set and their symbols.",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-foundation-d",
+              "name": "Complements of sets",
+              "specification_references": [
+                "1.5D"
+              ],
+              "specification_statement": "Understand and use the complement of a set.",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-foundation-e",
+              "name": "Venn diagrams",
+              "specification_references": [
+                "1.5E"
+              ],
+              "specification_statement": "Use Venn diagrams to represent sets.",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-b",
+              "name": "Algebra of sets",
+              "specification_references": [
+                "1.5A"
+              ],
+              "specification_statement": "Use algebraic set notation and subsets",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-c",
+              "name": "Venn diagrams and set cardinality",
+              "specification_references": [
+                "1.5B",
+                "1.5C"
+              ],
+              "specification_statement": "Represent sets using Venn diagrams and find the number of elements in a set, n(A)",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-5-d",
+              "name": "Apply set methods",
+              "specification_references": [
+                "1.5D"
+              ],
+              "specification_statement": "Apply set notation and Venn diagrams to problems",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-6",
+          "specification_section": "1.6",
+          "name": "Percentages",
+          "skills": [
+            {
+              "id": "4ma1-1-6-a",
+              "name": "Percentage as parts per hundred",
+              "specification_references": [
+                "1.6A"
+              ],
+              "specification_statement": "Understand percentage as number of parts per 100",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-b",
+              "name": "Express one number as a percentage of another",
+              "specification_references": [
+                "1.6B"
+              ],
+              "specification_statement": "Express a given number as a percentage of another",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-c",
+              "name": "Convert percentages to fractions and decimals",
+              "specification_references": [
+                "1.6C"
+              ],
+              "specification_statement": "Express a percentage as a fraction and decimal",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-d",
+              "name": "Percentages as operators",
+              "specification_references": [
+                "1.6D"
+              ],
+              "specification_statement": "Understand the multiplicative nature of percentages as operators",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-e",
+              "name": "Percentage increase and decrease",
+              "specification_references": [
+                "1.6E"
+              ],
+              "specification_statement": "Solve percentage problems including increase and decrease",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-f",
+              "name": "Reverse percentages",
+              "specification_references": [
+                "1.6F"
+              ],
+              "specification_statement": "Use reverse percentages",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-g",
+              "name": "Repeated percentage change",
+              "specification_references": [
+                "1.6A"
+              ],
+              "specification_statement": "Solve problems involving repeated percentage changes",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-6-h",
+              "name": "Compound interest and depreciation",
+              "specification_references": [
+                "1.6G",
+                "1.6B"
+              ],
+              "specification_statement": "Use compound interest and depreciation",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-7",
+          "specification_section": "1.7",
+          "name": "Ratio and proportion",
+          "skills": [
+            {
+              "id": "4ma1-1-7-a",
+              "name": "Simplify ratios and connect ratios to fractions",
+              "specification_references": [
+                "1.7A"
+              ],
+              "specification_statement": "Use ratio notation, simplify ratios and relate ratio to fraction notation",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-7-b",
+              "name": "Divide quantities in a ratio",
+              "specification_references": [
+                "1.7B"
+              ],
+              "specification_statement": "Divide a quantity in a given ratio or ratios",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-7-c",
+              "name": "Proportionality to find unknown quantities",
+              "specification_references": [
+                "1.7C"
+              ],
+              "specification_statement": "Use proportionality to evaluate unknown quantities",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-7-d",
+              "name": "Direct proportion",
+              "specification_references": [
+                "1.7D"
+              ],
+              "specification_statement": "Calculate an unknown quantity from quantities varying in direct proportion",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-7-e",
+              "name": "Ratio and proportion problems",
+              "specification_references": [
+                "1.7E"
+              ],
+              "specification_statement": "Solve ratio and proportion word problems, including maps and scale diagrams",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-7-f",
+              "name": "Direct and inverse proportion algebra",
+              "specification_references": [
+                "1.7A"
+              ],
+              "specification_statement": "Set up direct or inverse proportion problems and relate algebraic and graphical solutions",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-8",
+          "specification_section": "1.8",
+          "name": "Degree of accuracy",
+          "skills": [
+            {
+              "id": "4ma1-1-8-a",
+              "name": "Round to powers of ten",
+              "specification_references": [
+                "1.8A"
+              ],
+              "specification_statement": "Round integers to a given power of 10",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-8-b",
+              "name": "Round to significant figures and decimal places",
+              "specification_references": [
+                "1.8B"
+              ],
+              "specification_statement": "Round to a given number of significant figures or decimal places",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-8-c",
+              "name": "Upper and lower bounds",
+              "specification_references": [
+                "1.8C",
+                "1.8A"
+              ],
+              "specification_statement": "Identify upper and lower bounds for values stated to a given accuracy",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-8-d",
+              "name": "Bounds in calculations",
+              "specification_references": [
+                "1.8A"
+              ],
+              "specification_statement": "Solve problems involving upper and lower bounds",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-8-e",
+              "name": "Estimation",
+              "specification_references": [
+                "1.8D"
+              ],
+              "specification_statement": "Use estimation to approximate numerical calculations",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-9",
+          "specification_section": "1.9",
+          "name": "Standard form",
+          "skills": [
+            {
+              "id": "4ma1-1-9-a",
+              "name": "Use standard form",
+              "specification_references": [
+                "1.9A"
+              ],
+              "specification_statement": "Calculate with and interpret numbers a × 10ⁿ, where n is an integer and 1 ≤ a < 10",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-9-b",
+              "name": "Standard form problem solving",
+              "specification_references": [
+                "1.9A"
+              ],
+              "specification_statement": "Solve problems involving standard form",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-10",
+          "specification_section": "1.10",
+          "name": "Applying number",
+          "skills": [
+            {
+              "id": "4ma1-1-10-a",
+              "name": "Number in everyday contexts",
+              "specification_references": [
+                "1.10A"
+              ],
+              "specification_statement": "Use and apply number in everyday personal, domestic or community life",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-10-b",
+              "name": "Metric units",
+              "specification_references": [
+                "1.10B"
+              ],
+              "specification_statement": "Calculate using standard metric units of mass, length, area, volume and capacity",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-1-10-c",
+              "name": "Time, money and currency",
+              "specification_references": [
+                "1.10C"
+              ],
+              "specification_statement": "Calculate with time and money, including currency conversion",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-1-11",
+          "specification_section": "1.11",
+          "name": "Electronic calculators",
+          "skills": [
+            {
+              "id": "4ma1-1-11-a",
+              "name": "Scientific calculator use",
+              "specification_references": [
+                "1.11A"
+              ],
+              "specification_statement": "Use a scientific electronic calculator to determine numerical results",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "algebra",
+      "name": "Algebra",
+      "topics": [
+        {
+          "id": "topic-2-1",
+          "specification_section": "2.1",
+          "name": "Use of symbols",
+          "skills": [
+            {
+              "id": "4ma1-2-1-a",
+              "name": "Symbols for numbers and variables",
+              "specification_references": [
+                "2.1A"
+              ],
+              "specification_statement": "Understand symbols representing numbers in equations or variables in expressions and formulae",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-1-b",
+              "name": "Algebraic expressions and arithmetic",
+              "specification_references": [
+                "2.1B"
+              ],
+              "specification_statement": "Understand that algebraic expressions follow generalised arithmetic rules",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-1-c",
+              "name": "Integer powers in algebra",
+              "specification_references": [
+                "2.1C"
+              ],
+              "specification_statement": "Use index notation for positive and negative integer powers, including zero",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-1-d",
+              "name": "Algebraic index laws",
+              "specification_references": [
+                "2.1D",
+                "2.1A"
+              ],
+              "specification_statement": "Use index laws in simple cases",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-1-e",
+              "name": "Fractional, negative and zero powers",
+              "specification_references": [
+                "2.1A"
+              ],
+              "specification_statement": "Use index notation involving fractional, negative and zero powers",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-2",
+          "specification_section": "2.2",
+          "name": "Algebraic manipulation",
+          "skills": [
+            {
+              "id": "4ma1-2-2-a",
+              "name": "Substitution into expressions",
+              "specification_references": [
+                "2.2A"
+              ],
+              "specification_statement": "Evaluate expressions by substituting numerical values for letters",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-b",
+              "name": "Collect like terms",
+              "specification_references": [
+                "2.2B"
+              ],
+              "specification_statement": "Collect like terms",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-c",
+              "name": "Expand a single term over brackets",
+              "specification_references": [
+                "2.2C"
+              ],
+              "specification_statement": "Multiply a single term over a bracket",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-d",
+              "name": "Factorise by taking out common factors",
+              "specification_references": [
+                "2.2D"
+              ],
+              "specification_statement": "Take out common factors",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-e",
+              "name": "Expand two linear expressions",
+              "specification_references": [
+                "2.2E"
+              ],
+              "specification_statement": "Expand the product of two simple linear expressions",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-f",
+              "name": "Factorise simple quadratics",
+              "specification_references": [
+                "2.2F",
+                "2.2B"
+              ],
+              "specification_statement": "Understand quadratic expressions and factorise x² + bx + c",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-g",
+              "name": "Expand products of linear expressions",
+              "specification_references": [
+                "2.2A"
+              ],
+              "specification_statement": "Expand products of two or more linear expressions",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-h",
+              "name": "Factorise general quadratics",
+              "specification_references": [
+                "2.2B"
+              ],
+              "specification_statement": "Factorise quadratic expressions beyond x² + bx + c",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-i",
+              "name": "Algebraic fractions",
+              "specification_references": [
+                "2.2C"
+              ],
+              "specification_statement": "Manipulate algebraic fractions with numeric, linear or quadratic numerators or denominators",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-j",
+              "name": "Complete the square",
+              "specification_references": [
+                "2.2D"
+              ],
+              "specification_statement": "Complete the square for a quadratic expression",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-2-k",
+              "name": "Algebraic proof",
+              "specification_references": [
+                "2.2E"
+              ],
+              "specification_statement": "Use algebra to support and construct proofs",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-3",
+          "specification_section": "2.3",
+          "name": "Expressions and formulae",
+          "skills": [
+            {
+              "id": "4ma1-2-3-a",
+              "name": "Unknowns and variables",
+              "specification_references": [
+                "2.3A"
+              ],
+              "specification_statement": "Understand that a letter may represent an unknown number or variable",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-3-b",
+              "name": "Algebraic notation",
+              "specification_references": [
+                "2.3B"
+              ],
+              "specification_statement": "Use correct notation for algebraic expressions and formulae",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-3-c",
+              "name": "Substitution with signed and fractional values",
+              "specification_references": [
+                "2.3C"
+              ],
+              "specification_statement": "Substitute positive and negative integers, decimals and fractions into expressions and formulae",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-3-d",
+              "name": "Use formulae in context",
+              "specification_references": [
+                "2.3D"
+              ],
+              "specification_statement": "Use formulae from mathematical and real-life contexts presented in words or diagrams",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-3-e",
+              "name": "Form expressions and formulae",
+              "specification_references": [
+                "2.3E"
+              ],
+              "specification_statement": "Derive a formula or expression",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-3-f",
+              "name": "Rearrange formulae",
+              "specification_references": [
+                "2.3F"
+              ],
+              "specification_statement": "Change the subject when it appears once",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-3-g",
+              "name": "Rearrange more complex formulae",
+              "specification_references": [
+                "2.3A"
+              ],
+              "specification_statement": "Change the subject when it appears more than once or as a power",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-4",
+          "specification_section": "2.4",
+          "name": "Linear equations",
+          "skills": [
+            {
+              "id": "4ma1-2-4-a",
+              "name": "Solve linear equations",
+              "specification_references": [
+                "2.4A"
+              ],
+              "specification_statement": "Solve one-variable linear equations with integer or fractional coefficients, with the unknown on either or both sides",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-4-b",
+              "name": "Form linear equations from data",
+              "specification_references": [
+                "2.4B"
+              ],
+              "specification_statement": "Set up simple linear equations from given data",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-5",
+          "specification_section": "2.5",
+          "name": "Proportion",
+          "skills": [
+            {
+              "id": "4ma1-2-5-a",
+              "name": "Direct and inverse proportion",
+              "specification_references": [
+                "2.5A"
+              ],
+              "specification_statement": "Set up direct or inverse proportion problems and relate algebraic solutions to graphs",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-6",
+          "specification_section": "2.6",
+          "name": "Simultaneous linear equations",
+          "skills": [
+            {
+              "id": "4ma1-2-6-a",
+              "name": "Solve simultaneous linear equations",
+              "specification_references": [
+                "2.6A",
+                "2.6A"
+              ],
+              "specification_statement": "Calculate the exact solution of two simultaneous equations in two unknowns",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-6-b",
+              "name": "Interpret simultaneous equations graphically",
+              "specification_references": [
+                "2.6A"
+              ],
+              "specification_statement": "Interpret simultaneous equations as lines and their common solution as their intersection",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-6-higher-a",
+              "name": "Exact simultaneous solution at Higher tier",
+              "specification_references": [
+                "2.6A"
+              ],
+              "specification_statement": "Calculate the exact solution of two simultaneous equations in two unknowns.",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-7",
+          "specification_section": "2.7",
+          "name": "Quadratic equations",
+          "skills": [
+            {
+              "id": "4ma1-2-7-a",
+              "name": "Solve factorisable quadratic equations",
+              "specification_references": [
+                "2.7A",
+                "2.7A"
+              ],
+              "specification_statement": "Solve quadratic equations by factorisation, including x² + bx + c = 0",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-7-b",
+              "name": "Quadratic formula and completing the square",
+              "specification_references": [
+                "2.7A"
+              ],
+              "specification_statement": "Solve quadratic equations using the quadratic formula or completing the square",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-7-c",
+              "name": "Form and solve contextual quadratic equations",
+              "specification_references": [
+                "2.7B"
+              ],
+              "specification_statement": "Form and solve quadratic equations from contextual data",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-7-d",
+              "name": "Simultaneous linear and quadratic equations",
+              "specification_references": [
+                "2.7C"
+              ],
+              "specification_statement": "Solve simultaneous equations where one is linear and one quadratic",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-2-8",
+          "specification_section": "2.8",
+          "name": "Inequalities",
+          "skills": [
+            {
+              "id": "4ma1-2-8-a",
+              "name": "Inequality symbols and intervals",
+              "specification_references": [
+                "2.8A",
+                "2.8B"
+              ],
+              "specification_statement": "Understand >, <, ≥ and ≤ and open or closed interval conventions",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-8-b",
+              "name": "Solve and represent linear inequalities",
+              "specification_references": [
+                "2.8C"
+              ],
+              "specification_statement": "Solve simple one-variable linear inequalities and represent solutions on a number lines",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-8-c",
+              "name": "Linear inequalities on Cartesian graphs",
+              "specification_references": [
+                "2.8D"
+              ],
+              "specification_statement": "Represent simple linear inequalities on Cartesian graphs",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-8-d",
+              "name": "Identify regions from linear inequalities",
+              "specification_references": [
+                "2.8E"
+              ],
+              "specification_statement": "Identify regions defined by simple linear inequalities",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-8-e",
+              "name": "Solve quadratic inequalities",
+              "specification_references": [
+                "2.8A"
+              ],
+              "specification_statement": "Solve one-variable quadratic inequalities and represent solutions on a number line",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-2-8-f",
+              "name": "Identify regions from harder inequalities",
+              "specification_references": [
+                "2.8B"
+              ],
+              "specification_statement": "Identify regions defined by harder linear inequalities",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequences-functions-graphs",
+      "name": "Sequences, functions and graphs",
+      "topics": [
+        {
+          "id": "topic-3-1",
+          "specification_section": "3.1",
+          "name": "Sequences",
+          "skills": [
+            {
+              "id": "4ma1-3-1-a",
+              "name": "Generate sequences from rules",
+              "specification_references": [
+                "3.1A"
+              ],
+              "specification_statement": "Generate sequence terms from term-to-term and position-to-term definitions",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-1-b",
+              "name": "Find integer sequence rules",
+              "specification_references": [
+                "3.1B"
+              ],
+              "specification_statement": "Find subsequent terms and rules for integer sequences",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-1-c",
+              "name": "Linear nth term",
+              "specification_references": [
+                "3.1C"
+              ],
+              "specification_statement": "Use linear expressions to describe the nth term of arithmetic sequences",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-1-d",
+              "name": "Arithmetic sequence parameters",
+              "specification_references": [
+                "3.1A"
+              ],
+              "specification_statement": "Understand and use common difference and first term of an arithmetic sequence",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-1-e",
+              "name": "Arithmetic nth-term formula",
+              "specification_references": [
+                "3.1B"
+              ],
+              "specification_statement": "Use the arithmetic sequence nth-term formula",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-1-f",
+              "name": "Sum of an arithmetic series",
+              "specification_references": [
+                "3.1C"
+              ],
+              "specification_statement": "Find the sum of the first n terms of an arithmetic series",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-3-2",
+          "specification_section": "3.2",
+          "name": "Function notation",
+          "skills": [
+            {
+              "id": "4ma1-3-2-a",
+              "name": "Functions as mappings",
+              "specification_references": [
+                "3.2A"
+              ],
+              "specification_statement": "Understand a function as a mapping between elements of two sets",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-2-b",
+              "name": "Function notation",
+              "specification_references": [
+                "3.2B"
+              ],
+              "specification_statement": "Use function notation f(x) and f : x ↦ …",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-2-c",
+              "name": "Domain and range",
+              "specification_references": [
+                "3.2C"
+              ],
+              "specification_statement": "Understand domain and range and identify excluded domain values",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-2-d",
+              "name": "Composite and inverse functions",
+              "specification_references": [
+                "3.2D"
+              ],
+              "specification_statement": "Understand and find composite and inverse functions",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-3-3",
+          "specification_section": "3.3",
+          "name": "Graphs",
+          "skills": [
+            {
+              "id": "4ma1-3-3-a",
+              "name": "Interpret linear and non-linear graphs",
+              "specification_references": [
+                "3.3A"
+              ],
+              "specification_statement": "Interpret linear and non-linear graphs, including speed-time and distance-time graphs",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-b",
+              "name": "Cartesian coordinates",
+              "specification_references": [
+                "3.3B"
+              ],
+              "specification_statement": "Use rectangular Cartesian coordinate conventions and plot or locate points in all four quadrants",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-c",
+              "name": "Coordinates from geometry",
+              "specification_references": [
+                "3.3C"
+              ],
+              "specification_statement": "Determine coordinates from geometrical information",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-d",
+              "name": "Midpoint coordinates",
+              "specification_references": [
+                "3.3D"
+              ],
+              "specification_statement": "Find the midpoint coordinates from the endpoints",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-e",
+              "name": "Conversion graphs",
+              "specification_references": [
+                "3.3E"
+              ],
+              "specification_statement": "Draw and interpret straight-line conversion graphs, including currency conversion",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-f",
+              "name": "Gradient of a straight line",
+              "specification_references": [
+                "3.3F"
+              ],
+              "specification_statement": "Find the gradient of a straight line",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-g",
+              "name": "Equation y = mx + c",
+              "specification_references": [
+                "3.3G"
+              ],
+              "specification_statement": "Recognise gradient and y-intercept from y = mx + c",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-h",
+              "name": "Plot linear and quadratic functions",
+              "specification_references": [
+                "3.3H"
+              ],
+              "specification_statement": "Recognise, generate points and plot linear and quadratic functions, including specified simple lines and ax + by = c",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-i",
+              "name": "Higher polynomial, rational and trigonometric graphs",
+              "specification_references": [
+                "3.3A"
+              ],
+              "specification_statement": "Recognise, plot and draw specified polynomial, rational and sine, cosine and tangent graphs",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-j",
+              "name": "Transform function graphs",
+              "specification_references": [
+                "3.3B"
+              ],
+              "specification_statement": "Apply vertical and horizontal translations and stretches to linear, quadratic, sine and cosine graphs",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-k",
+              "name": "Analyse transformed functions",
+              "specification_references": [
+                "3.3C"
+              ],
+              "specification_statement": "Interpret function transformations and write transformed functions algebraically",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-l",
+              "name": "Gradient of a curve",
+              "specification_references": [
+                "3.3D"
+              ],
+              "specification_statement": "Find gradients of non-linear graphs by drawing a tangent",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-m",
+              "name": "Solve equations using graph intersections",
+              "specification_references": [
+                "3.3E"
+              ],
+              "specification_statement": "Find intersections of linear and non-linear graphs and relate them to equation solutions",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-n",
+              "name": "Gradient from two points",
+              "specification_references": [
+                "3.3F"
+              ],
+              "specification_statement": "Calculate a straight-line gradient from coordinates of two points",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-3-o",
+              "name": "Parallel and perpendicular lines",
+              "specification_references": [
+                "3.3G"
+              ],
+              "specification_statement": "Find equations of lines parallel or perpendicular to a given line",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-3-4",
+          "specification_section": "3.4",
+          "name": "Calculus",
+          "skills": [
+            {
+              "id": "4ma1-3-4-a",
+              "name": "Variable rates of change",
+              "specification_references": [
+                "3.4A"
+              ],
+              "specification_statement": "Understand the concept of a variable rate of change",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-4-b",
+              "name": "Differentiate powers of x",
+              "specification_references": [
+                "3.4B"
+              ],
+              "specification_statement": "Differentiate integer powers of x",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-4-c",
+              "name": "Gradients and stationary points by differentiation",
+              "specification_references": [
+                "3.4C"
+              ],
+              "specification_statement": "Find gradients, rates of change and stationary points, including maxima and minima, by differentiation and relate these to graphs",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-4-d",
+              "name": "Identify maxima and minima from graph shape",
+              "specification_references": [
+                "3.4D"
+              ],
+              "specification_statement": "Distinguish maxima and minima from the general shape of a graph",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-3-4-e",
+              "name": "Apply calculus to kinematics and practical problems",
+              "specification_references": [
+                "3.4E"
+              ],
+              "specification_statement": "Apply calculus to linear kinematics and other simple practical problems",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "name": "Geometry and measures",
+      "topics": [
+        {
+          "id": "topic-4-1",
+          "specification_section": "4.1",
+          "name": "Angles, lines and triangles",
+          "skills": [
+            {
+              "id": "4ma1-4-1-a",
+              "name": "Classify angles",
+              "specification_references": [
+                "4.1A"
+              ],
+              "specification_statement": "Distinguish acute, obtuse, reflex and right angles",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-1-b",
+              "name": "Angles on lines and at intersections",
+              "specification_references": [
+                "4.1B"
+              ],
+              "specification_statement": "Use angle properties of intersecting and parallel lines and angles on a straight line",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-1-c",
+              "name": "Triangle angle properties",
+              "specification_references": [
+                "4.1C"
+              ],
+              "specification_statement": "Use the exterior angle and angle-sum properties of triangles",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-1-d",
+              "name": "Isosceles, equilateral and right triangles",
+              "specification_references": [
+                "4.1D"
+              ],
+              "specification_statement": "Use angle properties of isosceles, equilateral and right-angled triangles",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-2",
+          "specification_section": "4.2",
+          "name": "Polygons",
+          "skills": [
+            {
+              "id": "4ma1-4-2-a",
+              "name": "Name polygons",
+              "specification_references": [
+                "4.2A"
+              ],
+              "specification_statement": "Recognise and name polygons, including common quadrilaterals and named regular polygons",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-2-b",
+              "name": "Quadrilaterals and angle sums",
+              "specification_references": [
+                "4.2B"
+              ],
+              "specification_statement": "Use the term quadrilateral and its angle-sum property",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-2-c",
+              "name": "Properties of quadrilaterals",
+              "specification_references": [
+                "4.2C"
+              ],
+              "specification_statement": "Use properties of parallelograms, rectangles, squares, rhombuses, trapezia and kites",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-2-d",
+              "name": "Regular polygon angles",
+              "specification_references": [
+                "4.2D"
+              ],
+              "specification_statement": "Calculate interior and exterior angles of regular polygons",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-2-e",
+              "name": "Polygon angle sums",
+              "specification_references": [
+                "4.2E"
+              ],
+              "specification_statement": "Use the angle sum of polygons",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-2-f",
+              "name": "Congruence",
+              "specification_references": [
+                "4.2F"
+              ],
+              "specification_statement": "Understand congruence as the same shape and size",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-2-g",
+              "name": "Identify congruent polygons",
+              "specification_references": [
+                "4.2G"
+              ],
+              "specification_statement": "Identify polygons with the same shape and size as congruent",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-3",
+          "specification_section": "4.3",
+          "name": "Symmetry",
+          "skills": [
+            {
+              "id": "4ma1-4-3-a",
+              "name": "Symmetry of 2D figures",
+              "specification_references": [
+                "4.3A"
+              ],
+              "specification_statement": "Identify lines and order of rotational symmetry of a two-dimensional figure",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-4",
+          "specification_section": "4.4",
+          "name": "Measures",
+          "skills": [
+            {
+              "id": "4ma1-4-4-a",
+              "name": "Read measuring scales",
+              "specification_references": [
+                "4.4A"
+              ],
+              "specification_statement": "Interpret scales on measuring instruments",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-4-b",
+              "name": "Time intervals",
+              "specification_references": [
+                "4.4B"
+              ],
+              "specification_statement": "Calculate time intervals using 12-hour and 24-hour clocks",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-4-c",
+              "name": "Estimate measures",
+              "specification_references": [
+                "4.4C"
+              ],
+              "specification_statement": "Make sensible estimates of measures",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-4-d",
+              "name": "Angle measure and bearings",
+              "specification_references": [
+                "4.4D"
+              ],
+              "specification_statement": "Understand angle measure, including three-figure bearings",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-4-e",
+              "name": "Measure angles",
+              "specification_references": [
+                "4.4E"
+              ],
+              "specification_statement": "Measure an angle to the nearest degree",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-4-f",
+              "name": "Speed, distance and time",
+              "specification_references": [
+                "4.4F"
+              ],
+              "specification_statement": "Use the relationship between average speed, distance and time",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-4-g",
+              "name": "Compound measures",
+              "specification_references": [
+                "4.4G"
+              ],
+              "specification_statement": "Use compound measures including speed, density and pressure",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-5",
+          "specification_section": "4.5",
+          "name": "Construction",
+          "skills": [
+            {
+              "id": "4ma1-4-5-a",
+              "name": "Measure and draw lengths",
+              "specification_references": [
+                "4.5A"
+              ],
+              "specification_statement": "Measure and draw lines to the nearest millimetre",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-5-b",
+              "name": "Construct triangles and 2D shapes",
+              "specification_references": [
+                "4.5B"
+              ],
+              "specification_statement": "Construct triangles and other 2D shapes using ruler, protractor and compasses",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-5-c",
+              "name": "Scale drawings",
+              "specification_references": [
+                "4.5C"
+              ],
+              "specification_statement": "Solve problems using scale drawings",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-5-d",
+              "name": "Construct bisectors",
+              "specification_references": [
+                "4.5D"
+              ],
+              "specification_statement": "Construct perpendicular bisectors and angle bisectors using straightedge and compasses",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-6",
+          "specification_section": "4.6",
+          "name": "Circle properties",
+          "skills": [
+            {
+              "id": "4ma1-4-6-a",
+              "name": "Circle vocabulary",
+              "specification_references": [
+                "4.6A"
+              ],
+              "specification_statement": "Recognise centre, radius, chord, diameter, circumference, tangent, arc, sector and segment",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-6-b",
+              "name": "Chord and tangent properties",
+              "specification_references": [
+                "4.6B"
+              ],
+              "specification_statement": "Use chord and tangent properties, including equal tangents and perpendicular bisectors through the centre",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-6-c",
+              "name": "Intersecting chord properties",
+              "specification_references": [
+                "4.6A"
+              ],
+              "specification_statement": "Understand and use internal and external intersecting chord properties",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-6-d",
+              "name": "Cyclic quadrilaterals",
+              "specification_references": [
+                "4.6B"
+              ],
+              "specification_statement": "Recognise a cyclic quadrilateral",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-6-e",
+              "name": "Circle angle theorems",
+              "specification_references": [
+                "4.6C"
+              ],
+              "specification_statement": "Use circle angle properties: centre angle, angle in a semicircle, same segment, opposite cyclic angles and alternate segment theorem",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-7",
+          "specification_section": "4.7",
+          "name": "Geometrical reasoning",
+          "skills": [
+            {
+              "id": "4ma1-4-7-a",
+              "name": "Informal geometric reasoning",
+              "specification_references": [
+                "4.7A"
+              ],
+              "specification_statement": "Give informal reasons for numerical solutions to geometric problems involving lines, chords, tangents, triangles or polygons",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-7-b",
+              "name": "Formal geometric justification",
+              "specification_references": [
+                "4.7A"
+              ],
+              "specification_statement": "Justify geometrical results using standard statements about lines, polygons and circles",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-8",
+          "specification_section": "4.8",
+          "name": "Trigonometry and Pythagoras' theorem",
+          "skills": [
+            {
+              "id": "4ma1-4-8-a",
+              "name": "Pythagoras in two dimensions",
+              "specification_references": [
+                "4.8A"
+              ],
+              "specification_statement": "Use Pythagoras theorem in two dimensions",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-b",
+              "name": "Right-triangle trigonometry",
+              "specification_references": [
+                "4.8B",
+                "4.8A"
+              ],
+              "specification_statement": "Use sine, cosine and tangent of acute angles to find lengths and angles in right-angled triangles",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-c",
+              "name": "2D trigonometry and bearings",
+              "specification_references": [
+                "4.8C"
+              ],
+              "specification_statement": "Apply trigonometry to two-dimensional problems, including bearings",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-d",
+              "name": "Trigonometry of obtuse angles",
+              "specification_references": [
+                "4.8A"
+              ],
+              "specification_statement": "Use sine, cosine and tangent of obtuse angles",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-e",
+              "name": "Elevation and depression",
+              "specification_references": [
+                "4.8B"
+              ],
+              "specification_statement": "Solve problems involving angles of elevation and depression",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-f",
+              "name": "Sine and cosine rules",
+              "specification_references": [
+                "4.8C"
+              ],
+              "specification_statement": "Use the sine rule and cosine rule for any triangle",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-g",
+              "name": "Pythagoras in three dimensions",
+              "specification_references": [
+                "4.8D"
+              ],
+              "specification_statement": "Use Pythagoras theorem in three dimensions",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-h",
+              "name": "Area of a triangle using sine",
+              "specification_references": [
+                "4.8E"
+              ],
+              "specification_statement": "Use the area formula ½ab sin C",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-8-i",
+              "name": "3D trigonometry",
+              "specification_references": [
+                "4.8F"
+              ],
+              "specification_statement": "Solve three-dimensional trigonometry problems, including angle between line and plane",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-9",
+          "specification_section": "4.9",
+          "name": "Mensuration",
+          "skills": [
+            {
+              "id": "4ma1-4-9-a",
+              "name": "Metric length and area conversions",
+              "specification_references": [
+                "4.9A"
+              ],
+              "specification_statement": "Convert measurements within the metric system, including linear and area units",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-9-b",
+              "name": "Perimeters of rectilinear shapes",
+              "specification_references": [
+                "4.9B"
+              ],
+              "specification_statement": "Find perimeters of shapes made from triangles and rectangles",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-9-c",
+              "name": "Areas of triangles and rectangles",
+              "specification_references": [
+                "4.9C"
+              ],
+              "specification_statement": "Find areas of simple shapes using triangle and rectangle formulae",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-9-d",
+              "name": "Areas of parallelograms and trapezia",
+              "specification_references": [
+                "4.9D"
+              ],
+              "specification_statement": "Find areas of parallelograms and trapezia",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-9-e",
+              "name": "Circles and semicircles",
+              "specification_references": [
+                "4.9E"
+              ],
+              "specification_statement": "Find circumference and area of circles and perimeter and area of semicircles",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-9-f",
+              "name": "Sectors",
+              "specification_references": [
+                "4.9A"
+              ],
+              "specification_statement": "Find perimeters and areas of sectors of circles",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-10",
+          "specification_section": "4.10",
+          "name": "3D shapes and volume",
+          "skills": [
+            {
+              "id": "4ma1-4-10-a",
+              "name": "Name 3D solids",
+              "specification_references": [
+                "4.10A"
+              ],
+              "specification_statement": "Recognise and name cubes, cuboids, prisms, pyramids, cylinders, spheres and cones",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-10-b",
+              "name": "Faces, edges and vertices",
+              "specification_references": [
+                "4.10B"
+              ],
+              "specification_statement": "Understand face, edge and vertex for 3D solids",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-10-c",
+              "name": "Surface area from triangles and rectangles",
+              "specification_references": [
+                "4.10C"
+              ],
+              "specification_statement": "Find surface area of simple shapes using triangle and rectangle area formulae",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-10-d",
+              "name": "Cylinder surface area",
+              "specification_references": [
+                "4.10D"
+              ],
+              "specification_statement": "Find the surface area of a cylinder",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-10-e",
+              "name": "Volumes of prisms",
+              "specification_references": [
+                "4.10E"
+              ],
+              "specification_statement": "Find volumes of prisms, including cuboids and cylinders",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-10-f",
+              "name": "Metric volume conversions",
+              "specification_references": [
+                "4.10F"
+              ],
+              "specification_statement": "Convert metric volume units",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-10-g",
+              "name": "Sphere and cone surface area and volume",
+              "specification_references": [
+                "4.10A"
+              ],
+              "specification_statement": "Find surface area and volume of spheres and right circular cones using formulae",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-4-11",
+          "specification_section": "4.11",
+          "name": "Similarity",
+          "skills": [
+            {
+              "id": "4ma1-4-11-a",
+              "name": "Properties of similar figures",
+              "specification_references": [
+                "4.11A"
+              ],
+              "specification_statement": "Use equal corresponding angle and proportional corresponding length properties of similar figures",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-11-b",
+              "name": "Maps and scale drawings",
+              "specification_references": [
+                "4.11B"
+              ],
+              "specification_statement": "Use and interpret maps and scale drawings",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-11-c",
+              "name": "Area scale factor",
+              "specification_references": [
+                "4.11A"
+              ],
+              "specification_statement": "Use the square relationship between corresponding lengths and areas of similar figures",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-11-d",
+              "name": "Volume scale factor",
+              "specification_references": [
+                "4.11B"
+              ],
+              "specification_statement": "Use the cube relationship between corresponding lengths and volumes of similar figures",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-4-11-e",
+              "name": "Similarity in problem solving",
+              "specification_references": [
+                "4.11C"
+              ],
+              "specification_statement": "Solve problems using area and volume ratios of similar figures",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vectors-transformations",
+      "name": "Vectors and transformation geometry",
+      "topics": [
+        {
+          "id": "topic-5-1",
+          "specification_section": "5.1",
+          "name": "Vectors",
+          "skills": [
+            {
+              "id": "4ma1-5-1-a",
+              "name": "Vector magnitude and direction",
+              "specification_references": [
+                "5.1A"
+              ],
+              "specification_statement": "Understand that a vector has magnitude and direction",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-1-b",
+              "name": "Vector notation",
+              "specification_references": [
+                "5.1B"
+              ],
+              "specification_statement": "Understand and use vector notation, including column vectors",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-1-c",
+              "name": "Scalar multiplication",
+              "specification_references": [
+                "5.1C"
+              ],
+              "specification_statement": "Multiply vectors by scalar quantities",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-1-d",
+              "name": "Vector addition and subtraction",
+              "specification_references": [
+                "5.1D"
+              ],
+              "specification_statement": "Add and subtract vectors",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-1-e",
+              "name": "Vector modulus",
+              "specification_references": [
+                "5.1E"
+              ],
+              "specification_statement": "Calculate the modulus of a vector",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-1-f",
+              "name": "Resultant vectors",
+              "specification_references": [
+                "5.1F"
+              ],
+              "specification_statement": "Find the resultant of two or more vectors",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-1-g",
+              "name": "Vector geometric proof",
+              "specification_references": [
+                "5.1G"
+              ],
+              "specification_statement": "Apply vector methods to simple geometrical proofs",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-5-2",
+          "specification_section": "5.2",
+          "name": "Transformations",
+          "skills": [
+            {
+              "id": "4ma1-5-2-a",
+              "name": "Specify rotations",
+              "specification_references": [
+                "5.2A"
+              ],
+              "specification_statement": "Understand that a rotation is specified by centre and angle",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-b",
+              "name": "Rotate shapes",
+              "specification_references": [
+                "5.2B"
+              ],
+              "specification_statement": "Rotate a shape about a point through a given angle",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-c",
+              "name": "Rotation direction and sign",
+              "specification_references": [
+                "5.2C"
+              ],
+              "specification_statement": "Use positive anticlockwise and negative clockwise angles of rotation",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-d",
+              "name": "Specify reflections",
+              "specification_references": [
+                "5.2D"
+              ],
+              "specification_statement": "Understand that a reflection is specified by its mirror line",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-e",
+              "name": "Reflect shapes and construct mirror lines",
+              "specification_references": [
+                "5.2E"
+              ],
+              "specification_statement": "Construct a mirror line and reflect a shape in a given line",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-f",
+              "name": "Specify translations",
+              "specification_references": [
+                "5.2F"
+              ],
+              "specification_statement": "Understand that a translation is specified by distance and direction",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-g",
+              "name": "Translate shapes",
+              "specification_references": [
+                "5.2G"
+              ],
+              "specification_statement": "Translate a shape",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-h",
+              "name": "Translation column vectors",
+              "specification_references": [
+                "5.2H"
+              ],
+              "specification_statement": "Use column vectors in translations",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-i",
+              "name": "Congruence under rigid transformations",
+              "specification_references": [
+                "5.2I"
+              ],
+              "specification_statement": "Understand that rotations, reflections and translations preserve length and angle and produce congruent shapes",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-j",
+              "name": "Specify enlargements",
+              "specification_references": [
+                "5.2J"
+              ],
+              "specification_statement": "Understand enlargement by centre and positive scale factor, including fractions",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-k",
+              "name": "Angle preservation in enlargement",
+              "specification_references": [
+                "5.2K"
+              ],
+              "specification_statement": "Understand that enlargements preserve angles but not lengths",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-l",
+              "name": "Enlarge shapes",
+              "specification_references": [
+                "5.2L"
+              ],
+              "specification_statement": "Enlarge a shape by a given scale factor, with or without a centre",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-5-2-m",
+              "name": "Describe transformations",
+              "specification_references": [
+                "5.2M"
+              ],
+              "specification_statement": "Identify and give complete descriptions of transformations",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistics-probability",
+      "name": "Statistics and probability",
+      "topics": [
+        {
+          "id": "topic-6-1",
+          "specification_section": "6.1",
+          "name": "Graphical representation of data",
+          "skills": [
+            {
+              "id": "4ma1-6-1-a",
+              "name": "Present data",
+              "specification_references": [
+                "6.1A"
+              ],
+              "specification_statement": "Present data using pictograms, bar charts, pie charts and two-way tables",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-1-b",
+              "name": "Tabulate data for statistical diagrams",
+              "specification_references": [
+                "6.1B"
+              ],
+              "specification_statement": "Use appropriate tabulation to construct statistical diagrams",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-1-c",
+              "name": "Interpret statistical diagrams",
+              "specification_references": [
+                "6.1C"
+              ],
+              "specification_statement": "Interpret statistical diagrams",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-1-d",
+              "name": "Histograms",
+              "specification_references": [
+                "6.1A"
+              ],
+              "specification_statement": "Construct and interpret histograms for continuous variables with unequal class intervals",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-1-e",
+              "name": "Cumulative frequency diagrams",
+              "specification_references": [
+                "6.1B"
+              ],
+              "specification_statement": "Construct cumulative frequency diagrams from tabulated data",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-1-f",
+              "name": "Use cumulative frequency diagrams",
+              "specification_references": [
+                "6.1C"
+              ],
+              "specification_statement": "Use cumulative frequency diagrams",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-6-2",
+          "specification_section": "6.2",
+          "name": "Statistical measures",
+          "skills": [
+            {
+              "id": "4ma1-6-2-a",
+              "name": "Averages",
+              "specification_references": [
+                "6.2A"
+              ],
+              "specification_statement": "Understand the concept of average",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-b",
+              "name": "Discrete data measures",
+              "specification_references": [
+                "6.2B"
+              ],
+              "specification_statement": "Calculate mean, median, mode and range for discrete data",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-c",
+              "name": "Grouped mean",
+              "specification_references": [
+                "6.2C"
+              ],
+              "specification_statement": "Calculate an estimate of the mean for grouped data",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-d",
+              "name": "Modal class",
+              "specification_references": [
+                "6.2D"
+              ],
+              "specification_statement": "Identify the modal class for grouped data",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-e",
+              "name": "Median from cumulative frequency",
+              "specification_references": [
+                "6.2A"
+              ],
+              "specification_statement": "Estimate the median from a cumulative frequency diagram",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-f",
+              "name": "Measures of spread",
+              "specification_references": [
+                "6.2B"
+              ],
+              "specification_statement": "Understand the concept of a measure of spread",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-g",
+              "name": "Interquartile range for discrete data",
+              "specification_references": [
+                "6.2C"
+              ],
+              "specification_statement": "Find the interquartile range for a discrete data set",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-2-h",
+              "name": "Interquartile range from cumulative frequency",
+              "specification_references": [
+                "6.2D"
+              ],
+              "specification_statement": "Estimate the interquartile range from a cumulative frequency diagram",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "topic-6-3",
+          "specification_section": "6.3",
+          "name": "Probability",
+          "skills": [
+            {
+              "id": "4ma1-6-3-a",
+              "name": "Probability language",
+              "specification_references": [
+                "6.3A"
+              ],
+              "specification_statement": "Understand outcomes, equal likelihood, events and randomness",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-b",
+              "name": "Probability scale",
+              "specification_references": [
+                "6.3B"
+              ],
+              "specification_statement": "Understand and use the probability scale from 0 to 1",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-c",
+              "name": "Theoretical probability models",
+              "specification_references": [
+                "6.3C"
+              ],
+              "specification_statement": "Use theoretical models to estimate or measure probability",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-d",
+              "name": "Venn diagram probabilities",
+              "specification_references": [
+                "6.3D"
+              ],
+              "specification_statement": "Find probabilities from a Venn diagram",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-e",
+              "name": "Sample spaces and events",
+              "specification_references": [
+                "6.3E"
+              ],
+              "specification_statement": "Understand sample spaces and events and determine event probability from a sample space",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-f",
+              "name": "List event outcomes systematically",
+              "specification_references": [
+                "6.3F"
+              ],
+              "specification_statement": "List outcomes for single and successive events systematically",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-g",
+              "name": "Estimate probability from data",
+              "specification_references": [
+                "6.3G"
+              ],
+              "specification_statement": "Estimate probabilities from previously collected data",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-h",
+              "name": "Complementary events",
+              "specification_references": [
+                "6.3H"
+              ],
+              "specification_statement": "Calculate the probability of the complement of an event",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-i",
+              "name": "Addition rule for mutually exclusive events",
+              "specification_references": [
+                "6.3I"
+              ],
+              "specification_statement": "Use the addition rule for mutually exclusive events",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-j",
+              "name": "Expected frequency",
+              "specification_references": [
+                "6.3J"
+              ],
+              "specification_statement": "Understand and use expected frequency",
+              "tiers": [
+                "Foundation",
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-k",
+              "name": "Tree diagrams",
+              "specification_references": [
+                "6.3A"
+              ],
+              "specification_statement": "Draw and use tree diagrams",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-l",
+              "name": "Independent events",
+              "specification_references": [
+                "6.3B"
+              ],
+              "specification_statement": "Find probabilities for two or more independent events",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-m",
+              "name": "Conditional probability",
+              "specification_references": [
+                "6.3C"
+              ],
+              "specification_statement": "Use simple conditional probability when combining events",
+              "tiers": [
+                "Higher"
+              ]
+            },
+            {
+              "id": "4ma1-6-3-n",
+              "name": "Probability problem solving",
+              "specification_references": [
+                "6.3D"
+              ],
+              "specification_statement": "Apply probability to simple problems",
+              "tiers": [
+                "Higher"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

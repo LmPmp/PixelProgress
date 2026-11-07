@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "import:questions": ".venv/bin/python scripts/import_approved_questions.py",
+    "bulk:import": ".venv/bin/python scripts/bulk_import_4ma1.py --complete",
+    "test:question-bank": "node --test tests/question-bank.test.mjs tests/landscape-theme.test.mjs",
+    "test:question-import": ".venv/bin/python -m unittest discover -s scripts -p 'test_approved_question_import.py' -v"
   },
   "dependencies": {
     "next": "16.4.5",
