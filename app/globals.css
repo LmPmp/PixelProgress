@@ -487,3 +487,18 @@ html[data-theme="night"] .progress-page { --pixel-neutral: #324665; --pixel-red:
   .header-actions { flex-wrap: wrap; gap: 0; }
   .site-nav a, .site-nav button, .nav-status { font-size: 9px; padding: 0 5px; }
 }
+
+.account-details { margin: 24px 0; overflow-wrap: anywhere; }
+.account-details dt { margin-top: 16px; font-size: 13px; color: var(--muted); }
+.account-details dd { margin: 4px 0 0; }
+.account-password { margin-top: 28px; }
+.account-password h2 { font-size: 18px; }
+.account-signout { margin-top: 24px; background: var(--canvas); color: var(--ink); }
+.forgot-password { justify-self: start; font-weight: 700; text-underline-offset: 3px; }
+@media (max-width: 800px) {
+  .header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .header-actions { display: contents; }
+  .header-actions > .theme-toggle { grid-column: 2; grid-row: 1; }
+  .site-nav { grid-column: 1 / -1; grid-row: 2; gap: 0 8px; }
+  .site-nav a, .nav-status { font-size: 11px; padding: 0 4px; }
+}

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { initializeApp, deleteApp } from 'firebase/app';
-import { getAuth, connectAuthEmulator, createUserWithEmailAndPassword, signOut, signInWithEmailAndPassword, sendPasswordResetEmail, confirmPasswordReset } from 'firebase/auth';
+import { getAuth, connectAuthEmulator, createUserWithEmailAndPassword, signOut, signInWithEmailAndPassword, sendPasswordResetEmail, confirmPasswordReset, GoogleAuthProvider, signInWithCredential, updateProfile, reload, verifyPasswordResetCode } from 'firebase/auth';
 import { getFirestore, connectFirestoreEmulator, doc, getDoc, getDocs, collection, terminate } from 'firebase/firestore';
 import { initializeTestEnvironment } from '@firebase/rules-unit-testing';
 import { setDoc } from 'firebase/firestore';
@@ -25,12 +25,18 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
     const password = 'Local-test-password-926';
     const first = client('first');
     const { user } = await createUserWithEmailAndPassword(first.auth, email, password);
+    await updateProfile(user, { displayName: 'Pixel Student' });
+    await reload(user);
+    assert.equal(user.displayName, 'Pixel Student');
+    assert.equal(user.providerData.some(provider => provider.providerId === 'password'), true);
+    assert.ok(user.metadata.creationTime);
     await saveResult(first.db, user.uid, question, 4);
     const firstSaved = (await getDoc(doc(first.db, 'users', user.uid, 'progress', question.id))).data();
     await signOut(first.auth);
     const second = client('fresh-client');
     const loggedIn = await signInWithEmailAndPassword(second.auth, email, password);
     assert.equal(loggedIn.user.uid, user.uid);
+    assert.equal(loggedIn.user.displayName, 'Pixel Student');
     assert.equal((await getDoc(doc(second.db, 'users', user.uid, 'progress', question.id))).data().marksAwarded, 4);
     await saveResult(second.db, user.uid, question, 6);
     const saved = await getDocs(collection(second.db, 'users', user.uid, 'progress'));
@@ -41,10 +47,32 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
     const codes = await (await fetch(`http://127.0.0.1:9099/emulator/v1/projects/${projectId}/oobCodes`)).json();
     const code = codes.oobCodes.find(code => code.email === email && code.requestType === 'PASSWORD_RESET');
     assert.ok(code);
+    assert.equal(await verifyPasswordResetCode(second.auth, code.oobCode), email);
+    await assert.rejects(verifyPasswordResetCode(second.auth, 'invalid-code'), { code: 'auth/invalid-action-code' });
     await confirmPasswordReset(second.auth, code.oobCode, 'Updated-test-password-927');
+    await assert.rejects(confirmPasswordReset(second.auth, code.oobCode, 'Another-password-928'), { code: 'auth/invalid-action-code' });
     await signOut(second.auth);
+    await assert.rejects(signInWithEmailAndPassword(second.auth, email, password));
     await signInWithEmailAndPassword(second.auth, email, 'Updated-test-password-927');
     assert.equal((await getDoc(doc(second.db, 'users', user.uid, 'progress', question.id))).data().marksAwarded, 6);
+    // The emulator accepts unsigned Google credentials; no real OAuth accounts are used.
+    const google = client('google-client');
+    const token = JSON.stringify({ sub: 'google-test-student', email: 'google-student@example.test', email_verified: true });
+    const credential = GoogleAuthProvider.credential(token);
+    const googleUser = (await signInWithCredential(google.auth, credential)).user;
+    assert.equal(googleUser.providerData[0].providerId, 'google.com');
+    assert.equal(googleUser.providerData.some(provider => provider.providerId === 'password'), false);
+    await updateProfile(googleUser, { displayName: 'Google Student' });
+    await reload(googleUser);
+    assert.equal(googleUser.displayName, 'Google Student');
+    await reload(second.auth.currentUser);
+    assert.equal(second.auth.currentUser.displayName, 'Pixel Student');
+    assert.equal((await getDocs(collection(google.db, 'users', googleUser.uid, 'progress'))).size, 0);
+    await assert.rejects(getDoc(doc(google.db, 'users', user.uid, 'progress', question.id)), { code: 'permission-denied' });
+    await saveResult(google.db, googleUser.uid, question, 3);
+    await signOut(google.auth);
+    await signInWithCredential(google.auth, credential);
+    assert.equal((await getDoc(doc(google.db, 'users', googleUser.uid, 'progress', question.id))).data().marksAwarded, 3);
   } finally {
     for (const { app, db } of clients) { await terminate(db); await deleteApp(app); }
     await environment.cleanup();

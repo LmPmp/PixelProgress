@@ -1,22 +1,10 @@
 'use client';
-import { useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import ThemeToggle from '@/components/ThemeToggle';
 import { useAccount } from '@/components/AccountProvider';
-import { accountError } from '@/lib/firebase/client';
 
 export default function SiteHeader() {
-  const { user, loading, logout } = useAccount();
-  const router = useRouter();
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-  async function logOut() {
-    setBusy(true); setError('');
-    try { await logout(); router.push('/'); }
-    catch (failure) { setError(accountError(failure)); }
-    finally { setBusy(false); }
-  }
+  const { user, loading } = useAccount();
   return (
     <header className="app-header">
       <div className="header-inner">
@@ -26,13 +14,11 @@ export default function SiteHeader() {
             <Link href="/">Home</Link>
             {/* Reloading also returns an open question viewer to the topic selector. */}
             <a href="/topics">Choose a Topic</a>
-            <Link href="/profile">My Progress</Link>
-            {loading ? <span className="nav-status">Loading…</span> : user ? <button type="button" disabled={busy} onClick={logOut}>{busy ? 'Logging out…' : 'Log out'}</button> : <Link href="/login">Log in</Link>}
+            {loading ? <span className="nav-status">Loading…</span> : user ? <><Link href="/profile">My Progress</Link><Link href="/account">My Account</Link></> : <Link href="/login">Log in</Link>}
           </nav>
           <ThemeToggle />
         </div>
       </div>
-      {error && <p className="header-error" role="alert">{error}</p>}
     </header>
   );
 }
