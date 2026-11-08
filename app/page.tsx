@@ -1,22 +1,19 @@
 import type { Metadata } from "next";
-import QuestionBank, { type QuestionArea } from "@/components/QuestionBank";
-import taxonomy from "@/data/taxonomy/4ma1.json";
-import questionIndex from "@/data/website/question-index.json";
-import type { PracticeQuestion } from "@/lib/question-bank.mjs";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "4MA1 Maths Bank | Past-paper question practice",
-  description: "Practise original Edexcel International GCSE Mathematics A questions by topic, with official mark schemes.",
+  title: "Pixel Progress | Maths, one question at a time.",
+  description: "Practise real IGCSE exam questions, organised by topic.",
 };
 
-const areas: QuestionArea[] = taxonomy.areas.map((area) => ({
-  id: area.id,
-  name: area.name,
-  topics: area.topics.map((topic) => ({ id: topic.id, name: topic.name })),
-}));
-
-const questions = questionIndex.questions as PracticeQuestion[];
-
 export default function Home() {
-  return <QuestionBank areas={areas} questions={questions} />;
+  return (
+    <div className="landing-page">
+      <section className="landing-intro" aria-labelledby="landing-title">
+        <h1 id="landing-title">Maths, one question at a time.</h1>
+        <p>Practise real IGCSE exam questions, organised by topic.</p>
+        <Link className="pixel-button button-primary landing-cta" href="/topics">Choose a topic <span aria-hidden="true">→</span></Link>
+      </section>
+    </div>
+  );
 }

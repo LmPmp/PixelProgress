@@ -2,12 +2,9 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import type { PracticeQuestion } from "@/lib/question-bank.mjs";
 import { nextQuestion, questionsForTopic, topicQuestionCounts } from "@/lib/question-bank.mjs";
 import { fittedSvgWidth } from "@/lib/svg-viewer.mjs";
-import AmbientLandscape from "@/components/AmbientLandscape";
-import ThemeToggle from "@/components/ThemeToggle";
 
 export interface QuestionTopic { id: string; name: string }
 export interface QuestionArea { id: string; name: string; topics: QuestionTopic[] }
@@ -97,20 +94,7 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
   })).filter((area) => area.topics.length > 0);
 
   return (
-    <main className="app-shell">
-      <AmbientLandscape />
-      <div className="app-interface">
-      <header className="app-header">
-        <div className="header-inner">
-          <Link className="brand" href="/" aria-label="Pixel Progress home">
-            <span className="brand-copy"><strong>Pixel Progress</strong></span>
-          </Link>
-          <div className="header-actions">
-            <ThemeToggle />
-          </div>
-        </div>
-      </header>
-
+    <>
       {!selectedTopic ? (
         <div className="home-page">
           <section className="browse-section" id="browse-topics">
@@ -177,7 +161,6 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
         </div>
       )}
 
-      </div>
-    </main>
+    </>
   );
 }
