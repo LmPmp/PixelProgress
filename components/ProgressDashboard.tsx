@@ -24,7 +24,7 @@ export default function ProgressDashboard({ areas, questions }: { areas: Questio
   const currentPage = Math.min(page, Math.max(0, Math.ceil(attempted.length / 20) - 1));
 
   if (account.loading) return <section className="progress-page surface-panel" role="status">Loading your account…</section>;
-  if (!account.configured) return <section className="progress-page surface-panel"><h1>My Progress</h1><p>Accounts are not available yet. You can still <Link href="/topics">practise every question</Link>.</p></section>;
+  if (!account.configured) return <section className="progress-page surface-panel"><h1>My Progress</h1><p>Account services are temporarily unavailable. You can still <Link href="/topics">practise every question</Link>.</p></section>;
   if (account.error) return <section className="progress-page surface-panel" role="alert">{account.error}</section>;
   if (!account.user) return <section className="progress-page surface-panel"><h1>Your pixel progress</h1><p>Log in to save your marks and see your private progress across every topic.</p><div className="account-links"><Link href="/login">Log in</Link><Link href="/signup">Create an account</Link></div></section>;
   if (loading) return <section className="progress-page surface-panel" role="status">Loading your progress…</section>;
