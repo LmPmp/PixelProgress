@@ -10,21 +10,32 @@
     "import:questions": ".venv/bin/python scripts/import_approved_questions.py",
     "bulk:import": ".venv/bin/python scripts/bulk_import_4ma1.py --complete",
     "test:question-bank": "node --test tests/question-bank.test.mjs tests/landscape-theme.test.mjs",
-    "test:question-import": ".venv/bin/python -m unittest discover -s scripts -p 'test_approved_question_import.py' -v"
+    "test:question-import": ".venv/bin/python -m unittest discover -s scripts -p 'test_approved_question_import.py' -v",
+    "test:progress": "node --test tests/progress.test.mjs",
+    "test:security": "firebase emulators:exec --only auth,firestore --project demo-pixel-progress \"node --test --test-concurrency=1 tests/firestore.rules.test.mjs tests/auth-progress.test.mjs\"",
+    "sync:progress-catalog": "node scripts/sync-progress-catalog.mjs"
   },
   "dependencies": {
+    "firebase": "12.19.0",
     "next": "16.4.5",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.5",
+    "firebase-admin": "^14.5.0",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "@firebase/app": "0.16.2",
+    "@firebase/app-compat": "0.5.18",
+    "@grpc/grpc-js": "^1.13.6"
   }
 }
