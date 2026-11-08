@@ -2,13 +2,16 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import MarksEntry from "@/components/MarksEntry";
+import { questionHref } from "@/lib/progress.mjs";
 import type { PracticeQuestion } from "@/lib/question-bank.mjs";
 import { nextQuestion, questionsForTopic, topicQuestionCounts } from "@/lib/question-bank.mjs";
 import { fittedSvgWidth } from "@/lib/svg-viewer.mjs";
 
 export interface QuestionTopic { id: string; name: string }
 export interface QuestionArea { id: string; name: string; topics: QuestionTopic[] }
-interface QuestionBankProps { areas: QuestionArea[]; questions: PracticeQuestion[] }
+interface QuestionBankProps { areas: QuestionArea[]; questions: PracticeQuestion[]; initialQuestionId?: string | null }
 interface SvgPageAsset { src: string; width: number; height: number }
 
 const areaColors = ["mint", "coral", "lavender", "blue", "yellow", "aqua"];
@@ -57,12 +60,27 @@ function SvgPages({ paths, label }: { paths: SvgPageAsset[]; label: string }) {
   );
 }
 
-export default function QuestionBank({ areas, questions }: QuestionBankProps) {
-  const [selectedTopic, setSelectedTopic] = useState<QuestionTopic | null>(null);
-  const [currentQuestion, setCurrentQuestion] = useState<PracticeQuestion | null>(null);
+export default function QuestionBank({ areas, questions, initialQuestionId }: QuestionBankProps) {
+  const initialQuestion = questions.find(question => question.id === initialQuestionId) ?? null;
+  const initialTopic = areas.flatMap(area => area.topics).find(topic => topic.id === initialQuestion?.primaryTopicId) ?? null;
+  const [selectedTopic, setSelectedTopic] = useState<QuestionTopic | null>(initialTopic);
+  const [currentQuestion, setCurrentQuestion] = useState<PracticeQuestion | null>(initialQuestion);
   const [remainingIds, setRemainingIds] = useState<string[]>([]);
   const [showMarkScheme, setShowMarkScheme] = useState(false);
   const [search, setSearch] = useState("");
+  const [requestedQuestionId, setRequestedQuestionId] = useState(initialQuestionId);
+
+  // Browser history and saved-question links select an exact question. Internal
+  // next-question navigation keeps the existing topic and no-repeat queue.
+  if (requestedQuestionId !== initialQuestionId) {
+    setRequestedQuestionId(initialQuestionId);
+    if (initialQuestion?.id !== currentQuestion?.id) {
+      setSelectedTopic(initialTopic);
+      setCurrentQuestion(initialQuestion);
+      setRemainingIds([]);
+      setShowMarkScheme(false);
+    }
+  }
 
   const topicIds = useMemo(() => areas.flatMap((area) => area.topics.map((topic) => topic.id)), [areas]);
   const counts = useMemo(() => topicQuestionCounts(questions, topicIds), [questions, topicIds]);
@@ -74,6 +92,7 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
     setCurrentQuestion(result.question);
     setRemainingIds(result.remainingIds);
     setShowMarkScheme(false);
+    if (result.question) window.history.pushState(null, "", questionHref(result.question.id));
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -84,6 +103,7 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
     setCurrentQuestion(result.question);
     setRemainingIds(result.remainingIds);
     setShowMarkScheme(false);
+    if (result.question) window.history.replaceState(null, "", questionHref(result.question.id));
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -97,6 +117,7 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
     <>
       {!selectedTopic ? (
         <div className="home-page">
+          {initialQuestionId && !initialQuestion && <p className="surface-panel" role="status">That question is no longer available. Choose a topic below.</p>}
           <section className="browse-section" id="browse-topics">
             <div className="section-heading">
               <div><h1>Choose a topic</h1><p className="section-intro">Practise past paper questions by topic.</p></div>
@@ -127,7 +148,7 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
         </div>
       ) : (
         <div className="practice-page">
-          <button type="button" onClick={() => { setSelectedTopic(null); setCurrentQuestion(null); setRemainingIds([]); setShowMarkScheme(false); }} className="back-link"><span aria-hidden="true">←</span> Back</button>
+          {initialQuestionId ? <Link href="/topics" className="back-link">← Back to topics</Link> : <button type="button" onClick={() => { setSelectedTopic(null); setCurrentQuestion(null); setRemainingIds([]); setShowMarkScheme(false); }} className="back-link"><span aria-hidden="true">←</span> Back</button>}
           {currentQuestion ? (
             <>
               <div className="practice-heading">
@@ -147,6 +168,8 @@ export default function QuestionBank({ areas, questions }: QuestionBankProps) {
                 <button type="button" onClick={() => setShowMarkScheme((visible) => !visible)} className="pixel-button button-secondary">{showMarkScheme ? "Hide mark scheme" : "Show mark scheme"}</button>
                 <button type="button" onClick={nextRandomQuestion} className="pixel-button button-primary">Next question <span aria-hidden="true">→</span></button>
               </div>
+
+              <MarksEntry key={currentQuestion.id} question={currentQuestion} />
 
               {showMarkScheme && (
                 <section className="question-panel mark-scheme-panel pixel-panel" aria-live="polite">

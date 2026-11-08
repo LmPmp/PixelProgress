@@ -1,6 +1,3 @@
-import { redirect } from "next/navigation";
-
-// Reserve this route until student profiles are available.
-export default function Profile() {
-  redirect("/topics");
-}
+import ProfileContent from '@/components/ProfileContent';
+export const metadata = { title: 'My Progress | Pixel Progress', robots: { index: false, follow: false } };
+export default function Profile() { return <ProfileContent />; }

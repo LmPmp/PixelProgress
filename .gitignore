@@ -81,3 +81,9 @@ service-account*.json
 .env
 .env.local
 .env.*.local
+
+# Firebase local emulator logs and cache
+.firebase/
+*-debug.log
+*-debug.*.log
+!.env.example

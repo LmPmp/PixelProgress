@@ -410,3 +410,80 @@ html[data-theme="night"] .mark-scheme-title { color: #e6edff; }
   .practice-heading { gap: 9px; margin-top: 4px; padding: 10px; }
   .mark-scheme-title { font-size: 15px; }
 }
+
+/* Private accounts and progress reuse the existing day/night surfaces. */
+.surface-panel { border: 2px solid var(--line); background: var(--paper); padding: 22px; color: var(--ink); }
+.surface-panel h1, .surface-panel h2, .surface-panel h3 { font-family: ui-monospace, "Courier New", monospace; letter-spacing: -0.045em; line-height: 1.25; }
+.surface-panel h1 { margin: 0 0 12px; font-size: clamp(25px, 4vw, 34px); }
+.surface-panel h2 { margin: 0 0 12px; font-size: 20px; }
+.surface-panel h3 { font-size: 16px; }
+.surface-panel p { line-height: 1.6; }
+.surface-panel a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.surface-panel a:focus-visible, .surface-panel button:focus-visible, .surface-panel input:focus-visible, .pixel-scroll:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.account-page { width: min(480px, calc(100% - 32px)); margin: 40px auto; }
+.account-form { display: grid; gap: 16px; }
+.account-form p { margin: 0; }
+.account-form label { display: grid; gap: 7px; font-weight: 700; }
+.account-form input, .marks-entry input { min-height: 44px; min-width: 0; width: 100%; border: 2px solid var(--line); background: var(--canvas); color: var(--ink); padding: 8px 10px; font: inherit; }
+.form-hint { color: var(--muted); font-size: 13px; }
+.form-error { color: #9e342b; }
+html[data-theme="night"] .form-error { color: #ffb3a7; }
+.account-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
+button:disabled { cursor: not-allowed; }
+.pixel-button:disabled { opacity: 0.65; transform: none; }
+.marks-entry { margin: 0 0 16px; padding: 14px; }
+.marks-entry-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.marks-entry input { width: 76px; }
+.marks-entry .pixel-button { width: auto; min-height: 44px; }
+.marks-entry p { margin: 8px 0 0; font-size: 14px; }
+.progress-page { width: min(1120px, calc(100% - 32px)); margin: 26px auto 48px; }
+.progress-page > .surface-panel + .surface-panel { margin-top: 18px; }
+.progress-overview > p { color: var(--muted); }
+.progress-totals { display: flex; flex-wrap: wrap; gap: 20px 36px; margin: 24px 0 30px; }
+.progress-totals dt { color: var(--muted); font-size: 13px; }
+.progress-totals dd { margin: 4px 0 0; font-family: ui-monospace, "Courier New", monospace; font-size: 26px; font-weight: 800; }
+.progress-areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.progress-areas button { display: grid; gap: 8px; min-height: 88px; border: 2px solid var(--line); background: var(--canvas); color: var(--ink); padding: 12px; text-align: left; cursor: pointer; }
+.progress-areas button[aria-pressed="true"] { border-color: var(--teal); }
+.progress-areas span { font-size: 12px; color: var(--muted); }
+.progress-page { --pixel-neutral: #e5dfd0; --pixel-red: #ce8378; --pixel-yellow: #dbc66b; --pixel-green: #6fa781; }
+html[data-theme="night"] .progress-page { --pixel-neutral: #324665; --pixel-red: #c98486; --pixel-yellow: #cbb967; --pixel-green: #76b08d; }
+.progress-pixel { display: inline-block; width: 28px; height: 28px; border: 1px solid color-mix(in srgb, var(--ink) 28%, transparent); border-radius: 0; padding: 0; flex: 0 0 auto; }
+.progress-pixel.neutral { background: var(--pixel-neutral); }
+.progress-pixel.red { background: var(--pixel-red); }
+.progress-pixel.yellow { background: var(--pixel-yellow); }
+.progress-pixel.green { background: var(--pixel-green); }
+.pixel-legend { display: flex; flex-wrap: wrap; gap: 10px 20px; padding: 0; margin: 18px 0; list-style: none; }
+.pixel-legend li { display: flex; align-items: center; gap: 7px; font-size: 12px; }
+.pixel-legend .progress-pixel { width: 14px; height: 14px; }
+.pixel-scroll { overflow-x: auto; padding: 5px; }
+.pixel-grid { display: grid; width: max-content; grid-template-columns: repeat(20, 28px); gap: 6px; }
+.pixel-grid button { cursor: pointer; }
+.pixel-grid button[aria-pressed="true"] { outline: 2px solid var(--ink); outline-offset: 2px; }
+.pixel-detail { min-height: 128px; margin-top: 18px; border-top: 1px solid var(--line); padding-top: 12px; }
+.pixel-detail p { margin: 6px 0; }
+.attempted-questions ul { list-style: none; margin: 0; padding: 0; }
+.attempted-questions li { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid var(--line); padding: 12px 0; font-size: 14px; }
+.attempted-questions li span { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
+.attempted-questions li strong { white-space: nowrap; font-family: ui-monospace, "Courier New", monospace; }
+.history-pagination { display: flex; gap: 16px; align-items: center; justify-content: space-between; margin-top: 16px; font-size: 13px; }
+.history-pagination button { border: 1px solid var(--line); background: var(--canvas); color: var(--ink); padding: 10px; }
+.site-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 2px; }
+.site-nav button, .nav-status { display: inline-flex; min-height: 44px; align-items: center; border: 0; padding: 0 10px; background: transparent; color: var(--ink); font-family: ui-monospace, "Courier New", monospace; font-size: 12px; font-weight: 800; }
+.site-nav button { cursor: pointer; }
+.site-nav button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.header-error { max-width: 1180px; margin: 0 auto; padding: 8px 14px; color: var(--ink); }
+@media (max-width: 800px) {
+  .header-inner { flex-wrap: wrap; gap: 6px; }
+  .header-actions { width: 100%; justify-content: space-between; }
+  .site-nav { gap: 0; }
+  .site-nav a, .site-nav button, .nav-status { font-size: 10px; padding: 0 6px; }
+  .progress-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .surface-panel { padding: 16px; }
+  .progress-areas { grid-template-columns: minmax(0, 1fr); }
+  .progress-areas button { min-height: 70px; }
+  .header-actions { flex-wrap: wrap; gap: 0; }
+  .site-nav a, .site-nav button, .nav-status { font-size: 9px; padding: 0 5px; }
+}

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import QuestionBank, { type QuestionArea } from "@/components/QuestionBank";
+import { Suspense } from "react";
+import type { QuestionArea } from "@/components/QuestionBank";
+import TopicsClient from "@/components/TopicsClient";
 import taxonomy from "@/data/taxonomy/4ma1.json";
 import questionIndex from "@/data/website/question-index.json";
 import type { PracticeQuestion } from "@/lib/question-bank.mjs";
@@ -18,5 +20,5 @@ const areas: QuestionArea[] = taxonomy.areas.map((area) => ({
 const questions = questionIndex.questions as PracticeQuestion[];
 
 export default function Topics() {
-  return <QuestionBank areas={areas} questions={questions} />;
+  return <Suspense fallback={<p className="home-page surface-panel" role="status">Loading questions…</p>}><TopicsClient areas={areas} questions={questions} /></Suspense>;
 }
