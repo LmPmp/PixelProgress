@@ -11,8 +11,10 @@ import { saveResult } from '../lib/firebase/save-result.mjs';
 test('real Auth emulator signup/login/reset and progress survives logout/login and fresh SDK instances', async () => {
   const projectId = 'demo-pixel-progress';
   const question = { id: 'auth-test-question', marks: 6 };
+  const p1Question = { id: 'wma11-2018-specimen-01-q01', marks: 6 };
   const environment = await initializeTestEnvironment({ projectId, firestore: { host: '127.0.0.1', port: 8080 } });
   await environment.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'questionCatalog', question.id), { maximumMarks: 6 }));
+  await environment.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'questionCatalog', p1Question.id), { maximumMarks: 6 }));
   const clients = [];
   function client(name) {
     const app = initializeApp({ projectId, apiKey: 'demo-api-key', authDomain: `${projectId}.firebaseapp.com` }, name);
@@ -43,6 +45,9 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
     assert.equal(saved.size, 1);
     assert.equal(saved.docs[0].data().marksAwarded, 6);
     assert.equal(saved.docs[0].data().firstAttemptedAt.toMillis(), firstSaved.firstAttemptedAt.toMillis());
+    await saveResult(second.db, user.uid, p1Question, 2);
+    assert.equal((await getDocs(collection(second.db, 'users', user.uid, 'progress'))).size, 2);
+    await assert.rejects(saveResult(second.db, user.uid, { ...p1Question, marks: 10 }, 8), { code: 'permission-denied' });
     await sendPasswordResetEmail(second.auth, email);
     const codes = await (await fetch(`http://127.0.0.1:9099/emulator/v1/projects/${projectId}/oobCodes`)).json();
     const code = codes.oobCodes.find(code => code.email === email && code.requestType === 'PASSWORD_RESET');
@@ -55,6 +60,7 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
     await assert.rejects(signInWithEmailAndPassword(second.auth, email, password));
     await signInWithEmailAndPassword(second.auth, email, 'Updated-test-password-927');
     assert.equal((await getDoc(doc(second.db, 'users', user.uid, 'progress', question.id))).data().marksAwarded, 6);
+    assert.equal((await getDoc(doc(second.db, 'users', user.uid, 'progress', p1Question.id))).data().marksAwarded, 2);
     // The emulator accepts unsigned Google credentials; no real OAuth accounts are used.
     const google = client('google-client');
     const token = JSON.stringify({ sub: 'google-test-student', email: 'google-student@example.test', email_verified: true });
@@ -69,6 +75,8 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
     assert.equal(second.auth.currentUser.displayName, 'Pixel Student');
     assert.equal((await getDocs(collection(google.db, 'users', googleUser.uid, 'progress'))).size, 0);
     await assert.rejects(getDoc(doc(google.db, 'users', user.uid, 'progress', question.id)), { code: 'permission-denied' });
+    await assert.rejects(getDoc(doc(google.db, 'users', user.uid, 'progress', p1Question.id)), { code: 'permission-denied' });
+    await assert.rejects(saveResult(google.db, user.uid, p1Question, 3), { code: 'permission-denied' });
     await saveResult(google.db, googleUser.uid, question, 3);
     await signOut(google.auth);
     await signInWithCredential(google.auth, credential);

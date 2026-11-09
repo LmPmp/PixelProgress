@@ -8,7 +8,7 @@ import type { PracticeQuestion } from '@/lib/question-bank.mjs';
 import type { QuestionArea } from '@/components/QuestionBank';
 
 export type ProgressQuestion = Pick<PracticeQuestion, 'id' | 'primaryTopicId' | 'marks' | 'exam' | 'questionNumber'>;
-export default function ProgressDashboard({ areas, questions }: { areas: QuestionArea[]; questions: ProgressQuestion[] }) {
+export default function ProgressDashboard({ areas, questions, practiceHref = "/topics" }: { areas: QuestionArea[]; questions: ProgressQuestion[]; practiceHref?: string }) {
   const account = useAccount();
   const { results, loading, error } = useProgress();
   const [areaId, setAreaId] = useState<string | null>(null);
@@ -24,7 +24,7 @@ export default function ProgressDashboard({ areas, questions }: { areas: Questio
   const currentPage = Math.min(page, Math.max(0, Math.ceil(attempted.length / 20) - 1));
 
   if (account.loading) return <section className="progress-page surface-panel" role="status">Loading your account…</section>;
-  if (!account.configured) return <section className="progress-page surface-panel"><h1>My Progress</h1><p>Account services are temporarily unavailable. You can still <Link href="/topics">practise every question</Link>.</p></section>;
+  if (!account.configured) return <section className="progress-page surface-panel"><h1>My Progress</h1><p>Account services are temporarily unavailable. You can still <Link href={practiceHref}>practise every question</Link>.</p></section>;
   if (account.error) return <section className="progress-page surface-panel" role="alert">{account.error}</section>;
   if (!account.user) return <section className="progress-page surface-panel"><h1>Your pixel progress</h1><p>Log in to save your marks and see your private progress across every topic.</p><div className="account-links"><Link href="/login">Log in</Link><Link href="/signup">Create an account</Link></div></section>;
   if (loading) return <section className="progress-page surface-panel" role="status">Loading your progress…</section>;
@@ -79,7 +79,7 @@ export default function ProgressDashboard({ areas, questions }: { areas: Questio
       </section>}
       <section className="surface-panel attempted-questions">
         <h2>Previously attempted</h2>
-        {!attempted.length ? <p>No marks saved yet. <Link href="/topics">Choose a topic</Link> to get started.</p> : <>
+        {!attempted.length ? <p>No marks saved yet. <Link href={practiceHref}>Choose a topic</Link> to get started.</p> : <>
           <ul>{attempted.slice(currentPage * 20, currentPage * 20 + 20).map(question => <li key={question.id}>
             <div><Link href={questionHref(question.id)}>{questionLabel(question)}</Link><span>{topicName(question.primaryTopicId)}</span></div>
             <strong>{results[question.id].marksAwarded} / {results[question.id].maximumMarks}</strong>

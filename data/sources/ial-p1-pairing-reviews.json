@@ -1,0 +1,13 @@
+{
+  "october-2020": {
+    "question_sha256": "a53a6c3dda61886b56d0423c541a63b6970bcf987723b97982dc39866e2678bf",
+    "mark_scheme_sha256": "7c385ab5d055e1c00a19732e8edaf2152cfbd85ed3ad3f941cbe4be750061b18",
+    "method": "All nine questions compared with the marking guidance; question numbers, mathematical data, answers and mark totals correspond. QP is printed May 2020; MS identifies October 2020. Both printed identities retained.",
+    "assessment_identity": {
+      "year": 2020,
+      "session": "October",
+      "variant": "01",
+      "code": "WMA11"
+    }
+  }
+}

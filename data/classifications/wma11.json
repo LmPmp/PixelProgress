@@ -1,0 +1,1353 @@
+{
+  "wma11-2019-january-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2019-january-01-q02": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2019-january-01-q03": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2019-january-01-q04": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-january-01-q05": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-january-01-q06": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-january-01-q07": {
+    "primaryTopicId": "p1-triangles",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-january-01-q08": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [
+      "p1-graphs"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-january-01-q09": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-january-01-q10": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-january-01-q11": {
+    "primaryTopicId": "p1-graphs",
+    "secondaryTopicIds": [
+      "p1-polynomials",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-january-01-q12": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-january-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2020-january-01-q02": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2020-january-01-q03": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2020-january-01-q04": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-january-01-q05": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-indices",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-january-01-q06": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2020-january-01-q07": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2020-january-01-q08": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-january-01-q09": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2020-january-01-q10": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [
+      "p1-graphs"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-january-01-q11": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-january-01-q01": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-january-01-q02": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-indices"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-january-01-q03": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 2
+  },
+  "wma11-2021-january-01-q04": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-january-01-q05": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-january-01-q06": {
+    "primaryTopicId": "p1-graphs",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-january-01-q07": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-polynomials",
+      "p1-indices"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-january-01-q08": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-january-01-q09": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 5
+  },
+  "wma11-2022-january-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2022-january-01-q02": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2022-january-01-q03": {
+    "primaryTopicId": "p1-surds",
+    "secondaryTopicIds": [
+      "p1-polynomials"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-january-01-q04": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-january-01-q05": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-january-01-q06": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-january-01-q07": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-transformations",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-january-01-q08": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-january-01-q09": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-january-01-q10": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-january-01-q01": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 2
+  },
+  "wma11-2023-january-01-q02": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2023-january-01-q03": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2023-january-01-q04": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2023-january-01-q05": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-january-01-q06": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-january-01-q07": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-transformations"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-january-01-q08": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-lines",
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2023-january-01-q09": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2023-january-01-q10": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-polynomials",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-january-01-q11": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-january-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2024-january-01-q02": {
+    "primaryTopicId": "p1-triangles",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2024-january-01-q03": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-january-01-q04": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-january-01-q05": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-january-01-q06": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-january-01-q07": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-january-01-q08": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [],
+    "difficulty": 4
+  },
+  "wma11-2024-january-01-q09": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-simultaneous"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-january-01-q10": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-january-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2025-january-01-q02": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-surds"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2025-january-01-q03": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-indices"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2025-january-01-q04": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-january-01-q05": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-january-01-q06": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-simultaneous",
+      "p1-transformations"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-january-01-q07": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-january-01-q08": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 5
+  },
+  "wma11-2025-january-01-q09": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-trig-graphs",
+      "p1-lines"
+    ],
+    "difficulty": 5
+  },
+  "wma11-2019-june-01-q01": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-june-01-q02": {
+    "primaryTopicId": "p1-surds",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-june-01-q03": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-june-01-q04": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-june-01-q05": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-june-01-q06": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-june-01-q07": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-june-01-q08": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-june-01-q09": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-june-01-q10": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-graphs",
+      "p1-transformations"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-june-01-q01": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-june-01-q02": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-indices",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-june-01-q03": {
+    "primaryTopicId": "p1-triangles",
+    "secondaryTopicIds": [
+      "p1-surds",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-june-01-q04": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2021-june-01-q05": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-june-01-q06": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-june-01-q07": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-lines"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-june-01-q08": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-june-01-q09": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-graphs"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-june-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2022-june-01-q02": {
+    "primaryTopicId": "p1-triangles",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2022-june-01-q03": {
+    "primaryTopicId": "p1-surds",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2022-june-01-q04": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2022-june-01-q05": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-lines",
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-june-01-q06": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-surds"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-june-01-q07": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-june-01-q08": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [],
+    "difficulty": 4
+  },
+  "wma11-2022-june-01-q09": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-june-01-q10": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-quadratics"
+    ],
+    "difficulty": 5
+  },
+  "wma11-2023-june-01-q01": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2023-june-01-q02": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2023-june-01-q03": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2023-june-01-q04": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-indices"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2023-june-01-q05": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-june-01-q06": {
+    "primaryTopicId": "p1-surds",
+    "secondaryTopicIds": [],
+    "difficulty": 4
+  },
+  "wma11-2023-june-01-q07": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [
+      "p1-lines"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2023-june-01-q08": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-integrals"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-june-01-q09": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [
+      "p1-trig-graphs",
+      "p1-graphs"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-june-01-q10": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-lines",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-june-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2024-june-01-q02": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [
+      "p1-surds"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-june-01-q03": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2024-june-01-q04": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-june-01-q05": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-june-01-q06": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-june-01-q07": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-june-01-q08": {
+    "primaryTopicId": "p1-graphs",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-june-01-q09": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-surds"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-june-01-q10": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-june-01-q11": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2025-june-01-q01": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2025-june-01-q02": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2025-june-01-q03": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2025-june-01-q04": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2025-june-01-q05": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-simultaneous",
+      "p1-surds"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2025-june-01-q06": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-june-01-q07": {
+    "primaryTopicId": "p1-graphs",
+    "secondaryTopicIds": [
+      "p1-polynomials",
+      "p1-simultaneous",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-june-01-q08": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-june-01-q09": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-transformations",
+      "p1-surds"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2025-june-01-q10": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-october-01-q01": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2019-october-01-q02": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-lines"
+    ],
+    "difficulty": 2
+  },
+  "wma11-2019-october-01-q03": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-simultaneous",
+      "p1-lines",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-october-01-q04": {
+    "primaryTopicId": "p1-triangles",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-october-01-q05": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-october-01-q06": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-october-01-q07": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-october-01-q08": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-surds",
+      "p1-indices"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2019-october-01-q09": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2019-october-01-q10": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-transformations",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2019-october-01-q11": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-october-01-q01": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2020-october-01-q02": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-surds",
+      "p1-graphs"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2020-october-01-q03": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-october-01-q04": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2020-october-01-q05": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [
+      "p1-trig-graphs"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2020-october-01-q06": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [],
+    "difficulty": 4
+  },
+  "wma11-2020-october-01-q07": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-october-01-q08": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-polynomials"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2020-october-01-q09": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q01": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q02": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q03": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [
+      "p1-lines"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q04": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q05": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q06": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-polynomials",
+      "p1-derivatives"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-october-01-q07": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-october-01-q08": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-tangents",
+      "p1-lines"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2021-october-01-q09": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2021-october-01-q10": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-october-01-q01": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-october-01-q02": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-polynomials"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-october-01-q03": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-lines"
+    ],
+    "difficulty": 2
+  },
+  "wma11-2022-october-01-q04": {
+    "primaryTopicId": "p1-polynomials",
+    "secondaryTopicIds": [
+      "p1-indices",
+      "p1-surds",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-october-01-q05": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2022-october-01-q06": {
+    "primaryTopicId": "p1-graphs",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2022-october-01-q07": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2022-october-01-q08": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 5
+  },
+  "wma11-2022-october-01-q09": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-tangents",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-october-01-q01": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2023-october-01-q02": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2023-october-01-q03": {
+    "primaryTopicId": "p1-surds",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2023-october-01-q04": {
+    "primaryTopicId": "p1-graphs",
+    "secondaryTopicIds": [
+      "p1-polynomials"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2023-october-01-q05": {
+    "primaryTopicId": "p1-triangles",
+    "secondaryTopicIds": [],
+    "difficulty": 4
+  },
+  "wma11-2023-october-01-q06": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-october-01-q07": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-october-01-q08": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-surds"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2023-october-01-q09": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2023-october-01-q10": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2023-october-01-q11": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-lines",
+      "p1-inequalities"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-october-01-q01": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2024-october-01-q02": {
+    "primaryTopicId": "p1-surds",
+    "secondaryTopicIds": [
+      "p1-indices"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-october-01-q03": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-integrals",
+      "p1-quadratics"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-october-01-q04": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-quadratics",
+      "p1-polynomials"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-october-01-q05": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-october-01-q06": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-inequalities"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-october-01-q07": {
+    "primaryTopicId": "p1-trig-graphs",
+    "secondaryTopicIds": [
+      "p1-transformations"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2024-october-01-q08": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-tangents"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2024-october-01-q09": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-derivatives",
+      "p1-inequalities",
+      "p1-transformations"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2018-specimen-01-q01": {
+    "primaryTopicId": "p1-derivatives",
+    "secondaryTopicIds": [
+      "p1-integrals"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2018-specimen-01-q02": {
+    "primaryTopicId": "p1-indices",
+    "secondaryTopicIds": [],
+    "difficulty": 2
+  },
+  "wma11-2018-specimen-01-q03": {
+    "primaryTopicId": "p1-simultaneous",
+    "secondaryTopicIds": [
+      "p1-quadratics"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2018-specimen-01-q04": {
+    "primaryTopicId": "p1-quadratics",
+    "secondaryTopicIds": [
+      "p1-lines"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2018-specimen-01-q05": {
+    "primaryTopicId": "p1-inequalities",
+    "secondaryTopicIds": [
+      "p1-graphs",
+      "p1-quadratics"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2018-specimen-01-q06": {
+    "primaryTopicId": "p1-transformations",
+    "secondaryTopicIds": [],
+    "difficulty": 3
+  },
+  "wma11-2018-specimen-01-q07": {
+    "primaryTopicId": "p1-integrals",
+    "secondaryTopicIds": [
+      "p1-indices"
+    ],
+    "difficulty": 3
+  },
+  "wma11-2018-specimen-01-q08": {
+    "primaryTopicId": "p1-lines",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2018-specimen-01-q09": {
+    "primaryTopicId": "p1-tangents",
+    "secondaryTopicIds": [
+      "p1-simultaneous"
+    ],
+    "difficulty": 4
+  },
+  "wma11-2018-specimen-01-q10": {
+    "primaryTopicId": "p1-radians",
+    "secondaryTopicIds": [
+      "p1-triangles"
+    ],
+    "difficulty": 4
+  }
+}

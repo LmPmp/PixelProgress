@@ -10,6 +10,11 @@ if (emulator && (!projectId.startsWith('demo-') || !/^(127\.0\.0\.1|localhost):\
 }
 if (!emulator && projectId.startsWith('demo-')) throw new Error('A demo project requires FIRESTORE_EMULATOR_HOST.');
 const { questions } = JSON.parse(await readFile(new URL('../data/website/question-index.json', import.meta.url), 'utf8'));
+if (process.argv.includes('--include-local-p1')) {
+  if (!emulator || !projectId.startsWith('demo-')) throw new Error('Local P1 catalogue may only be seeded into a demo emulator.');
+  const local = JSON.parse(await readFile(new URL('../data/output/ial-p1/question-index.json', import.meta.url), 'utf8'));
+  questions.push(...local.questions);
+}
 const unique = new Map();
 for (const q of questions) {
   if (!/^[a-zA-Z0-9_-]+$/.test(q.id) || !Number.isInteger(q.marks) || q.marks <= 0) throw new Error(`Invalid catalogue entry: ${q.id}`);
