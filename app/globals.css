@@ -15,13 +15,6 @@
   --lavender: #9371e4;
   --mint: #45aa78;
   --aqua: #27a6b4;
-  --cloud-lit: #ffffff;
-  --cloud-mid: #edf7ff;
-  --cloud-shadow: #c6ddf4;
-  --flower-stem: #367b50;
-  --flower-leaf: #66a75c;
-  --flower-petal: #fff9ef;
-  --flower-center: #f2c653;
   background: var(--canvas);
   color: var(--ink);
   font-family: Arial, Helvetica, sans-serif;
@@ -42,23 +35,21 @@ button, input { font: inherit; }
 button { color: inherit; }
 
 .app-shell { position: relative; isolation: isolate; min-height: 100vh; background: transparent; }
-.landscape-background { position: fixed; z-index: 0; inset: 0; overflow: hidden; background: #73bbeb; pointer-events: none; }
-.landscape-image { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; image-rendering: pixelated; transition: opacity 280ms ease; transform: scale(1.02); }
-.landscape-day { opacity: 1; }
-.landscape-background::before { position: absolute; z-index: 1; inset: 0; background-position: center center; background-size: cover; image-rendering: pixelated; content: ""; opacity: 0; transform: scale(1.02); transition: opacity 280ms ease; }
-html[data-theme="night"] .landscape-day { opacity: 0; }
-html[data-theme="night"] .landscape-background::before { background-image: url("/backgrounds/meadow-night.png"); opacity: 1; }
-.ambient-cloud { position: absolute; z-index: 2; width: clamp(132px, 16vw, 224px); height: auto; animation: cloud-drift 52s ease-in-out infinite alternate; }
-.cloud-one { top: 13%; left: 8%; }
-.cloud-two { top: 35%; right: 9%; width: clamp(108px, 12vw, 172px); animation-duration: 67s; animation-delay: -31s; }
-.pixel-star { position: absolute; z-index: 2; width: 3px; height: 3px; background: #e8f2ff; opacity: 0; box-shadow: 0 0 0 1px rgba(216, 233, 255, 0.2); }
-.star-one { top: 12%; left: 21%; animation-duration: 5.4s; }
-.star-two { top: 26%; left: 73%; animation-duration: 7s; animation-delay: -2s; }
-.star-three { top: 8%; right: 18%; animation-duration: 6.2s; animation-delay: -4s; }
-.ambient-flower { position: absolute; z-index: 2; bottom: -2px; width: clamp(24px, 3vw, 38px); height: auto; transform-origin: 50% 100%; animation: flower-sway 5.8s ease-in-out infinite alternate; }
-.flower-one { left: 13%; }
-.flower-two { left: 51%; animation-duration: 7.1s; animation-delay: -2.7s; }
-.flower-three { right: 12%; animation-duration: 6.4s; animation-delay: -4s; }
+.landscape-background { --scene-width: max(calc(100vw + 48px), calc((100lvh + 48px) * 16 / 9)); --scene-height: calc(var(--scene-width) * 9 / 16); --scene-left: calc((100% - var(--scene-width)) / 2); --scene-top: calc((100% - var(--scene-height)) / 2); position: fixed; z-index: 0; inset: 0; overflow: hidden; background: #229bed; pointer-events: none; }
+/* Both scenes share one registered canvas. CSS cover is a pre-hydration fallback;
+   the client snaps the common dimensions and offsets to whole source pixels. */
+.landscape-scene { position: absolute; width: var(--scene-width); height: var(--scene-height); left: var(--scene-left); top: var(--scene-top); }
+.landscape-layer { position: absolute; inset: 0; display: block; width: 100%; height: 100%; max-width: none; image-rendering: pixelated; }
+.landscape-depth-0 { transform: translateY(var(--depth-0, 0px)); }
+.landscape-depth-1 { transform: translateY(var(--depth-1, 0px)); }
+.landscape-depth-2 { transform: translateY(var(--depth-2, 0px)); }
+.landscape-depth-3 { transform: translateY(var(--depth-3, 0px)); }
+.landscape-night { display: none; }
+html[data-theme="night"] .landscape-day { display: none; }
+html[data-theme="night"] .landscape-night { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .landscape-layer { transform: none; }
+}
 .app-interface { position: relative; z-index: 1; min-height: 100vh; }
 .header-actions { display: flex; align-items: center; gap: 10px; }
 .theme-toggle { display: inline-flex; min-height: 37px; align-items: center; justify-content: center; gap: 7px; border: 1.5px solid var(--ink); background: var(--paper); padding: 0 10px; box-shadow: 2px 2px 0 var(--ink); color: var(--ink); font-family: ui-monospace, "Courier New", monospace; font-size: 10px; font-weight: 800; cursor: pointer; transition: transform 100ms ease, box-shadow 100ms ease, background-color 220ms ease, color 220ms ease; }
@@ -264,32 +255,6 @@ html[data-theme="night"] .question-panel { background: var(--line); }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation: none !important; }
 }
 
-@keyframes cloud-drift {
-  from { transform: translate3d(-5px, 0, 0); }
-  to { transform: translate3d(12px, 1px, 0); }
-}
-
-@keyframes flower-sway {
-  from { transform: rotate(-1.5deg); }
-  to { transform: rotate(1.5deg); }
-}
-
-@keyframes star-twinkle {
-  0%, 100% { opacity: 0.28; }
-  50% { opacity: 0.72; }
-}
-
-.ambient-cloud rect { fill: var(--cloud-lit); }
-.ambient-cloud rect:nth-of-type(1), .ambient-cloud rect:nth-of-type(5), .ambient-cloud rect:nth-of-type(6), .ambient-cloud rect:nth-of-type(10) { fill: var(--cloud-mid); }
-.ambient-cloud rect:nth-of-type(2), .ambient-cloud rect:nth-of-type(7) { fill: var(--cloud-shadow); }
-.ambient-flower rect:nth-of-type(1), .ambient-flower rect:nth-of-type(2), .ambient-flower rect:nth-of-type(3) { fill: var(--flower-stem); }
-.ambient-flower rect:nth-of-type(4), .ambient-flower rect:nth-of-type(5) { fill: var(--flower-leaf); }
-.ambient-flower rect:nth-of-type(6), .ambient-flower rect:nth-of-type(7), .ambient-flower rect:nth-of-type(8), .ambient-flower rect:nth-of-type(9) { fill: var(--flower-petal); }
-.ambient-flower rect:nth-of-type(10) { fill: var(--flower-center); }
-.landscape-background[data-page-hidden="true"] .ambient-cloud,
-.landscape-background[data-page-hidden="true"] .ambient-flower,
-.landscape-background[data-page-hidden="true"] .pixel-star { animation-play-state: paused; }
-
 html[data-theme="night"] {
   color-scheme: dark;
   --ink: #e5edff;
@@ -297,16 +262,8 @@ html[data-theme="night"] {
   --paper: #111f3c;
   --canvas: #0b1731;
   --line: #324665;
-  --cloud-lit: #a9c8ef;
-  --cloud-mid: #7699cb;
-  --cloud-shadow: #526f9f;
-  --flower-stem: #316448;
-  --flower-leaf: #477d56;
-  --flower-petal: #c8bfdc;
-  --flower-center: #d0ad68;
   background: var(--canvas);
 }
-html[data-theme="night"] .pixel-star { animation-name: star-twinkle; animation-timing-function: ease-in-out; animation-iteration-count: infinite; }
 html[data-theme="night"] body { background: var(--canvas); color: var(--ink); }
 html[data-theme="night"] .app-header, html[data-theme="night"] .app-footer { border-color: var(--line); background: rgba(13, 27, 53, 0.96); color: #b7c7e1; }
 html[data-theme="night"] .brand-mark { border-color: #dce6ff; background: #25395e; box-shadow: 3px 3px 0 #080f22; color: #f2d77e; }
@@ -502,3 +459,11 @@ html[data-theme="night"] .progress-page { --pixel-neutral: #324665; --pixel-red:
   .site-nav { grid-column: 1 / -1; grid-row: 2; gap: 0 8px; }
   .site-nav a, .nav-status { font-size: 11px; padding: 0 4px; }
 }
+
+.qualification-selector { max-width: 1060px; margin: 24px auto 0; }
+.qualification-selector h2 { margin: 0 0 12px; font-size: 16px; }
+.qualification-options { display: flex; flex-wrap: wrap; gap: 12px; }
+.qualification-options a { display: flex; align-items: center; min-height: 44px; border: 2px solid var(--line); padding: 10px 14px; color: var(--ink); text-decoration: none; font-size: 14px; }
+.qualification-options a[aria-current="page"] { border-color: var(--teal); background: var(--canvas); font-weight: 700; }
+.qualification-options a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+@media (max-width: 1100px) { .qualification-selector { margin-left: 16px; margin-right: 16px; } }

@@ -13,7 +13,12 @@
     "test:question-import": ".venv/bin/python -m unittest discover -s scripts -p 'test_approved_question_import.py' -v",
     "test:progress": "node --test tests/progress.test.mjs",
     "test:security": "firebase emulators:exec --only auth,firestore --project demo-pixel-progress \"node --test --test-concurrency=1 tests/firestore.rules.test.mjs tests/auth-progress.test.mjs\"",
-    "sync:progress-catalog": "node scripts/sync-progress-catalog.mjs"
+    "sync:progress-catalog": "node scripts/sync-progress-catalog.mjs",
+    "import:p1": ".venv/bin/python scripts/import_ial_p1.py",
+    "download:p1": ".venv/bin/python scripts/download_ial_p1.py",
+    "dev:p1": "PIXEL_PROGRESS_LOCAL_P1=true NEXT_PUBLIC_FIREBASE_API_KEY=demo-api-key NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=demo-pixel-progress.firebaseapp.com NEXT_PUBLIC_FIREBASE_PROJECT_ID=demo-pixel-progress NEXT_PUBLIC_FIREBASE_APP_ID=demo-app NEXT_PUBLIC_FIREBASE_USE_EMULATORS=true next dev --hostname 127.0.0.1 --port 3130",
+    "validate:p1": ".venv/bin/python scripts/validate_ial_p1.py",
+    "test:p1": ".venv/bin/python -m unittest discover -s scripts -p 'test_ial_p1.py' -v && node --test tests/p1-progress.test.mjs"
   },
   "dependencies": {
     "firebase": "12.19.0",

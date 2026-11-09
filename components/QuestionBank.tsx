@@ -11,7 +11,7 @@ import { fittedSvgWidth } from "@/lib/svg-viewer.mjs";
 
 export interface QuestionTopic { id: string; name: string }
 export interface QuestionArea { id: string; name: string; topics: QuestionTopic[] }
-interface QuestionBankProps { areas: QuestionArea[]; questions: PracticeQuestion[]; initialQuestionId?: string | null }
+interface QuestionBankProps { areas: QuestionArea[]; questions: PracticeQuestion[]; initialQuestionId?: string | null; topicsHref?: string }
 interface SvgPageAsset { src: string; width: number; height: number }
 
 const areaColors = ["mint", "coral", "lavender", "blue", "yellow", "aqua"];
@@ -60,7 +60,7 @@ function SvgPages({ paths, label }: { paths: SvgPageAsset[]; label: string }) {
   );
 }
 
-export default function QuestionBank({ areas, questions, initialQuestionId }: QuestionBankProps) {
+export default function QuestionBank({ areas, questions, initialQuestionId, topicsHref = "/topics" }: QuestionBankProps) {
   const initialQuestion = questions.find(question => question.id === initialQuestionId) ?? null;
   const initialTopic = areas.flatMap(area => area.topics).find(topic => topic.id === initialQuestion?.primaryTopicId) ?? null;
   const [selectedTopic, setSelectedTopic] = useState<QuestionTopic | null>(initialTopic);
@@ -148,7 +148,7 @@ export default function QuestionBank({ areas, questions, initialQuestionId }: Qu
         </div>
       ) : (
         <div className="practice-page">
-          {initialQuestionId ? <Link href="/topics" className="back-link">← Back to topics</Link> : <button type="button" onClick={() => { setSelectedTopic(null); setCurrentQuestion(null); setRemainingIds([]); setShowMarkScheme(false); }} className="back-link"><span aria-hidden="true">←</span> Back</button>}
+          {initialQuestionId ? <Link href={topicsHref} className="back-link">← Back to topics</Link> : <button type="button" onClick={() => { setSelectedTopic(null); setCurrentQuestion(null); setRemainingIds([]); setShowMarkScheme(false); }} className="back-link"><span aria-hidden="true">←</span> Back</button>}
           {currentQuestion ? (
             <>
               <div className="practice-heading">

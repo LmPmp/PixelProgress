@@ -109,7 +109,7 @@ def detect(doc, filename, load_page):
             # margin, with body-sized bold type. A regex alone is insufficient.
             spans = [s for s in line['spans'] if s['text'].strip()]
             first = spans[0]
-            match = re.match(r'^(\d{1,2})(?:\s|[.)]\s|$)', first['text'].strip())
+            match = re.match(r'^(\d{1,2})(?:\s|[.)](?:\s|$)|$)', first['text'].strip())
             if not match or line in p['furniture']:
                 continue
             x, y, _, bottom = first['bbox']

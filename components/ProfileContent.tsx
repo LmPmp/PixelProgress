@@ -1,8 +1,8 @@
-import ProgressDashboard from '@/components/ProgressDashboard';
-import taxonomy from '@/data/taxonomy/4ma1.json';
-import questionIndex from '@/data/website/question-index.json';
+import { Suspense } from 'react';
+import QualificationProgress from '@/components/QualificationProgress';
+import { qualificationBanks } from '@/lib/qualifications';
 export default function ProfileContent() {
-  // Only public metadata is passed to the client; marks require owner-authorized Firestore reads.
-  const questions = questionIndex.questions.map(({ id, primaryTopicId, marks, exam, questionNumber }) => ({ id, primaryTopicId, marks, exam, questionNumber }));
-  return <ProgressDashboard areas={taxonomy.areas} questions={questions} />;
+  // Each grid receives only its qualification's metadata; existing result IDs stay untouched.
+  const banks = qualificationBanks().map(bank => ({ ...bank, questions: bank.questions.map(({ id, primaryTopicId, marks, exam, questionNumber }) => ({ id, primaryTopicId, marks, exam, questionNumber })) }));
+  return <Suspense fallback={<p className="account-page surface-panel" role="status">Loading progress…</p>}><QualificationProgress banks={banks} /></Suspense>;
 }

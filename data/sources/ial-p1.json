@@ -1,0 +1,227 @@
+{
+  "qualification": "WMA11",
+  "archive_url": "https://www.physicsandmathstutor.com/a-level-maths-papers/edexcel-maths-ial-papers/",
+  "specification_url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/international-a-level-maths-spec.pdf",
+  "papers": [
+    {
+      "id": "january-2019",
+      "year": 2019,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2019 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2019 MS.pdf"
+    },
+    {
+      "id": "january-2020",
+      "year": 2020,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2020 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2020 MS.pdf"
+    },
+    {
+      "id": "january-2021",
+      "year": 2021,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2021 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2021 MS.pdf"
+    },
+    {
+      "id": "january-2022",
+      "year": 2022,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2022 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2022 MS.pdf",
+      "identity_linkage": {
+        "method": "shared PDF print reference",
+        "references": [
+          "P70482A"
+        ]
+      }
+    },
+    {
+      "id": "january-2023",
+      "year": 2023,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2023 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2023 MS.pdf",
+      "identity_linkage": {
+        "method": "shared PDF print reference",
+        "references": [
+          "P72066A"
+        ]
+      }
+    },
+    {
+      "id": "january-2024",
+      "year": 2024,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2024 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2024 MS.pdf"
+    },
+    {
+      "id": "january-2025",
+      "year": 2025,
+      "session": "January",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/January 2025 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/January 2025 MS.pdf"
+    },
+    {
+      "id": "june-2019",
+      "year": 2019,
+      "session": "June",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/June 2019 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/June 2019 MS.pdf"
+    },
+    {
+      "id": "june-2021",
+      "year": 2021,
+      "session": "June",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/June 2021 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/June 2021 MS.pdf",
+      "identity_linkage": {
+        "method": "shared PDF print reference",
+        "references": [
+          "P65792A"
+        ]
+      }
+    },
+    {
+      "id": "june-2022",
+      "year": 2022,
+      "session": "June",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/June 2022 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/June 2022 MS.pdf",
+      "identity_linkage": {
+        "method": "shared PDF print reference",
+        "references": [
+          "P69458A"
+        ]
+      }
+    },
+    {
+      "id": "june-2023",
+      "year": 2023,
+      "session": "June",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/June 2023 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/June 2023 MS.pdf"
+    },
+    {
+      "id": "june-2024",
+      "year": 2024,
+      "session": "June",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/June 2024 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/June 2024 MS.pdf"
+    },
+    {
+      "id": "june-2025",
+      "year": 2025,
+      "session": "June",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/June 2025 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/June 2025 MS.pdf"
+    },
+    {
+      "id": "october-2019",
+      "year": 2019,
+      "session": "October",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/October 2019 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/October 2019 MS.pdf"
+    },
+    {
+      "id": "october-2020",
+      "year": 2020,
+      "session": "October",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/October 2020 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/October 2020 MS.pdf",
+      "identity_linkage": {
+        "method": "All nine questions compared with the marking guidance; question numbers, mathematical data, answers and mark totals correspond. QP is printed May 2020; MS identifies October 2020. Both printed identities retained.",
+        "review_file": "data/sources/ial-p1-pairing-reviews.json"
+      }
+    },
+    {
+      "id": "october-2021",
+      "year": 2021,
+      "session": "October",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/October 2021 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/October 2021 MS.pdf",
+      "identity_linkage": {
+        "method": "shared PDF print reference",
+        "references": [
+          "P66645A"
+        ]
+      }
+    },
+    {
+      "id": "october-2022",
+      "year": 2022,
+      "session": "October",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/October 2022 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/October 2022 MS.pdf",
+      "identity_linkage": {
+        "method": "shared PDF print reference",
+        "references": [
+          "P72137A"
+        ]
+      }
+    },
+    {
+      "id": "october-2023",
+      "year": 2023,
+      "session": "October",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/October 2023 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/October 2023 MS.pdf"
+    },
+    {
+      "id": "october-2024",
+      "year": 2024,
+      "session": "October",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/October 2024 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/October 2024 MS.pdf"
+    },
+    {
+      "id": "specimen-2018",
+      "year": 2018,
+      "session": "Specimen",
+      "archive_variant": "standard",
+      "paper_variant": "01",
+      "question_paper_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/QP/Specimen 2018 QP.pdf",
+      "mark_scheme_url": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-IAL/Pure/P1/MS/Specimen 2018 MS.pdf"
+    }
+  ]
+}
