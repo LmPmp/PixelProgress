@@ -26,7 +26,7 @@ export function qualificationBanks(): QualificationBank[] {
     }
   }
   return [
-    { id: '4ma1', label: 'Edexcel International GCSE Mathematics A', areas: igcseTaxonomy.areas, questions: igcseIndex.questions },
-    { id: 'wma11', label: 'Edexcel International A Level Mathematics — Pure Mathematics 1', areas: p1Taxonomy.areas, questions },
+    { id: '4ma1', label: 'Edexcel IGCSE Maths', areas: igcseTaxonomy.areas, questions: igcseIndex.questions },
+    { id: 'wma11', label: 'Edexcel IAL Maths', areas: p1Taxonomy.areas, questions },
   ];
 }
