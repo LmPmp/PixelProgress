@@ -4,6 +4,8 @@ import path from 'node:path';
 import igcseTaxonomy from '@/data/taxonomy/4ma1.json';
 import p1Taxonomy from '@/data/taxonomy/wma11.json';
 import igcseIndex from '@/data/website/question-index.json';
+import sourceQuality from '@/data/website/source-quality.json';
+import { reviewedQuestions } from '@/lib/source-quality.mjs';
 import type { QualificationBank } from '@/lib/qualification-types';
 
 // P1 artwork and its index are local staging artifacts, never production inputs.
@@ -26,7 +28,7 @@ export function qualificationBanks(): QualificationBank[] {
     }
   }
   return [
-    { id: '4ma1', label: 'Edexcel International GCSE Mathematics A', areas: igcseTaxonomy.areas, questions: igcseIndex.questions },
-    { id: 'wma11', label: 'Edexcel International A Level Mathematics — Pure Mathematics 1', areas: p1Taxonomy.areas, questions },
+    { id: '4ma1', label: 'Edexcel IGCSE Maths', areas: igcseTaxonomy.areas, questions: reviewedQuestions(igcseIndex.questions, sourceQuality) },
+    { id: 'wma11', label: 'Edexcel IAL Maths', areas: p1Taxonomy.areas, questions: reviewedQuestions(questions, sourceQuality) },
   ];
 }

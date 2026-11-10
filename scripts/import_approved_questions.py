@@ -11,6 +11,7 @@ import re
 import shutil
 import tempfile
 import xml.etree.ElementTree as ET
+from source_quality import question_review_reason, flag_unreviewed_source
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -102,6 +103,7 @@ def build_question_index(root: Path, manifest: dict, classification_data: dict, 
     if not run_folder.is_relative_to(output_root):
         raise ValueError("Extraction run path escapes data/output.")
 
+    flag_unreviewed_source(root, manifest)
     entries = []
     copy_plan = []
     skipped = []
@@ -115,6 +117,9 @@ def build_question_index(root: Path, manifest: dict, classification_data: dict, 
         classification = by_question_id.get(qid)
         pair = question.get("mark_scheme")
         reasons = []
+        quality_reason = question_review_reason(root, manifest.get("source_sha256"), question, run_folder)
+        if quality_reason:
+            reasons.append(quality_reason)
         if not is_extraction_approved(question):
             reasons.append("extraction not approved or still flagged")
         if not is_pair_approved(pair):
