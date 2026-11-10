@@ -1,0 +1,74 @@
+{
+  "reviewDate": "2026-11-09",
+  "questionsAudited": 927,
+  "igcseQuestions": 726,
+  "p1Questions": 201,
+  "papersAudited": 60,
+  "affectedQuestions": 10,
+  "affectedPapers": [
+    {
+      "paper": "IAL P1 2018 specimen WMA11/01",
+      "questions": [
+        "wma11-2018-specimen-01-q01",
+        "wma11-2018-specimen-01-q02",
+        "wma11-2018-specimen-01-q03",
+        "wma11-2018-specimen-01-q04",
+        "wma11-2018-specimen-01-q05",
+        "wma11-2018-specimen-01-q06",
+        "wma11-2018-specimen-01-q07",
+        "wma11-2018-specimen-01-q08",
+        "wma11-2018-specimen-01-q09",
+        "wma11-2018-specimen-01-q10"
+      ],
+      "cause": "Handwritten solutions embedded as raster images in third-party source QP, including pen marks on diagrams. Not extraction-added ink or MS/QP mismatch.",
+      "replaced": 10,
+      "excluded": 0
+    }
+  ],
+  "replacedWithOfficialCleanCopies": 10,
+  "excludedPendingReplacement": 0,
+  "unresolvedManualReview": [],
+  "resolvedImageFlags": [
+    {
+      "id": "30cd3bce9b3b-q20-8ce4dc",
+      "finding": "Legitimate printed vase illustrations; retained unchanged"
+    },
+    {
+      "id": "1eaeee816729-q18-6549fa",
+      "finding": "Legitimate printed vase illustrations; retained unchanged"
+    }
+  ],
+  "replacementProvenance": {
+    "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/International-A-Level-Maths-SAMs1.pdf",
+    "compilation_path": "data/input/ial-p1/official-sams-2018.pdf",
+    "compilation_sha256": "93eb1cf3e086ddd1fe3bf792b942a51b511d511e2a1ea1df166bd371ac991628",
+    "pdf_pages": [
+      11,
+      36
+    ],
+    "old_source_sha256": "4d629e25ad09e53ba70464aaa8fb82ad9823931dfec91192038af6b6fbcc2a08",
+    "clean_source_path": "data/input/ial-p1/specimen-2018-qp-clean-official.pdf",
+    "clean_source_sha256": "7db64f80cbe0f114d7487e7499af1c5dcce438eb3ccf4456fa3cbcd8a1acee4c",
+    "questions": [
+      "wma11-2018-specimen-01-q01",
+      "wma11-2018-specimen-01-q02",
+      "wma11-2018-specimen-01-q03",
+      "wma11-2018-specimen-01-q04",
+      "wma11-2018-specimen-01-q05",
+      "wma11-2018-specimen-01-q06",
+      "wma11-2018-specimen-01-q07",
+      "wma11-2018-specimen-01-q08",
+      "wma11-2018-specimen-01-q09",
+      "wma11-2018-specimen-01-q10"
+    ],
+    "verification": "Same 26 QP pages and printed text, ignoring distributor watermark and equivalent typography; 10 matching question numbers/marks, total 75; visual review; mark scheme starts after selected pages."
+  },
+  "validation": {
+    "sourcePdfsMatchedBySha256": 60,
+    "originalServedSvgMismatches": 0,
+    "questionIdsClassificationsMarksPairingsPreserved": true,
+    "cleanQuestionsReprocessed": 0,
+    "activeReviewedQuestions": 927
+  },
+  "limitations": "Visual review plus structural inspection, not a perfect handwriting classifier. New or modified source/extraction/website assets fail closed pending explicit review."
+}

@@ -21,3 +21,13 @@ test('P1 and IGCSE pixels and results are independent for the same student', () 
   assert.ok(pixels.every(q => q.id.startsWith('wma11-')));
   assert.equal(questionHref(p1[0].id), `/topics?question=${p1[0].id}`);
 });
+
+test('P1 question width stays readable regardless of image height', async () => {
+  const { fittedSvgWidth } = await import('../lib/svg-viewer.mjs')
+  const short = { width: 470, height: 200 }
+  const tall = { width: 470, height: 1800 }
+  assert.equal(fittedSvgWidth(tall, 700, 800, 1, true), 700)
+  assert.equal(fittedSvgWidth(short, 700, 800, 1, true), 700)
+  assert.equal(fittedSvgWidth(tall, 320, 800, 1, true), 320)
+  assert.equal(fittedSvgWidth(tall, 700, 800, 1.25, true), 875)
+})

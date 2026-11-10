@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import MarksEntry from "@/components/MarksEntry";
@@ -16,7 +16,18 @@ interface SvgPageAsset { src: string; width: number; height: number }
 
 const areaColors = ["mint", "coral", "lavender", "blue", "yellow", "aqua"];
 
-function SvgPages({ paths, label }: { paths: SvgPageAsset[]; label: string }) {
+function SvgPages({ paths, label, fitWidth = false, fallback }: { paths: SvgPageAsset[]; label: string; fitWidth?: boolean; fallback?: SvgPageAsset[] }) {
+  const container = useRef<HTMLDivElement>(null);
+  const [containerWidth, setContainerWidth] = useState(0);
+  const [failed, setFailed] = useState(false);
+  const displayedPaths = failed && fallback?.length ? fallback : paths;
+
+  useEffect(() => {
+    if (!fitWidth || !container.current) return;
+    const observer = new ResizeObserver(([entry]) => setContainerWidth(entry.contentRect.width));
+    observer.observe(container.current);
+    return () => observer.disconnect();
+  }, [fitWidth]);
   const [zoom, setZoom] = useState<number | null>(null);
   const [viewport, setViewport] = useState({ width: 1024, height: 768 });
 
@@ -31,7 +42,7 @@ function SvgPages({ paths, label }: { paths: SvgPageAsset[]; label: string }) {
     setZoom(Math.min(3, Math.max(0.5, Math.round(nextZoom * 100) / 100)));
   }
 
-  const effectiveZoom = zoom ?? (viewport.width <= 640 ? 1 : 1.5);
+  const effectiveZoom = zoom ?? (fitWidth || viewport.width <= 640 ? 1 : 1.5);
 
   return (
     <div className="svg-viewer">
@@ -42,16 +53,17 @@ function SvgPages({ paths, label }: { paths: SvgPageAsset[]; label: string }) {
         <button type="button" onClick={() => setZoom(1)} className="zoom-control zoom-control-wide" aria-label="Fit to screen">Fit</button>
         <button type="button" onClick={() => setZoom(null)} className="zoom-control zoom-control-wide">Reset</button>
       </div>
-      <div className="svg-segments">
-        {paths.map((asset, index) => (
+      <div className="svg-segments" ref={container}>
+        {displayedPaths.map((asset, index) => (
           <figure className="svg-paper" key={asset.src}>
             <Image
               src={asset.src}
-              alt={`${label}${paths.length > 1 ? `, segment ${index + 1} of ${paths.length}` : ""}`}
+              alt={`${label}${displayedPaths.length > 1 ? `, segment ${index + 1} of ${displayedPaths.length}` : ""}`}
               width={asset.width}
               height={asset.height}
               unoptimized
-              style={{ width: `${fittedSvgWidth(asset, viewport.width, viewport.height, effectiveZoom)}px`, height: "auto" }}
+              onError={fallback?.length && !failed ? () => setFailed(true) : undefined}
+              style={{ width: `${fittedSvgWidth(asset, fitWidth ? containerWidth || viewport.width - 56 : viewport.width, viewport.height, effectiveZoom, fitWidth)}px`, height: "auto" }}
             />
           </figure>
         ))}
@@ -161,7 +173,13 @@ export default function QuestionBank({ areas, questions, initialQuestionId, topi
               </div>
 
               <section className="question-panel pixel-panel">
-                <SvgPages paths={currentQuestion.compactQuestionSvgs?.length ? currentQuestion.compactQuestionSvgs : currentQuestion.questionSvgs} label={`Question ${currentQuestion.questionNumber}`} />
+                <SvgPages
+                  key={currentQuestion.id.startsWith("wma11-") ? currentQuestion.id : "question"}
+                  fitWidth={currentQuestion.id.startsWith("wma11-")}
+                  fallback={currentQuestion.id.startsWith("wma11-") ? currentQuestion.questionSvgs : undefined}
+                  paths={currentQuestion.compactQuestionSvgs?.length ? currentQuestion.compactQuestionSvgs : currentQuestion.questionSvgs}
+                  label={`Question ${currentQuestion.questionNumber}`}
+                />
               </section>
 
               <div className="practice-actions">
