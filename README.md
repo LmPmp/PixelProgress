@@ -62,6 +62,14 @@ npm run bulk:import
 
 The taxonomy JSON and classification metadata are versioned under `data/taxonomy/` and `data/classifications/`. Extraction manifests and generated display art are local working data and must be recreated by the pipeline. Compact SVGs are derived from, and never replace, the original extracted question SVGs.
 
+To refresh only the existing local IAL P1 bank, without downloading, extracting or classifying papers, run:
+
+```bash
+.venv/bin/python scripts/compact_question_display.py --ial-p1
+```
+
+This updates `data/output/ial-p1/assets/*/compact.svg`, the local P1 index and `data/output/ial-p1/compact-display-report.json`. It removes answer-line text from in-memory PDF copies, crops exam furniture, and stacks content bands while preserving diagrams, grids and any handwritten mathematics in the source. Original extracted PDFs/SVGs and the IGCSE bank remain untouched. P1 assets stay outside `public/` and are served only through the existing localhost-only route.
+
 ## Tests and validation
 
 ```bash

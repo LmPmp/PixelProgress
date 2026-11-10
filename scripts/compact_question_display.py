@@ -5,6 +5,9 @@ For every imported question, this renders each extracted PDF segment to an
 analysis bitmap, identifies content bands and answer-only dotted leaders, then
 clips and vertically reflows the original vector SVG artwork. The bitmap is
 never used as a published asset and the source SVGs are never modified.
+Use --ial-p1 for the separate local-only P1 index. P1 display SVGs are exported
+from in-memory copies of the original PDFs after text-only answer-line removal;
+this preserves vector artwork and any handwriting overlaid on the writing lines.
 """
 from __future__ import annotations
 
@@ -81,13 +84,45 @@ def _answer_leader_rects(page: pymupdf.Page) -> list[pymupdf.Rect]:
     return leaders
 
 
-def content_regions(page: pymupdf.Page) -> tuple[list[pymupdf.Rect], list[pymupdf.Rect]]:
+def p1_cleanup_rects(page: pymupdf.Page) -> list[pymupdf.Rect]:
+    """Mask exam furniture using text and page-frame geometry, never grid density."""
+    rects = []
+    w, h = page.rect.width, page.rect.height
+    for block in page.get_text("dict").get("blocks", []):
+        for line in block.get("lines", []):
+            text = "".join(span["text"] for span in line["spans"]).strip()
+            if re.fullmatch(r"(?:blank|Question \d+ continued|Question \d+ continues on the next page|Answer ALL questions\.\s+Write your answers in the spaces provided\.)", text, re.I):
+                rects.append(pymupdf.Rect(line["bbox"]))
+    for drawing in page.get_drawings():
+        for item in drawing["items"]:
+            if item[0] != "l":
+                continue
+            a, b = item[1:]
+            # The examiner's gutter is outside the question body, bounded by
+            # a near-full-height rule. A coordinate grid is never treated as it.
+            if abs(a.x - b.x) < .1 and .9 * w < a.x < w and abs(a.y - b.y) > .7 * h:
+                rects.append(pymupdf.Rect(a.x - 1.5, 0, w, h))
+            if abs(a.y - b.y) < .1 and abs(a.x - b.x) > .8 * w and (a.y < 4 or a.y > h - 8):
+                rects.append(pymupdf.Rect(0, a.y - 2, w, a.y + 2))
+    return rects
+
+
+def content_regions(page: pymupdf.Page, *, ial_p1: bool = False) -> tuple[list[pymupdf.Rect], list[pymupdf.Rect]]:
     """Detect printed-content runs and large internal gaps from rendered pixels."""
+    if ial_p1:
+        # Delete only the answer-line text in this in-memory PDF. Rectangle
+        # whiteouts would erase overlaid handwriting, diagrams or scanned ink.
+        for rect in _answer_leader_rects(page):
+            page.add_redact_annot(rect, fill=False)
+        if page.first_annot:
+            page.apply_redactions(images=0, graphics=0, text=0)
     pix = page.get_pixmap(matrix=pymupdf.Matrix(1, 1), alpha=False, annots=False)
     channels = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, pix.n)
     grey = np.min(channels[:, :, :3], axis=2)
     mask = grey < INK_THRESHOLD
     leaders = _answer_leader_rects(page)
+    if ial_p1:
+        leaders += p1_cleanup_rects(page)
     sx, sy = pix.width / page.rect.width, pix.height / page.rect.height
     for rect in leaders:
         # Remove only the printed leader glyphs from the analysis mask. Adjacent
@@ -96,16 +131,31 @@ def content_regions(page: pymupdf.Page) -> tuple[list[pymupdf.Rect], list[pymupd
         x1 = min(pix.width, int(math.ceil(rect.x1 * sx + 1)))
         y0 = max(0, int(math.floor(rect.y0 * sy - 1)))
         y1 = min(pix.height, int(math.ceil(rect.y1 * sy + 1)))
-        mask[y0:y1, x0:x1] = False
+        if x1 > x0 and y1 > y0:
+            mask[y0:y1, x0:x1] = False
 
     # Ignore the crop renderer's faint outer shadow. The surrounding SVG clip
     # still gets a small safety margin around detected artwork.
-    edge = min(EDGE_IGNORE_PX, max(0, min(pix.width, pix.height) // 8))
+    edge = min(4 if ial_p1 else EDGE_IGNORE_PX, max(0, min(pix.width, pix.height) // 8))
     mask[:edge, :] = False
     mask[-edge:, :] = False
     mask[:, :edge] = False
     mask[:, -edge:] = False
+    # Keep the full vertical extent of mathematical vector artwork, including
+    # empty grids, tables and separated parts of a diagram.
+    protected = []
+    if ial_p1:
+        for drawing in page.get_drawings():
+            rect = drawing["rect"] & page.rect
+            if rect.is_empty or rect.width > page.rect.width * .95 or rect.height > page.rect.height * .95:
+                continue
+            if any(removed.contains(rect) for removed in leaders):
+                continue
+            if rect.height > 18:
+                protected.append(rect)
     row_counts = mask.sum(axis=1)
+    for rect in protected:
+        row_counts[max(edge, int(rect.y0 * sy)):min(pix.height - edge, math.ceil(rect.y1 * sy))] = 1
     active = np.flatnonzero(row_counts > 0)
     if not len(active):
         return [], leaders
@@ -141,6 +191,12 @@ def content_regions(page: pymupdf.Page) -> tuple[list[pymupdf.Rect], list[pymupd
         page.rect.x1,
         min(page.rect.y1, end * scale_y + REGION_PADDING_POINTS),
     ))
+    if ial_p1:
+        columns = np.flatnonzero(mask.any(axis=0))
+        if len(columns):
+            x0 = max(0, columns[0] / sx - REGION_PADDING_POINTS)
+            x1 = min(page.rect.width, (columns[-1] + 1) / sx + REGION_PADDING_POINTS)
+            regions = [pymupdf.Rect(x0, r.y0, x1, r.y1) for r in regions]
     return regions, leaders
 
 
@@ -165,7 +221,9 @@ def build_compact_svg(run_dir: Path, question: dict, output: Path) -> tuple[int,
     segments = question.get("segments") or []
     if not segments:
         raise ValueError("question has no extracted segments")
-    sources: list[tuple[Path, float, float, pymupdf.Rect, list[pymupdf.Rect]]] = []
+    ial_p1 = question.get("id", "").startswith("wma11-")
+    sources = []
+    cleaned_svgs = {}
     original_height = 0.0
     width = 0.0
     for segment in segments:
@@ -180,10 +238,12 @@ def build_compact_svg(run_dir: Path, question: dict, output: Path) -> tuple[int,
             if len(document) != 1:
                 raise ValueError(f"expected one-page segment PDF: {pdf_relative}")
             page = document[0]
-            regions, leaders = content_regions(page)
-            if not regions:
+            regions, leaders = content_regions(page, ial_p1=ial_p1)
+            if not regions and not ial_p1:
                 raise ValueError(f"no visible content detected in {pdf_relative}")
             page_width, page_height = page.rect.width, page.rect.height
+            if ial_p1:
+                cleaned_svgs[svg_path] = ET.fromstring(page.get_svg_image(text_as_path=True))
         svg_root = ET.parse(svg_path).getroot()
         viewbox = [float(n) for n in svg_root.attrib.get("viewBox", "").split()]
         if len(viewbox) != 4:
@@ -202,6 +262,16 @@ def build_compact_svg(run_dir: Path, question: dict, output: Path) -> tuple[int,
         width = max(width, svg_width)
         original_height += svg_height
 
+    if ial_p1:
+        all_regions = [r for _, _, _, regions, _ in sources for r in regions]
+        if not all_regions:
+            raise ValueError("no question content remains after P1 cleanup")
+        left, right = min(r.x0 for r in all_regions), max(r.x1 for r in all_regions)
+        width = right - left
+        for _, _, _, regions, _ in sources:
+            for region in regions:
+                region.x0, region.x1 = left, right
+
     band_count = sum(len(regions) for _, _, _, regions, _ in sources)
     compact_height = sum(r.height for _, _, _, regions, _ in sources for r in regions)
     compact_height += REGION_GAP_POINTS * max(0, band_count - 1)
@@ -216,14 +286,19 @@ def build_compact_svg(run_dir: Path, question: dict, output: Path) -> tuple[int,
     })
     y = 0.0
     for segment_index, (source_path, source_width, _source_height, regions, leaders) in enumerate(sources, start=1):
-        source_root = ET.parse(source_path).getroot()
+        source_root = cleaned_svgs[source_path] if ial_p1 else ET.parse(source_path).getroot()
         for region_index, region in enumerate(regions, start=1):
-            child = ET.SubElement(root, f"{{{namespace}}}svg", {
-                "x": "0", "y": f"{y:.3f}", "width": f"{source_width:.3f}",
-                "height": f"{region.height:.3f}",
-                "viewBox": f"0 {region.y0:.3f} {source_width:.3f} {region.height:.3f}",
-                "preserveAspectRatio": "none",
-            })
+            if ial_p1:
+                child = ET.SubElement(root, f"{{{namespace}}}g", {
+                    "transform": f"translate({-region.x0:.3f} {y - region.y0:.3f})",
+                })
+            else:
+                child = ET.SubElement(root, f"{{{namespace}}}svg", {
+                    "x": "0", "y": f"{y:.3f}", "width": f"{width:.3f}",
+                    "height": f"{region.height:.3f}",
+                    "viewBox": f"{region.x0:.3f} {region.y0:.3f} {width:.3f} {region.height:.3f}",
+                    "preserveAspectRatio": "none",
+                })
             cloned_root = copy.deepcopy(source_root)
             identifiers = {element.attrib["id"] for element in cloned_root.iter() if "id" in element.attrib}
             prefix = f"s{segment_index}b{region_index}_"
@@ -237,8 +312,18 @@ def build_compact_svg(run_dir: Path, question: dict, output: Path) -> tuple[int,
                     element.attrib[name] = value
                 if element.text:
                     element.text = re.sub(r"url\(#([^)]+)\)", lambda match: f"url(#{prefix}{match.group(1)})", element.text)
+            # Explicit clipping is needed: original exports can contain artwork
+            # outside their viewBox, and nested SVG viewport clipping varies by renderer.
+            clip_id = prefix + "content_clip"
+            defs = ET.SubElement(child, f"{{{namespace}}}defs")
+            clip = ET.SubElement(defs, f"{{{namespace}}}clipPath", {"id": clip_id})
+            ET.SubElement(clip, f"{{{namespace}}}rect", {
+                "x": f"{region.x0:.3f}", "y": f"{region.y0:.3f}",
+                "width": f"{width:.3f}", "height": f"{region.height:.3f}",
+            })
+            artwork = ET.SubElement(child, f"{{{namespace}}}g", {"clip-path": f"url(#{clip_id})"})
             for node in list(cloned_root):
-                child.append(node)
+                artwork.append(node)
             # White out only detected answer-leader glyphs that intersect this
             # band. The source SVG remains untouched and mathematical artwork
             # outside each precise glyph box stays vector-faithful.
@@ -283,12 +368,46 @@ def load_manifests(index: dict) -> dict[str, tuple[Path, dict]]:
     return result
 
 
+def compact_p1() -> int:
+    """Rebuild only local P1 display assets from existing extraction checkpoints."""
+    base = ROOT / "data/output/ial-p1"
+    index_path = base / "question-index.json"
+    index = json.loads(index_path.read_text())
+    sources = {}
+    for path in sorted((base / "papers").glob("*/manifest.json")):
+        for question in json.loads(path.read_text())["questions"]:
+            if question["id"] in sources:
+                raise ValueError("duplicate P1 source ID")
+            sources[question["id"]] = question
+    compacted, retained = [], []
+    for record in index["questions"]:
+        qid = record["id"]
+        if not re.fullmatch(r"wma11-[a-z0-9-]+", qid):
+            raise ValueError("unexpected P1 question ID")
+        target = base / "assets" / qid / "compact.svg"
+        try:
+            width, height, ratio, removed, bands, whitespace = build_compact_svg(base, sources[qid], target)
+            record["compactQuestionSvgs"] = [{"src": f"/local-p1-assets/{qid}/compact.svg", "width": width, "height": height}]
+            compacted.append({"id": qid, "width": width, "height": height, "height_ratio": round(ratio, 4), "content_bands": bands, "removed_regions": removed})
+        except Exception as exc:
+            record.pop("compactQuestionSvgs", None)
+            retained.append({"id": qid, "reason": str(exc)})
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n")
+    report = {"questions_compacted": len(compacted), "questions_retained_original": len(retained), "compacted": compacted, "retained": retained}
+    (base / "compact-display-report.json").write_text(json.dumps(report, indent=2) + "\n")
+    print(json.dumps({k: report[k] for k in ("questions_compacted", "questions_retained_original")}))
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ial-p1", action="store_true", help="Rebuild only the local P1 bank; never writes public assets")
     parser.add_argument("--index", type=Path, default=INDEX)
     parser.add_argument("--output", type=Path, default=OUTPUT)
     parser.add_argument("--report", type=Path, default=REPORT)
     args = parser.parse_args()
+    if args.ial_p1:
+        return compact_p1()
     index = json.loads(args.index.read_text(encoding="utf-8"))
     question_ids = [record.get("id") for record in index.get("questions", [])]
     if not all(question_ids) or len(question_ids) != len(set(question_ids)):

@@ -1,5 +1,7 @@
 """Approval filtering, SVG pairing and public asset staging regression tests."""
 import tempfile
+import json
+from source_quality import sha256, load_registry
 from pathlib import Path
 import unittest
 
@@ -24,12 +26,13 @@ class ApprovedQuestionImportTests(unittest.TestCase):
             question_svg = f"questions/{qid}.svg"
             mark_svg = f"mark-schemes/{qid}.svg"
             (self.run_folder / question_svg).write_text(SVG)
+            (self.run_folder / f"questions/{qid}.pdf").write_bytes(b"synthetic crop")
             (self.run_folder / mark_svg).write_text(SVG.replace("M0 0L10 10", "M0 10L10 0"))
             pair_status = "approved" if number != 3 else "proposed"
             classification_status = "approved" if number != 2 else "pending"
             self.questions.append({
                 "id": qid, "number": number, "total_marks": 4, "needs_review": False,
-                "problems": [], "segments": [{"page": number, "files": {"svg": question_svg}}],
+                "problems": [], "segments": [{"page": number, "files": {"svg": question_svg, "pdf": f"questions/{qid}.pdf"}}],
                 "mark_scheme": {"verification_status": pair_status, "identity_verified": True,
                                 "needs_review": False, "problems": [], "entry_number": number,
                                 "total_marks": 4, "segments": [{"page": number + 4, "files": {"svg": mark_svg}}]},
@@ -46,6 +49,31 @@ class ApprovedQuestionImportTests(unittest.TestCase):
             {"name": "Algebra", "topics": [{"id": "topic-algebra", "name": "Algebra"}]},
             {"name": "Number", "topics": [{"id": "topic-number", "name": "Number"}]},
         ]}
+
+        source = self.root / "data/input/january-paper.pdf"
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b"synthetic reviewed question source")
+        source_hash = sha256(source)
+        self.manifest["source_sha256"] = source_hash
+        reviews = {"sources": {source_hash: {"status": "clean", "path": "data/input/january-paper.pdf"}}, "questions": {}}
+        for q in self.questions:
+            files = [self.run_folder / name for name in q["segments"][0]["files"].values()]
+            reviews["questions"][q["id"]] = {"status": "clean", "sourceSha256": source_hash,
+                "extracted": {str(p.relative_to(self.root)): sha256(p) for p in files}}
+        self.quality_path = self.root / "data/website/source-quality.json"
+        self.quality_path.parent.mkdir(parents=True)
+        self.quality_path.write_text(json.dumps(reviews))
+        load_registry.cache_clear()
+
+    def test_unreviewed_source_is_excluded_even_with_approved_pair_and_classification(self):
+        self.quality_path.write_text('{}')
+        load_registry.cache_clear()
+        # Avoid scanning the deliberately non-PDF fixture; the direct source gate
+        # is checked independently from optional source discovery.
+        self.manifest["source_label"] = "unavailable.pdf"
+        index, _, skipped = build_question_index(self.root, self.manifest, self.classifications, self.taxonomy)
+        self.assertEqual(index["questionCount"], 0)
+        self.assertTrue(all("source quality" in row["reason"] for row in skipped))
 
     def tearDown(self):
         self.temp.cleanup()

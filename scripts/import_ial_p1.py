@@ -11,7 +11,8 @@ import pymupdf
 from download_ial_p1 import ROOT, REPORT as DOWNLOADS, save
 from ial_p1_extraction import question_regions, mark_regions
 from pdf_processing.extract import export_region
-from compact_question_display import build_compact_svg
+from source_quality import source_review_reason, question_review_reason, scan_pdf
+from compact_question_display import build_compact_svg, compact_p1
 from import_approved_questions import svg_dimensions
 
 OUTPUT=ROOT/'data/output/ial-p1'
@@ -37,6 +38,11 @@ def asset(source,destination):
 
 def extract(pair):
     key=pair['id'];identity=pair['identity'];folder=OUTPUT/'papers'/key
+    source=ROOT/pair['documents']['QP']['path']
+    quality_reason=source_review_reason(ROOT,pair['documents']['QP']['identity']['sha256'])
+    if quality_reason:
+        save(OUTPUT/'quality-flags'/f'{key}.json',scan_pdf(source))
+        raise ValueError(quality_reason)
     checkpoint=folder/'manifest.json'
     hashes={k:v['identity']['sha256'] for k,v in pair['documents'].items()}
     if checkpoint.exists():
@@ -93,6 +99,8 @@ def run():
         if paper['status']=='failed':continue
         m=json.loads((ROOT/paper['manifest']).read_text());meta=m['identity']
         for q in m['questions']:
+            if question_review_reason(ROOT,m['hashes']['QP'],q,OUTPUT):
+                continue
             c=classifications.get(q['id'])
             if not c:pending.append(q['id']);continue
             validate_classification(c,topics)
@@ -101,6 +109,9 @@ def run():
         if paper['imported']==paper['questions']:paper['status']='complete'
     if len({q['id'] for q in entries})!=len(entries):raise ValueError('Duplicate question IDs')
     save(OUTPUT/'question-index.json',{'qualificationCode':'WMA11','publicationStatus':'local-only-rights-pending','questionCount':len(entries),'questions':entries})
+    # Checkpointed manifests may contain dimensions from an older compactor.
+    # Refresh display assets and index metadata without re-extracting originals.
+    compact_p1()
     report['totals']={'papers_found':len(pairs),'papers_extracted':sum(p['status']!='failed' for p in report['papers'].values()),'questions_extracted':sum(p.get('questions',0) for p in report['papers'].values()),'questions_classified':len(entries),'questions_imported':len(entries),'pending_classification':len(pending)}
     report['pending_classification']=pending
     save(REPORT,report);print(report['totals'],flush=True)

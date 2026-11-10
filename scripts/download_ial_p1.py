@@ -89,6 +89,15 @@ def run(refresh=False):
         for kind,field in [('QP','question_paper_url'),('MS','mark_scheme_url')]:
             if not row[field]: continue
             key = f'{row["id"]}-{kind.lower()}'
+            previous = report.get('documents', {}).get(key, {})
+            # Preserve a reviewed official replacement instead of reverting to
+            # the archive's known annotated specimen on a later download run.
+            if previous.get('source_replacement'):
+                replacement_path = ROOT / previous['path']
+                if replacement_path.is_file() and hashlib.sha256(replacement_path.read_bytes()).hexdigest() == previous['identity']['sha256']:
+                    hashes[previous['identity']['sha256']] = key
+                    continue
+                raise ValueError('Official replacement is missing or changed; review before download')
             path = INPUT/f'{key}.pdf'
             record = dict(url=row[field],path=str(path.relative_to(ROOT)))
             try:

@@ -33,6 +33,53 @@ class CompactQuestionDisplayTests(unittest.TestCase):
             unit = page.get_text("dict")["blocks"][0]["lines"][0]["spans"][1]["bbox"]
         self.assertGreater(rect.x1, unit[2] - 1)
 
+    def test_p1_removes_gutter_and_lines_without_losing_question_or_grid(self):
+        with pymupdf.open() as doc:
+            page = doc.new_page(width=520, height=740)
+            page.insert_text((18, 40), "1. Find the shaded area.")
+            page.draw_line((487, -20), (487, 760))
+            # Out-of-page frame geometry must not mask the whole bitmap via
+            # Python's negative slice indices.
+            page.draw_line((-1, -20), (521, -20))
+            for y in range(300, 700, 20):
+                page.insert_text((18, y), "_" * 75, fontsize=12)
+            for x in range(80, 281, 20):
+                page.draw_line((x, 80), (x, 240))
+            for y in range(80, 241, 20):
+                page.draw_line((80, y), (280, y))
+            regions, _ = content_regions(page, ial_p1=True)
+            self.assertLess(regions[0].y0, 40)
+            self.assertTrue(any(r.y0 <= 80 and r.y1 >= 240 for r in regions))
+            self.assertLess(regions[-1].y1, 260)
+            self.assertLess(max(r.x1 for r in regions), 487)
+
+    def test_p1_answer_line_removal_preserves_overlaid_mathematics(self):
+        with pymupdf.open() as doc:
+            page = doc.new_page(width=520, height=740)
+            page.insert_text((18, 40), "1. Find x.")
+            page.insert_text((18, 200), "_" * 75, fontsize=12)
+            # Vector ink lies inside the leader's text bbox, where a whiteout
+            # used to destroy it. Text-only removal must preserve every path.
+            page.draw_line((70, 190), (90, 205), width=2)
+            page.draw_line((70, 205), (90, 190), width=2)
+            before = page.get_drawings()
+            regions, _ = content_regions(page, ial_p1=True)
+            self.assertNotIn("_____", page.get_text())
+            self.assertIn("1. Find x.", page.get_text())
+            self.assertEqual([{k: v for k, v in d.items() if k != "seqno"} for d in page.get_drawings()],
+                             [{k: v for k, v in d.items() if k != "seqno"} for d in before])
+            self.assertTrue(any(r.y0 < 190 and r.y1 > 205 for r in regions))
+
+    def test_p1_blank_continuation_can_be_skipped(self):
+        with pymupdf.open() as doc:
+            page = doc.new_page(width=520, height=740)
+            page.insert_text((18, 30), "Question 1 continued")
+            page.draw_line((487, -20), (487, 760))
+            for y in range(60, 720, 20):
+                page.insert_text((18, y), "_" * 75, fontsize=12)
+            regions, _ = content_regions(page, ial_p1=True)
+            self.assertEqual(regions, [])
+
     def make_segment(self, path: Path, top: str, bottom: str) -> None:
         with pymupdf.open() as doc:
             page = doc.new_page(width=400, height=500)
