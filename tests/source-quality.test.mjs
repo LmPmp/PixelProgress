@@ -16,11 +16,11 @@ test('unknown, quarantined and changed artwork cannot be selected, including fal
   assert.equal(isReviewedClean({...question,questionSvgs:[{...asset,width:1}]},registry,()=> 'clean-art'),false)
 })
 
-test('all 927 local questions have valid reviewed original and compact assets',()=>{
+test('all 927 published questions have valid reviewed original and compact assets',()=>{
   const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),'utf8'))
   const reviews=read('../data/website/source-quality.json')
   const igcse=read('../data/website/question-index.json').questions
-  const p1=read('../data/output/ial-p1/question-index.json').questions
+  const p1=read('../data/website/p1-question-index.json').questions
   assert.equal(reviewedQuestions(igcse,reviews).length,726)
   assert.equal(reviewedQuestions(p1,reviews).length,201)
   assert.equal(Object.values(reviews.sources).filter(s=>s.status==='quarantined').length,1)
