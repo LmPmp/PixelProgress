@@ -6,15 +6,21 @@ import { getFirestore, connectFirestoreEmulator, doc, getDoc, getDocs, collectio
 import { initializeTestEnvironment } from '@firebase/rules-unit-testing';
 import { setDoc } from 'firebase/firestore';
 import { saveResult } from '../lib/firebase/save-result.mjs';
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 
 // Synthetic accounts exist only in the isolated demo project emulator, never production.
 test('real Auth emulator signup/login/reset and progress survives logout/login and fresh SDK instances', async () => {
   const projectId = 'demo-pixel-progress';
   const question = { id: 'auth-test-question', marks: 6 };
-  const p1Question = { id: 'wma11-2018-specimen-01-q01', marks: 6 };
+  const p1Question = JSON.parse(readFileSync(new URL('../data/website/p1-question-index.json', import.meta.url), 'utf8')).questions[0];
   const environment = await initializeTestEnvironment({ projectId, firestore: { host: '127.0.0.1', port: 8080 } });
   await environment.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'questionCatalog', question.id), { maximumMarks: 6 }));
-  await environment.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'questionCatalog', p1Question.id), { maximumMarks: 6 }));
+  // Exercise the actual deployment sync: manually seeding P1 hid its omission.
+  execFileSync(process.execPath, ['scripts/sync-progress-catalog.mjs', projectId], {
+    env: { ...process.env, FIRESTORE_EMULATOR_HOST: '127.0.0.1:8080' },
+    cwd: new URL('..', import.meta.url),
+  });
   const clients = [];
   function client(name) {
     const app = initializeApp({ projectId, apiKey: 'demo-api-key', authDomain: `${projectId}.firebaseapp.com` }, name);

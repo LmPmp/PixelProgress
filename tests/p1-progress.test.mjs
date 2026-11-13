@@ -1,12 +1,24 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { areaQuestions, progressSummary, questionHref } from '../lib/progress.mjs';
 const read = file => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
 const classifications = read('../data/classifications/wma11.json');
 const p1 = Object.entries(classifications).map(([id, values]) => ({ id, ...values }));
 const igcse = read('../data/website/question-index.json').questions;
 const areas = read('../data/taxonomy/wma11.json').areas;
+
+test('production catalogue sync includes the correct maximum for every published GCSE and P1 question', () => {
+  const catalog = JSON.parse(execFileSync(process.execPath, ['scripts/sync-progress-catalog.mjs', 'catalog-validation', '--dry-run'], {
+    cwd: new URL('..', import.meta.url),
+    env: { ...process.env, FIRESTORE_EMULATOR_HOST: '' },
+    encoding: 'utf8',
+  }));
+  const published = [...igcse, ...read('../data/website/p1-question-index.json').questions];
+  assert.equal(Object.keys(catalog).length, published.length);
+  for (const question of published) assert.equal(catalog[question.id], question.marks, question.id);
+});
 
 test('P1 and IGCSE pixels and results are independent for the same student', () => {
   const results = { [p1[0].id]: { marksAwarded: 5, maximumMarks: 5 }, [igcse[0].id]: { marksAwarded: 1, maximumMarks: 4 } };
