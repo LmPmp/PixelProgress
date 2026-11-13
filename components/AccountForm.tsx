@@ -14,7 +14,7 @@ export default function AccountForm({ mode }: { mode: Mode }) {
   const search = useSearchParams();
   const requested = search.get('next');
   // Only return to explicitly supported local pages; never accept arbitrary redirects.
-  const destination = requested && (['/account', '/profile'].includes(requested) || /^\/topics(?:\?question=[a-zA-Z0-9_-]+)?$/.test(requested)) ? requested : '/profile';
+  const destination = requested && (['/account', '/profile', '/papers'].includes(requested) || /^\/topics(?:\?question=[a-zA-Z0-9_-]+)?$/.test(requested)) ? requested : '/profile';
   const suffix = `?next=${encodeURIComponent(destination)}`;
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');

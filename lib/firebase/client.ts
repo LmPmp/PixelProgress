@@ -20,8 +20,13 @@ function initialise() {
     if (!['localhost', '127.0.0.1'].includes(window.location.hostname) || !config.projectId?.startsWith('demo-')) {
       throw new Error('Emulators require localhost and a demo- project ID.');
     }
-    connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
-    connectFirestoreEmulator(db, '127.0.0.1', 8080);
+    const authPort = Number(process.env.NEXT_PUBLIC_FIREBASE_AUTH_EMULATOR_PORT || 9099);
+    const firestorePort = Number(process.env.NEXT_PUBLIC_FIREBASE_FIRESTORE_EMULATOR_PORT || 8080);
+    if (![authPort, firestorePort].every(port => Number.isInteger(port) && port > 0 && port <= 65535)) {
+      throw new Error('Invalid local emulator ports.');
+    }
+    connectAuthEmulator(auth, `http://127.0.0.1:${authPort}`, { disableWarnings: true });
+    connectFirestoreEmulator(db, '127.0.0.1', firestorePort);
   }
   return { auth, db };
 }

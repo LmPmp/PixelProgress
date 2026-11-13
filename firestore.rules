@@ -23,6 +23,12 @@ service cloud.firestore {
         && request.resource.data.firstAttemptedAt == resource.data.firstAttemptedAt;
       allow delete: if owns(userId);
     }
+    // The verified-token server creates immutable specifications and validates scores.
+    // Browser clients cannot forge a paper or alter its selection/total/owner.
+    match /users/{userId}/papers/{paperId} {
+      allow read: if owns(userId);
+      allow write: if false;
+    }
     // Only the trusted Admin SDK setup script can publish this catalogue.
     match /questionCatalog/{questionId} {
       allow read, write: if false;

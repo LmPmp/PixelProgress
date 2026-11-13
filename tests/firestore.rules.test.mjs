@@ -1,3 +1,4 @@
+import { firestoreEndpoint } from './firebase-emulator-config.mjs';
 import { before, after, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -7,7 +8,7 @@ import { saveResult } from '../lib/firebase/save-result.mjs';
 let env;
 const question = { id: 'rules-test-question', marks: 4 };
 before(async () => {
-  env = await initializeTestEnvironment({ projectId: 'demo-pixel-progress', firestore: { host: '127.0.0.1', port: 8080, rules: await readFile(new URL('../firestore.rules', import.meta.url), 'utf8') } });
+  env = await initializeTestEnvironment({ projectId: 'demo-pixel-progress', firestore: { ...firestoreEndpoint, rules: await readFile(new URL('../firestore.rules', import.meta.url), 'utf8') } });
   await env.clearFirestore();
   await env.withSecurityRulesDisabled(async ctx => { await setDoc(doc(ctx.firestore(), 'questionCatalog', question.id), { maximumMarks: 4 }); });
 });

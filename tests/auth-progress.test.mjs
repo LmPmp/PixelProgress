@@ -1,3 +1,4 @@
+import { firestoreEndpoint, authUrl, firestoreAddress } from './firebase-emulator-config.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { initializeApp, deleteApp } from 'firebase/app';
@@ -14,18 +15,18 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
   const projectId = 'demo-pixel-progress';
   const question = { id: 'auth-test-question', marks: 6 };
   const p1Question = JSON.parse(readFileSync(new URL('../data/website/p1-question-index.json', import.meta.url), 'utf8')).questions[0];
-  const environment = await initializeTestEnvironment({ projectId, firestore: { host: '127.0.0.1', port: 8080 } });
+  const environment = await initializeTestEnvironment({ projectId, firestore: { ...firestoreEndpoint } });
   await environment.withSecurityRulesDisabled(async ctx => setDoc(doc(ctx.firestore(), 'questionCatalog', question.id), { maximumMarks: 6 }));
   // Exercise the actual deployment sync: manually seeding P1 hid its omission.
   execFileSync(process.execPath, ['scripts/sync-progress-catalog.mjs', projectId], {
-    env: { ...process.env, FIRESTORE_EMULATOR_HOST: '127.0.0.1:8080' },
+    env: { ...process.env, FIRESTORE_EMULATOR_HOST: firestoreAddress },
     cwd: new URL('..', import.meta.url),
   });
   const clients = [];
   function client(name) {
     const app = initializeApp({ projectId, apiKey: 'demo-api-key', authDomain: `${projectId}.firebaseapp.com` }, name);
-    const auth = getAuth(app); connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
-    const db = getFirestore(app); connectFirestoreEmulator(db, '127.0.0.1', 8080);
+    const auth = getAuth(app); connectAuthEmulator(auth, authUrl, { disableWarnings: true });
+    const db = getFirestore(app); connectFirestoreEmulator(db, firestoreEndpoint.host, firestoreEndpoint.port);
     clients.push({ app, db }); return { auth, db };
   }
   try {
@@ -55,7 +56,7 @@ test('real Auth emulator signup/login/reset and progress survives logout/login a
     assert.equal((await getDocs(collection(second.db, 'users', user.uid, 'progress'))).size, 2);
     await assert.rejects(saveResult(second.db, user.uid, { ...p1Question, marks: 10 }, 8), { code: 'permission-denied' });
     await sendPasswordResetEmail(second.auth, email);
-    const codes = await (await fetch(`http://127.0.0.1:9099/emulator/v1/projects/${projectId}/oobCodes`)).json();
+    const codes = await (await fetch(`${authUrl}/emulator/v1/projects/${projectId}/oobCodes`)).json();
     const code = codes.oobCodes.find(code => code.email === email && code.requestType === 'PASSWORD_RESET');
     assert.ok(code);
     assert.equal(await verifyPasswordResetCode(second.auth, code.oobCode), email);
