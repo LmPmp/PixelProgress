@@ -6,6 +6,7 @@ export default function QualificationSelector({ banks, selected, destination }: 
     <div className="qualification-options">{banks.map(bank => <Link key={bank.id} href={`${destination}?qualification=${bank.id}`} aria-current={bank.id === selected ? 'page' : undefined}>{bank.label}</Link>)}</div>
     {selectedBank?.id === 'wma11' && <div className="qualification-options module-options" aria-label="IAL modules">
       <Link href={`${destination}?qualification=wma11`} aria-current="page">Pure 1</Link>
+      <Link href="/papers">Create a Past Paper</Link>
     </div>}
   </nav>;
 }

@@ -85,3 +85,6 @@ service-account*.json
 *-debug.log
 *-debug.*.log
 !.env.example
+
+# Reviewable generated-paper examples (source PDFs remain ignored).
+!/artifacts/papers/*.pdf
