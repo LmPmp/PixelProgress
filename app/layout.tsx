@@ -6,6 +6,7 @@ import AccountProvider from "@/components/AccountProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://pixelprogress.org"),
   title: "Pixel Progress | Edexcel 4MA1 Practice",
   description: "Topic-based practice using original Edexcel International GCSE Mathematics A past-paper questions.",
 };
