@@ -9,7 +9,11 @@ if (emulator && (!projectId.startsWith('demo-') || !/^(127\.0\.0\.1|localhost):\
   throw new Error('Emulator catalogue writes require a demo- project and a localhost emulator.');
 }
 if (!emulator && projectId.startsWith('demo-')) throw new Error('A demo project requires FIRESTORE_EMULATOR_HOST.');
-const { questions } = JSON.parse(await readFile(new URL('../data/website/question-index.json', import.meta.url), 'utf8'));
+// Include every published qualification, matching lib/qualifications.ts.
+const indexes = await Promise.all(['question-index.json', 'p1-question-index.json'].map(async file =>
+  JSON.parse(await readFile(new URL(`../data/website/${file}`, import.meta.url), 'utf8')),
+));
+const questions = indexes.flatMap(index => index.questions);
 if (process.argv.includes('--include-local-p1')) {
   if (!emulator || !projectId.startsWith('demo-')) throw new Error('Local P1 catalogue may only be seeded into a demo emulator.');
   const local = JSON.parse(await readFile(new URL('../data/output/ial-p1/question-index.json', import.meta.url), 'utf8'));
@@ -21,14 +25,18 @@ for (const q of questions) {
   if (unique.has(q.id) && unique.get(q.id) !== q.marks) throw new Error(`Conflicting marks for ${q.id}`);
   unique.set(q.id, q.marks);
 }
-initializeApp({ projectId, ...(emulator ? {} : { credential: applicationDefault() }) });
-const db = getFirestore();
-// Upsert without deleting old IDs: previously saved results survive bank revisions.
-const entries = [...unique];
-for (let offset = 0; offset < entries.length; offset += 400) {
-  const batch = db.batch();
-  for (const [id, maximumMarks] of entries.slice(offset, offset + 400)) batch.set(db.doc(`questionCatalog/${id}`), { maximumMarks });
-  await batch.commit();
+if (process.argv.includes('--dry-run')) {
+  console.log(JSON.stringify(Object.fromEntries(unique)));
+} else {
+  initializeApp({ projectId, ...(emulator ? {} : { credential: applicationDefault() }) });
+  const db = getFirestore();
+  // Upsert without deleting old IDs: previously saved results survive bank revisions.
+  const entries = [...unique];
+  for (let offset = 0; offset < entries.length; offset += 400) {
+    const batch = db.batch();
+    for (const [id, maximumMarks] of entries.slice(offset, offset + 400)) batch.set(db.doc(`questionCatalog/${id}`), { maximumMarks });
+    await batch.commit();
+  }
+  console.log(`Published ${unique.size} question maximums to ${projectId}${emulator ? ' (local emulator)' : ''}. No student records were created.`);
+  await db.terminate();
 }
-console.log(`Published ${unique.size} question maximums to ${projectId}${emulator ? ' (local emulator)' : ''}. No student records were created.`);
-await db.terminate();
