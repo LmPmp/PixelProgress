@@ -6,6 +6,7 @@ import { qualificationBanks } from "@/lib/qualifications";
 import QualificationSelector from "@/components/QualificationSelector";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: "Pixel Progress | Maths, one question at a time.",
   description: "Practise real IGCSE exam questions, organised by topic.",
 };
