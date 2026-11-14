@@ -15,6 +15,14 @@ service cloud.firestore {
         && data.marksAwarded is int && data.marksAwarded >= 0 && data.marksAwarded <= maximum
         && data.firstAttemptedAt is timestamp && data.updatedAt == request.time;
     }
+    match /users/{userId}/preferences/{preferenceId} {
+      allow read: if owns(userId) && preferenceId == 'settings';
+      allow create, update: if owns(userId) && preferenceId == 'settings'
+        && request.resource.data.keys().hasOnly(['preferredQualification'])
+        && request.resource.data.keys().hasAll(['preferredQualification'])
+        && request.resource.data.preferredQualification in ['4ma1', 'wma11'];
+      allow delete: if false;
+    }
     match /users/{userId}/progress/{questionId} {
       allow read: if owns(userId);
       allow create: if owns(userId) && validResult(userId, questionId)

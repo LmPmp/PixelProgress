@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import TopicsClient from '@/components/TopicsClient';
-import { qualificationBanks } from '@/lib/qualifications';
-export const metadata: Metadata = { alternates: { canonical: '/topics' }, title: 'Choose a topic | Pixel Progress', description: 'Choose a maths qualification and practise questions by topic, with mark schemes.' };
-export default function Topics() {
-  return <Suspense fallback={<p className="home-page surface-panel" role="status">Loading questions…</p>}><TopicsClient banks={qualificationBanks()} /></Suspense>;
-}
+import LegacyRouteRedirect from '@/components/LegacyRouteRedirect';
+
+export const metadata: Metadata = { title: 'Opening topic practice | Pixel Progress', robots: { index: false, follow: false } };
+
+export default function LegacyTopics() { return <Suspense fallback={<p className="account-page surface-panel" role="status">Opening topic practice…</p>}><LegacyRouteRedirect kind="topics" /></Suspense>; }

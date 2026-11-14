@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { useAccount } from '@/components/AccountProvider';
+import { questionHref } from '@/lib/progress.mjs';
 
 type Topic = { id: string; name: string };
 type Area = { id: string; name: string; topics: Topic[] };
@@ -436,7 +437,7 @@ function StudentProgress({
               <li key={attempt.id}>
                 <div>
                   <a
-                    href={`/topics?question=${encodeURIComponent(attempt.questionId)}`}
+                    href={questionHref(attempt.questionId)}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

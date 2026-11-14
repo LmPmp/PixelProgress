@@ -32,16 +32,15 @@ function GeneratorForm({ questions, config }: Props) {
     finally { locked.current = false; setBusy(false); }
   }
   return <main className="paper-page">
-    <Link className="back-link" href="/topics?qualification=wma11">← Pure Mathematics 1</Link>
     <section className="surface-panel">
-      <h1>Create a Past Paper</h1><p>Pure Mathematics 1 · Around 75 marks · A fresh mix of P1 topics.</p>
-      {!account.user && <p><Link href="/login?next=%2Fpapers">Log in</Link> to exclude your attempted questions, save papers and record results. Anonymous papers use the available bank and are not saved.</p>}
+      <h1>Create a past paper</h1><p>IAL Pure Mathematics 1 · Around 75 marks · A fresh mix of P1 topics.</p>
+      {!account.user && <p><Link href="/login?next=%2Fial%2Fpapers">Log in</Link> to exclude your attempted questions, save papers and record results. Anonymous papers use the available bank and are not saved.</p>}
       {paper ? <div aria-live="polite">
         <h2>Your paper is ready</h2>
         <p>Pure Mathematics 1 · <span className="paper-capitalise">{paper.difficulty}</span></p>
         <dl className="paper-summary"><div><dt>Questions</dt><dd>{paper.questions.length}</dd></div><div><dt>Total marks</dt><dd>{paper.totalMarks}</dd></div><div><dt>Paper ID</dt><dd>{paper.id.slice(0, 8).toUpperCase()}</dd></div></dl>
         <PaperDownloads paper={paper} />
-        {paper.userId ? <p>Saved to <Link href="/profile?qualification=wma11#my-past-papers">My Past Papers</Link>.</p> : <p>Download both PDFs before leaving this page. This anonymous paper is not saved.</p>}
+        {paper.userId ? <p>Saved to <Link href="/ial/progress#my-past-papers">My Past Papers</Link>.</p> : <p>Download both PDFs before leaving this page. This anonymous paper is not saved.</p>}
         <button className="pixel-button" onClick={() => setPaper(null)}>Create another paper</button>
       </div> : <form onSubmit={generate} className="paper-config">
         <fieldset disabled={busy}><legend>Difficulty</legend><div className="paper-options">{(['easy', 'normal', 'hard'] as const).map(value => <label key={value}><input type="radio" name="difficulty" checked={difficulty === value} onChange={() => setDifficulty(value)} /><span className="paper-capitalise">{value}</span></label>)}</div>

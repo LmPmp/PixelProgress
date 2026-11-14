@@ -5,7 +5,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: base, changeFrequency: 'weekly', priority: 1 },
-    { url: `${base}/topics`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${base}/papers`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${base}/igcse`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${base}/igcse/topics`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${base}/ial`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${base}/ial/topics`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${base}/ial/papers`, changeFrequency: 'monthly', priority: 0.7 },
   ];
 }

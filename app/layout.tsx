@@ -7,8 +7,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://pixelprogress.org"),
-  title: "Pixel Progress | Edexcel 4MA1 Practice",
-  description: "Topic-based practice using original Edexcel International GCSE Mathematics A past-paper questions.",
+  title: "Pixel Progress | Edexcel Maths Revision",
+  description: "Topic revision, interactive question progress and custom Edexcel exam practice.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

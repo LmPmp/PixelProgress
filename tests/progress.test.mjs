@@ -42,5 +42,5 @@ test('secondary classifications never add pixels and zero counts as attempted', 
   assert.deepEqual(areaQuestions(questions, { topics: [{ id: 't1' }] }).map(q => q.id), ['a']);
   assert.deepEqual(progressSummary(questions, { a: result(0, 4), b: result(4, 4), removed: result(1, 1) }), { attempted: 2, available: 2, fullMarks: 1 });
   assert.deepEqual(progressSummary(questions, {}), { attempted: 0, available: 2, fullMarks: 0 });
-  assert.equal(questionHref('stable-id'), '/topics?question=stable-id');
+  assert.equal(questionHref('stable-id'), '/igcse/topics?question=stable-id');
 });

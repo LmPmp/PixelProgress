@@ -15,7 +15,31 @@ before(async () => {
 after(async () => { await env?.cleanup(); });
 const db = uid => env.authenticatedContext(uid).firestore();
 const ref = (database, uid='alice', id=question.id) => doc(database, 'users', uid, 'progress', id);
+const preferencesRef = (database, uid='alice', id='settings') => doc(database, 'users', uid, 'preferences', id);
 const data = (overrides={}) => ({ userId: 'alice', questionId: question.id, marksAwarded: 1, maximumMarks: 4, firstAttemptedAt: serverTimestamp(), updatedAt: serverTimestamp(), ...overrides });
+
+test('owners can save only an IGCSE or IAL preferred qualification', async () => {
+  const database = db('alice');
+  await assertSucceeds(setDoc(preferencesRef(database), { preferredQualification: '4ma1' }));
+  assert.equal((await getDoc(preferencesRef(database))).data().preferredQualification, '4ma1');
+  await assertSucceeds(setDoc(preferencesRef(database), { preferredQualification: 'wma11' }));
+  assert.equal((await getDoc(preferencesRef(database))).data().preferredQualification, 'wma11');
+  for (const value of ['4ma2', 'IAL', null, 4]) {
+    await assertFails(setDoc(preferencesRef(database), { preferredQualification: value }));
+  }
+  await assertFails(setDoc(preferencesRef(database), { preferredQualification: '4ma1', extra: true }));
+  await assertFails(setDoc(preferencesRef(database, 'alice', 'other'), { preferredQualification: '4ma1' }));
+  await assertFails(deleteDoc(preferencesRef(database)));
+});
+
+test('qualification preferences are private to the signed-in owner', async () => {
+  const owner = db('alice');
+  await assertSucceeds(setDoc(preferencesRef(owner), { preferredQualification: 'wma11' }));
+  for (const database of [db('bob'), env.unauthenticatedContext().firestore()]) {
+    await assertFails(getDoc(preferencesRef(database)));
+    await assertFails(setDoc(preferencesRef(database), { preferredQualification: '4ma1' }));
+  }
+});
 
 test('owner can create zero, read, and update one record while first-attempt time stays fixed', async () => {
   const database = db('alice');
