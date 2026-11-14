@@ -72,7 +72,7 @@ function SvgPages({ paths, label, fitWidth = false, fallback }: { paths: SvgPage
   );
 }
 
-export default function QuestionBank({ areas, questions, initialQuestionId, topicsHref = "/topics" }: QuestionBankProps) {
+export default function QuestionBank({ areas, questions, initialQuestionId, topicsHref = "/igcse/topics" }: QuestionBankProps) {
   const initialQuestion = questions.find(question => question.id === initialQuestionId) ?? null;
   const initialTopic = areas.flatMap(area => area.topics).find(topic => topic.id === initialQuestion?.primaryTopicId) ?? null;
   const [selectedTopic, setSelectedTopic] = useState<QuestionTopic | null>(initialTopic);

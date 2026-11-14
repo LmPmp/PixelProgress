@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { createUserWithEmailAndPassword, GoogleAuthProvider, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup } from 'firebase/auth';
 import { useAccount } from '@/components/AccountProvider';
 import { accountError, getFirebaseClient } from '@/lib/firebase/client';
+import { safeLoginDestination } from '@/lib/qualification-routing.mjs';
 
 type Mode = 'login' | 'signup' | 'reset';
 export default function AccountForm({ mode }: { mode: Mode }) {
@@ -14,7 +15,7 @@ export default function AccountForm({ mode }: { mode: Mode }) {
   const search = useSearchParams();
   const requested = search.get('next');
   // Only return to explicitly supported local pages; never accept arbitrary redirects.
-  const destination = requested && (['/account', '/profile', '/papers'].includes(requested) || /^\/topics(?:\?question=[a-zA-Z0-9_-]+)?$/.test(requested)) ? requested : '/profile';
+  const destination = safeLoginDestination(requested) ?? '/';
   const suffix = `?next=${encodeURIComponent(destination)}`;
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -65,7 +66,7 @@ export default function AccountForm({ mode }: { mode: Mode }) {
   return (
     <section className="account-page surface-panel">
       <h1>{title}</h1>
-      {!account.configured ? <p role="status">Account services are temporarily unavailable. You can still <Link href="/topics">practise every question</Link>.</p> : account.user && mode !== 'reset' ? <p>You are logged in. <Link href={destination}>Continue</Link></p> : (
+      {!account.configured ? <p role="status">Account services are temporarily unavailable. You can still <Link href="/igcse/topics">practise every question</Link>.</p> : account.user && mode !== 'reset' ? <p>You are logged in. <Link href={destination}>Continue</Link></p> : (
         <form onSubmit={submit} className="account-form">
           <p>{mode === 'reset' ? 'We’ll email you a link to choose a new password.' : 'Save your marks and see your private pixel progress.'}</p>
           <label>Email<input type="email" name="email" autoComplete="email" required maxLength={254} value={email} onChange={e => setEmail(e.target.value)} /></label>

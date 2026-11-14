@@ -29,8 +29,8 @@ function PaperHistory() {
     catch (e) { setError(e instanceof Error ? e.message : 'Could not load papers.'); }
     finally { setLoading(false); lock.current = false; }
   }
-  return <section id="my-past-papers" className="paper-page surface-panel">
-    <h2>My Past Papers</h2><p><Link href="/papers">Create a Past Paper</Link></p>
+  return <section id="my-past-papers" className="profile-past-papers surface-panel" aria-labelledby="my-past-papers-title">
+    <div className="profile-past-papers-heading"><h2 id="my-past-papers-title">My Past Papers</h2><Link className="pixel-button button-secondary" href="/ial/papers">Create a new paper <span aria-hidden="true">→</span></Link></div>
     {loading && <p role="status">Loading papers…</p>}
     {error && <div role="alert"><p className="form-error">{error}</p><button className="pixel-button" onClick={() => { setLoading(true); setReload(n => n + 1); }}>Retry</button></div>}
     {!loading && !error && !papers.length && <p>Your generated papers will appear here.</p>}
@@ -52,15 +52,18 @@ function SavedPaper({ paper, onSaved }: { paper: PaperSpec; onSaved: (paper: Pap
     finally { setBusy(false); lock.current = false; }
   }
   return <article className="saved-paper">
-    <h3>Pure Mathematics 1 — <span className="paper-capitalise">{paper.difficulty}</span></h3>
-    <p>Paper {paper.id.slice(0, 8).toUpperCase()} · Generated: {paper.generatedAt.slice(0, 10)} · {paper.totalMarks} marks</p>
-    <p aria-live="polite">{paper.score === null ? 'Not marked' : `Score: ${paper.score} / ${paper.totalMarks} (${(paper.score / paper.totalMarks * 100).toFixed(1)}%)`}</p>
-    <PaperDownloads paper={paper} />
+    <div className="saved-paper-info"><h3>Pure Mathematics 1</h3><dl className="saved-paper-meta">
+      <div><dt>Difficulty</dt><dd className="paper-capitalise">{paper.difficulty}</dd></div>
+      <div><dt>Date</dt><dd><time dateTime={paper.generatedAt}>{paper.generatedAt.slice(0, 10)}</time></dd></div>
+      <div><dt>Total marks</dt><dd>{paper.totalMarks}</dd></div>
+      <div><dt>Recorded score</dt><dd aria-live="polite">{paper.score === null ? 'Not marked' : `${paper.score} / ${paper.totalMarks} (${(paper.score / paper.totalMarks * 100).toFixed(1)}%)`}</dd></div>
+    </dl></div>
+    <div className="saved-paper-actions"><PaperDownloads paper={paper} />
     {editing ? <form className="paper-score" onSubmit={save}>
       <label htmlFor={`score-${paper.id}`}>Your score</label><input id={`score-${paper.id}`} type="number" min={0} max={paper.totalMarks} step={1} required value={score} disabled={busy} onChange={e => setScore(e.target.value)} />
       <span>/ {paper.totalMarks}</span><button className="pixel-button button-primary" disabled={busy}>{busy ? 'Saving…' : 'Save score'}</button>
       <button type="button" className="pixel-button" disabled={busy} onClick={() => setEditing(false)}>Cancel</button>
     </form> : <button className="pixel-button" onClick={() => { setScore(paper.score === null ? '' : String(paper.score)); setError(''); setEditing(true); }}>{paper.score === null ? 'Record Score' : 'Edit Score'}</button>}
-    {error && <p role="alert" className="form-error">{error}</p>}
+    {error && <p role="alert" className="form-error">{error}</p>}</div>
   </article>;
 }

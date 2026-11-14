@@ -1,12 +1,18 @@
-'use client';
-import { useSearchParams } from 'next/navigation';
-import ProgressDashboard from '@/components/ProgressDashboard';
-import QualificationSelector from '@/components/QualificationSelector';
-import type { ProgressQuestion } from '@/components/ProgressDashboard';
+import ProgressDashboard, { type ProgressQuestion } from '@/components/ProgressDashboard';
 import type { QuestionArea } from '@/components/QuestionBank';
-type Bank = { id: string; label: string; areas: QuestionArea[]; questions: ProgressQuestion[] };
-export default function QualificationProgress({ banks }: { banks: Bank[] }) {
-  const search = useSearchParams();
-  const bank = banks.find(item => item.id === search.get('qualification')) ?? banks[0];
-  return <><QualificationSelector banks={banks} selected={bank.id} destination="/profile" /><ProgressDashboard key={bank.id} practiceHref={`/topics?qualification=${bank.id}`} areas={bank.areas} questions={bank.questions} /></>;
+import type { QualificationId } from '@/components/AccountProvider';
+
+export default function QualificationProgress({ qualification, areas, questions }: {
+  qualification: QualificationId;
+  areas: QuestionArea[];
+  questions: ProgressQuestion[];
+}) {
+  const isIal = qualification === 'wma11';
+  return <ProgressDashboard
+    qualificationLabel={isIal ? 'IAL Maths · Pure Mathematics 1' : 'IGCSE Maths · Mathematics A (4MA1)'}
+    loginHref={`/login?next=${encodeURIComponent(isIal ? '/ial/progress' : '/igcse/progress')}`}
+    practiceHref={isIal ? '/ial/topics' : '/igcse/topics'}
+    areas={areas}
+    questions={questions}
+  />;
 }

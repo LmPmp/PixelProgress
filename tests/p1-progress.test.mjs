@@ -31,7 +31,7 @@ test('P1 and IGCSE pixels and results are independent for the same student', () 
   assert.equal(pixels.length, 201);
   assert.equal(new Set(pixels.map(q => q.id)).size, 201);
   assert.ok(pixels.every(q => q.id.startsWith('wma11-')));
-  assert.equal(questionHref(p1[0].id), `/topics?question=${p1[0].id}`);
+  assert.equal(questionHref(p1[0].id), `/ial/topics?question=${p1[0].id}`);
 });
 
 test('P1 question width stays readable regardless of image height', async () => {

@@ -1,10 +1,21 @@
 'use client';
 
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { browserLocalPersistence, onAuthStateChanged, setPersistence, signOut, type User } from 'firebase/auth';
-import { collection, onSnapshot } from 'firebase/firestore';
+import { collection, doc, onSnapshot, setDoc } from 'firebase/firestore';
 import { accountError, firebaseConfigured, getFirebaseClient } from '@/lib/firebase/client';
 import type { Results } from '@/lib/progress.mjs';
+import { isQualificationId, readStoredQualification, writeStoredQualification } from '@/lib/qualification-routing.mjs';
+
+export type QualificationId = '4ma1' | 'wma11';
+function readLocalPreference(): QualificationId | null {
+  try {
+    return readStoredQualification(window.localStorage) as QualificationId | null;
+  } catch { return null; }
+}
+function writeLocalPreference(value: QualificationId) {
+  try { writeStoredQualification(window.localStorage, value); } catch { /* Browser storage can be disabled. */ }
+}
 
 type Account = {
   user: User | null;
@@ -12,6 +23,9 @@ type Account = {
   configured: boolean;
   error: string;
   logout: () => Promise<void>;
+  preferredQualification: QualificationId | null;
+  preferenceLoading: boolean;
+  setPreferredQualification: (value: QualificationId) => Promise<void>;
 };
 const AccountContext = createContext<Account | null>(null);
 const ProgressContext = createContext<{ results: Results; loading: boolean; error: string }>({ results: {}, loading: false, error: '' });
@@ -21,6 +35,10 @@ export function useAccount() {
   return value;
 }
 export function useProgress() { return useContext(ProgressContext); }
+export function usePreferredQualification() {
+  const { preferredQualification, preferenceLoading, setPreferredQualification } = useAccount();
+  return { preferredQualification, preferenceLoading, setPreferredQualification };
+}
 
 function PrivateProgress({ userId, children }: { userId: string | null; children: ReactNode }) {
   const [state, setState] = useState<{ results: Results; loading: boolean; error: string }>({ results: {}, loading: !!userId, error: '' });
@@ -45,6 +63,11 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(firebaseConfigured);
   const [error, setError] = useState('');
+  const [preferenceState, setPreferenceState] = useState<{ owner: string | null; value: QualificationId | null; loaded: boolean }>({ owner: null, value: null, loaded: false });
+  const migratedUsers = useRef(new Set<string>());
+  const activeOwner = user?.uid ?? null;
+  const preferenceLoading = loading || !preferenceState.loaded || preferenceState.owner !== activeOwner;
+  const preferredQualification = preferenceLoading ? null : preferenceState.value;
   useEffect(() => {
     let active = true;
     let unsubscribe = () => {};
@@ -64,6 +87,57 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
     void initialise();
     return () => { active = false; unsubscribe(); };
   }, []);
+  useEffect(() => {
+    if (loading) return;
+    let active = true;
+    if (!user) {
+      void Promise.resolve().then(() => {
+        if (active) setPreferenceState({ owner: null, value: readLocalPreference(), loaded: true });
+      });
+      return () => { active = false; };
+    }
+
+    const client = getFirebaseClient();
+    if (!client) {
+      void Promise.resolve().then(() => {
+        if (active) setPreferenceState({ owner: user.uid, value: null, loaded: true });
+      });
+      return () => { active = false; };
+    }
+    const preferenceRef = doc(client.db, 'users', user.uid, 'preferences', 'settings');
+    const unsubscribe = onSnapshot(preferenceRef, snapshot => {
+      if (!active) return;
+      const value = snapshot.data()?.preferredQualification;
+      if (isQualificationId(value)) {
+        setPreferenceState({ owner: user.uid, value, loaded: true });
+        writeLocalPreference(value);
+      } else {
+        const local = readLocalPreference();
+        setPreferenceState({ owner: user.uid, value: local, loaded: true });
+        if (local && !migratedUsers.current.has(user.uid)) {
+          migratedUsers.current.add(user.uid);
+          void setDoc(preferenceRef, { preferredQualification: local }).catch(() => {
+            migratedUsers.current.delete(user.uid);
+          });
+        }
+      }
+    }, () => {
+      if (active) setPreferenceState({ owner: user.uid, value: readLocalPreference(), loaded: true });
+    });
+    return () => { active = false; unsubscribe(); };
+  }, [loading, user]);
+
+  async function setPreferredQualification(value: QualificationId) {
+    setPreferenceState({ owner: activeOwner, value, loaded: true });
+    writeLocalPreference(value);
+    if (!user) return;
+    const client = getFirebaseClient();
+    if (!client) return;
+    try {
+      await setDoc(doc(client.db, 'users', user.uid, 'preferences', 'settings'), { preferredQualification: value });
+      migratedUsers.current.add(user.uid);
+    } catch { /* The local preference remains available if the profile write is unavailable. */ }
+  }
   async function logout() {
     const client = getFirebaseClient();
     if (!client) return;
@@ -71,7 +145,7 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
     setUser(null);
   }
   return (
-    <AccountContext.Provider value={{ user, loading, configured: firebaseConfigured, error, logout }}>
+    <AccountContext.Provider value={{ user, loading, configured: firebaseConfigured, error, logout, preferredQualification, preferenceLoading, setPreferredQualification }}>
       {/* Remount immediately on account changes so another student's marks cannot flash. */}
       <PrivateProgress key={user?.uid ?? 'guest'} userId={user?.uid ?? null}>{children}</PrivateProgress>
     </AccountContext.Provider>
