@@ -224,7 +224,7 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
                     </strong>
                     {student.displayName && <span>{student.email}</span>}
                     <span>
-                      Joined {date(student.createdAt)}
+                      Last updated {date(student.lastSignInAt)}
                       {student.admin ? ' · Admin' : ''}
                     </span>
                   </div>
