@@ -6,19 +6,25 @@ import { collection, doc, onSnapshot, setDoc } from 'firebase/firestore';
 import { accountError, firebaseConfigured, getFirebaseClient } from '@/lib/firebase/client';
 import type { Results } from '@/lib/progress.mjs';
 import type { CourseSelection, IalUnit, Qualification } from '@/lib/qualification-types';
-import { defaultIalUnit, isQualificationId, readStoredQualification, selectionFromLegacy, writeStoredQualification } from '@/lib/qualification-routing.mjs';
+import { defaultIalUnit, parseCourseSelection, qualificationSelectionKey, readStoredQualification, selectionFromLegacy, writeStoredQualification } from '@/lib/qualification-routing.mjs';
 
 export type QualificationId = Qualification | IalUnit;
 function readLocalPreference(): CourseSelection | null {
   try {
-    const stored = window.localStorage.getItem('pixel-progress-selection');
-    if (stored) return JSON.parse(stored) as CourseSelection;
-    return selectionFromLegacy(readStoredQualification(window.localStorage));
+    const storage = window.localStorage;
+    const stored = storage.getItem(qualificationSelectionKey);
+    if (stored) {
+      try {
+        const selection = parseCourseSelection(JSON.parse(stored));
+        if (selection) return selection;
+      } catch { /* Fall back to the legacy preference if the JSON is malformed. */ }
+    }
+    return selectionFromLegacy(readStoredQualification(storage));
   } catch { return null; }
 }
 function writeLocalPreference(value: CourseSelection) {
   try {
-    window.localStorage.setItem('pixel-progress-selection', JSON.stringify(value));
+    window.localStorage.setItem(qualificationSelectionKey, JSON.stringify(value));
     writeStoredQualification(window.localStorage, value.qualification === '4ma1' ? '4ma1' : value.unit ?? defaultIalUnit);
   } catch { /* Browser storage can be disabled. */ }
 }
@@ -29,8 +35,8 @@ type Account = {
   configured: boolean;
   error: string;
   logout: () => Promise<void>;
-  preferredQualification: QualificationId | null;
-  selectedUnit: 'wma11' | 'wst01' | null;
+  preferredQualification: Qualification | null;
+  selectedUnit: IalUnit | null;
   preferenceLoading: boolean;
   setPreferredQualification: (value: QualificationId) => Promise<void>;
 };
@@ -120,14 +126,14 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
     const unsubscribe = onSnapshot(preferenceRef, snapshot => {
       if (!active) return;
       const data = snapshot.data();
-      const savedSelection = data?.selectedCourse;
-      const legacy = selectionFromLegacy(data?.preferredQualification);
-      const value = savedSelection && (savedSelection.qualification === '4ma1' || savedSelection.qualification === 'ial') ? savedSelection as CourseSelection : legacy;
+      const savedSelection = parseCourseSelection(data?.selectedCourse);
+      const value = savedSelection ?? selectionFromLegacy(data?.preferredQualification);
       if (value) {
         setPreferenceState({ owner: user.uid, value, loaded: true });
         writeLocalPreference(value);
-        if (!savedSelection || data?.preferredQualification !== (value.qualification === '4ma1' ? '4ma1' : value.unit)) {
-          void setDoc(preferenceRef, { selectedCourse: value, preferredQualification: value.qualification === '4ma1' ? '4ma1' : value.unit ?? defaultIalUnit }, { merge: true });
+        const preferredQualification = value.qualification === '4ma1' ? '4ma1' : value.unit ?? defaultIalUnit;
+        if (!savedSelection || data?.preferredQualification !== preferredQualification) {
+          void setDoc(preferenceRef, { selectedCourse: value, preferredQualification }, { merge: true });
         }
       } else {
         const local = readLocalPreference();
