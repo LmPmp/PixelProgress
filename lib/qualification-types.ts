@@ -1,3 +1,8 @@
 import type { QuestionArea } from '@/components/QuestionBank';
 import type { PracticeQuestion } from '@/lib/question-bank.mjs';
-export interface QualificationBank { id: string; label: string; areas: QuestionArea[]; questions: PracticeQuestion[] }
+import type { ialUnits } from '@/lib/qualification-routing.mjs';
+
+export type Qualification = '4ma1' | 'ial';
+export type IalUnit = keyof typeof ialUnits;
+export type CourseSelection = { qualification: Qualification; unit: IalUnit | null };
+export interface QualificationBank { id: '4ma1' | IalUnit; areas: QuestionArea[]; questions: PracticeQuestion[] }

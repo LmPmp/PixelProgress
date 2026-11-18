@@ -10,7 +10,6 @@ export const metadata: Metadata = {
 export default function AdminPage() {
   const banks = qualificationBanks().map(bank => ({
     id: bank.id,
-    label: bank.label,
     areas: bank.areas.map(area => ({
       id: area.id,
       name: area.name,

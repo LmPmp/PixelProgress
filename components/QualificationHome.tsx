@@ -15,7 +15,7 @@ export default function QualificationHome({ qualification, questions }: { qualif
   const unitName = qualification === 'wst01' ? 'Statistics 1' : qualification === 'wma11' ? 'Pure Mathematics 1' : 'Mathematics A · 4MA1';
   const activities = [
     { href: qualificationDestination(qualification, 'topics'), icon: '▦', title: 'Revise individual topics', description: 'Choose a topic and practise exam questions.', kind: 'topics' },
-    ...(qualification === 'wma11' ? [{ href: qualificationDestination(qualification, 'papers'), icon: '▤', title: 'Create a past paper', description: 'Build a Pure Mathematics 1 paper and mark scheme.', kind: 'papers' }] : []),
+    ...(isIal ? [{ href: qualificationDestination(qualification, 'papers'), icon: '▤', title: 'Create a past paper', description: `Build a ${unitName} paper and mark scheme.`, kind: 'papers' }] : []),
     { href: qualificationDestination(qualification, 'progress'), icon: '▧', title: 'My Progress', description: 'Explore your question-by-question pixel grid.', kind: 'progress' },
   ];
 

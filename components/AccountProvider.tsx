@@ -5,10 +5,10 @@ import { browserLocalPersistence, onAuthStateChanged, setPersistence, signOut, t
 import { collection, doc, onSnapshot, setDoc } from 'firebase/firestore';
 import { accountError, firebaseConfigured, getFirebaseClient } from '@/lib/firebase/client';
 import type { Results } from '@/lib/progress.mjs';
+import type { CourseSelection, IalUnit, Qualification } from '@/lib/qualification-types';
 import { defaultIalUnit, isQualificationId, readStoredQualification, selectionFromLegacy, writeStoredQualification } from '@/lib/qualification-routing.mjs';
 
-export type QualificationId = '4ma1' | 'wma11' | 'wst01' | 'ial';
-type CourseSelection = { qualification: '4ma1' | 'ial'; unit: 'wma11' | 'wst01' | null };
+export type QualificationId = Qualification | IalUnit;
 function readLocalPreference(): CourseSelection | null {
   try {
     const stored = window.localStorage.getItem('pixel-progress-selection');
