@@ -1,0 +1,19 @@
+{
+  "qualificationCode": "WST01",
+  "qualification": "Edexcel International A Level Mathematics",
+  "unit": "Statistics 1",
+  "sources": {
+    "specification": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/international-a-level-maths-spec.pdf",
+    "textbookContents": "https://www.scribd.com/document/945446220/Statistics-1"
+  },
+  "mappingNote": "Navigation follows Pearson IAL Statistics 1 Student Book chapters 2–8. These chapters map to WST01 specification coverage. Chapter 1 Mathematical modelling in probability and statistics is excluded as requested; no UK A-level Statistics or S2 content is included.",
+  "areas": [
+    {"id":"s1-area-location-spread","name":"Measures of location and spread","topics":[{"id":"wst01-measures-location-spread","name":"Measures of location and spread","specificationRefs":["Statistics 1: measures of location and spread"]}]},
+    {"id":"s1-area-representations","name":"Representations of data","topics":[{"id":"wst01-representations-data","name":"Representations of data","specificationRefs":["Statistics 1: representations of data"]}]},
+    {"id":"s1-area-probability","name":"Probability","topics":[{"id":"wst01-probability","name":"Probability","specificationRefs":["Statistics 1: probability"]}]},
+    {"id":"s1-area-correlation-regression","name":"Correlation and regression","topics":[{"id":"wst01-correlation-regression","name":"Correlation and regression","specificationRefs":["Statistics 1: correlation and regression"]}]},
+    {"id":"s1-area-discrete-random-variables","name":"Discrete random variables","topics":[{"id":"wst01-discrete-random-variables","name":"Discrete random variables","specificationRefs":["Statistics 1: discrete random variables"]}]},
+    {"id":"s1-area-discrete-distributions","name":"Discrete distributions","topics":[{"id":"wst01-discrete-distributions","name":"Discrete distributions","specificationRefs":["Statistics 1: discrete distributions"]}]},
+    {"id":"s1-area-normal-distribution","name":"The Normal distribution","topics":[{"id":"wst01-normal-distribution","name":"The Normal distribution","specificationRefs":["Statistics 1: the Normal distribution"]}]}
+  ]
+}

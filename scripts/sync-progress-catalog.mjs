@@ -10,7 +10,7 @@ if (emulator && (!projectId.startsWith('demo-') || !/^(127\.0\.0\.1|localhost):\
 }
 if (!emulator && projectId.startsWith('demo-')) throw new Error('A demo project requires FIRESTORE_EMULATOR_HOST.');
 // Include every published qualification, matching lib/qualifications.ts.
-const indexes = await Promise.all(['question-index.json', 'p1-question-index.json'].map(async file =>
+const indexes = await Promise.all(['question-index.json', 'p1-question-index.json', 's1-question-index.json'].map(async file =>
   JSON.parse(await readFile(new URL(`../data/website/${file}`, import.meta.url), 'utf8')),
 ));
 const questions = indexes.flatMap(index => index.questions);

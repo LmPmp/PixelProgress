@@ -1,0 +1,2668 @@
+{
+  "schemaVersion": 1,
+  "qualificationCode": "WST01",
+  "questionCount": 71,
+  "questions": [
+    {
+      "id": "wst01-2020-october-01-q01",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 2,
+      "questionNumber": 1,
+      "marks": 5,
+      "paperPosition": 1,
+      "exam": {
+        "series": "October",
+        "year": 2020,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2020-06-04"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q01/question-01.svg",
+          "width": 487,
+          "height": 140
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q01/question-02.svg",
+          "width": 487,
+          "height": 20
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 322
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2020-october-01-q02",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 2,
+      "marks": 13,
+      "paperPosition": 2,
+      "exam": {
+        "series": "October",
+        "year": 2020,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2020-06-04"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q02/question-01.svg",
+          "width": 487,
+          "height": 714
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q02/question-02.svg",
+          "width": 487,
+          "height": 20
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 746
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2020-october-01-q03",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 3,
+      "marks": 13,
+      "paperPosition": 3,
+      "exam": {
+        "series": "October",
+        "year": 2020,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2020-06-04"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q03/question-01.svg",
+          "width": 487,
+          "height": 347
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q03/question-02.svg",
+          "width": 487,
+          "height": 20
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 730
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2020-october-01-q04",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 4,
+      "questionNumber": 4,
+      "marks": 14,
+      "paperPosition": 4,
+      "exam": {
+        "series": "October",
+        "year": 2020,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2020-06-04"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q04/question-01.svg",
+          "width": 487,
+          "height": 700
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q04/question-02.svg",
+          "width": 487,
+          "height": 340
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 748
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2020-october-01-q05",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 15,
+      "paperPosition": 5,
+      "exam": {
+        "series": "October",
+        "year": 2020,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2020-06-04"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q05/question-01.svg",
+          "width": 487,
+          "height": 495
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q05/question-02.svg",
+          "width": 487,
+          "height": 20
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 738
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2020-october-01-q06",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [
+        "wst01-discrete-distributions",
+        "wst01-normal-distribution"
+      ],
+      "difficulty": 4,
+      "questionNumber": 6,
+      "marks": 15,
+      "paperPosition": 6,
+      "exam": {
+        "series": "October",
+        "year": 2020,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2020-06-04"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q06/question-01.svg",
+          "width": 487,
+          "height": 635
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q06/question-02.svg",
+          "width": 487,
+          "height": 20
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2020-october-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 744
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-january-01-q01",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 2,
+      "questionNumber": 1,
+      "marks": 5,
+      "paperPosition": 1,
+      "exam": {
+        "series": "January",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2021-01-13"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q01/question-01.svg",
+          "width": 487,
+          "height": 350
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q01/question-02.svg",
+          "width": 487,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 626
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-january-01-q02",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 3,
+      "questionNumber": 2,
+      "marks": 9,
+      "paperPosition": 2,
+      "exam": {
+        "series": "January",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2021-01-13"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q02/question-01.svg",
+          "width": 487,
+          "height": 425
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q02/question-02.svg",
+          "width": 487,
+          "height": 132
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 634
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-january-01-q03",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 3,
+      "marks": 13,
+      "paperPosition": 3,
+      "exam": {
+        "series": "January",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2021-01-13"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q03/question-01.svg",
+          "width": 487,
+          "height": 290
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q03/question-02.svg",
+          "width": 487,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 700
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-january-01-q04",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [
+        "wst01-discrete-distributions"
+      ],
+      "difficulty": 4,
+      "questionNumber": 4,
+      "marks": 16,
+      "paperPosition": 4,
+      "exam": {
+        "series": "January",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2021-01-13"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q04/question-01.svg",
+          "width": 487,
+          "height": 549
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q04/question-02.svg",
+          "width": 487,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 743
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-january-01-q05",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 17,
+      "paperPosition": 5,
+      "exam": {
+        "series": "January",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2021-01-13"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q05/question-01.svg",
+          "width": 487,
+          "height": 664
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q05/question-02.svg",
+          "width": 487,
+          "height": 438
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q05/question-03.svg",
+          "width": 487,
+          "height": 703
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 744
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q05/mark-scheme-02.svg",
+          "width": 446,
+          "height": 506
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-january-01-q06",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 6,
+      "marks": 15,
+      "paperPosition": 6,
+      "exam": {
+        "series": "January",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2021-01-13"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q06/question-01.svg",
+          "width": 487,
+          "height": 474
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q06/question-02.svg",
+          "width": 487,
+          "height": 21
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 749
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-january-01-q06/mark-scheme-02.svg",
+          "width": 595,
+          "height": 748
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-june-01-q01",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 2,
+      "questionNumber": 1,
+      "marks": 5,
+      "paperPosition": 1,
+      "exam": {
+        "series": "June",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q01/question-01.svg",
+          "width": 488,
+          "height": 539
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q01/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 684
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-june-01-q02",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 2,
+      "marks": 12,
+      "paperPosition": 2,
+      "exam": {
+        "series": "June",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q02/question-01.svg",
+          "width": 488,
+          "height": 327
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q02/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 717
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-june-01-q03",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 4,
+      "questionNumber": 3,
+      "marks": 14,
+      "paperPosition": 3,
+      "exam": {
+        "series": "June",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q03/question-01.svg",
+          "width": 488,
+          "height": 625
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q03/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 746
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-june-01-q04",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 4,
+      "marks": 13,
+      "paperPosition": 4,
+      "exam": {
+        "series": "June",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q04/question-01.svg",
+          "width": 488,
+          "height": 319
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q04/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 675
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-june-01-q05",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 15,
+      "paperPosition": 5,
+      "exam": {
+        "series": "June",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q05/question-01.svg",
+          "width": 488,
+          "height": 360
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q05/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 647
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-june-01-q06",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [
+        "wst01-measures-location-spread"
+      ],
+      "difficulty": 4,
+      "questionNumber": 6,
+      "marks": 16,
+      "paperPosition": 6,
+      "exam": {
+        "series": "June",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q06/question-01.svg",
+          "width": 488,
+          "height": 582
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q06/question-02.svg",
+          "width": 488,
+          "height": 34
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-june-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 748
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-october-01-q01",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 7,
+      "paperPosition": 1,
+      "exam": {
+        "series": "October",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q01/question-01.svg",
+          "width": 488,
+          "height": 489
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q01/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 708
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-october-01-q02",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 2,
+      "marks": 12,
+      "paperPosition": 2,
+      "exam": {
+        "series": "October",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q02/question-01.svg",
+          "width": 488,
+          "height": 456
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q02/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 742
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-october-01-q03",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 4,
+      "questionNumber": 3,
+      "marks": 14,
+      "paperPosition": 3,
+      "exam": {
+        "series": "October",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q03/question-01.svg",
+          "width": 488,
+          "height": 725
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q03/question-02.svg",
+          "width": 488,
+          "height": 322
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q03/question-03.svg",
+          "width": 488,
+          "height": 368
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 738
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-october-01-q04",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [
+        "wst01-discrete-random-variables"
+      ],
+      "difficulty": 4,
+      "questionNumber": 4,
+      "marks": 13,
+      "paperPosition": 4,
+      "exam": {
+        "series": "October",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q04/question-01.svg",
+          "width": 488,
+          "height": 475
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q04/question-02.svg",
+          "width": 488,
+          "height": 256
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q04/question-03.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 741
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-october-01-q05",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 14,
+      "paperPosition": 5,
+      "exam": {
+        "series": "October",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q05/question-01.svg",
+          "width": 488,
+          "height": 455
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q05/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 734
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2021-october-01-q06",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 6,
+      "marks": 15,
+      "paperPosition": 6,
+      "exam": {
+        "series": "October",
+        "year": 2021,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q06/question-01.svg",
+          "width": 488,
+          "height": 431
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q06/question-02.svg",
+          "width": 488,
+          "height": 34
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 703
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2021-october-01-q06/mark-scheme-02.svg",
+          "width": 595,
+          "height": 205
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q01",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [
+        "wst01-discrete-random-variables"
+      ],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 11,
+      "paperPosition": 1,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q01/question-01.svg",
+          "width": 488,
+          "height": 632
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q01/question-02.svg",
+          "width": 488,
+          "height": 702
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 707
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q02",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 2,
+      "questionNumber": 2,
+      "marks": 6,
+      "paperPosition": 2,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q02/question-01.svg",
+          "width": 488,
+          "height": 319
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q02/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 457
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q03",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data",
+        "wst01-probability"
+      ],
+      "difficulty": 3,
+      "questionNumber": 3,
+      "marks": 10,
+      "paperPosition": 3,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q03/question-01.svg",
+          "width": 488,
+          "height": 648
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q03/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 637
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q04",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [
+        "wst01-discrete-distributions"
+      ],
+      "difficulty": 4,
+      "questionNumber": 4,
+      "marks": 13,
+      "paperPosition": 4,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q04/question-01.svg",
+          "width": 488,
+          "height": 365
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q04/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 748
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q05",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 3,
+      "questionNumber": 5,
+      "marks": 11,
+      "paperPosition": 5,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q05/question-01.svg",
+          "width": 488,
+          "height": 324
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q05/question-02.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 644
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q06",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 6,
+      "marks": 13,
+      "paperPosition": 6,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q06/question-01.svg",
+          "width": 488,
+          "height": 695
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q06/question-02.svg",
+          "width": 488,
+          "height": 233
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q06/question-03.svg",
+          "width": 488,
+          "height": 36
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 748
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-january-01-q07",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 3,
+      "questionNumber": 7,
+      "marks": 11,
+      "paperPosition": 7,
+      "exam": {
+        "series": "January",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q07/question-01.svg",
+          "width": 488,
+          "height": 332
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q07/question-02.svg",
+          "width": 488,
+          "height": 21
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-january-01-q07/mark-scheme-01.svg",
+          "width": 595,
+          "height": 698
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-june-01-q01",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 11,
+      "paperPosition": 1,
+      "exam": {
+        "series": "June",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q01/question-01.svg",
+          "width": 521,
+          "height": 734
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q01/question-02.svg",
+          "width": 521,
+          "height": 143
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q01/question-03.svg",
+          "width": 521,
+          "height": 212
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 703
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-june-01-q02",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 2,
+      "marks": 14,
+      "paperPosition": 2,
+      "exam": {
+        "series": "June",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q02/question-01.svg",
+          "width": 521,
+          "height": 464
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q02/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 678
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-june-01-q03",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data",
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 3,
+      "marks": 14,
+      "paperPosition": 3,
+      "exam": {
+        "series": "June",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q03/question-01.svg",
+          "width": 521,
+          "height": 671
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q03/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 715
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q03/mark-scheme-02.svg",
+          "width": 551,
+          "height": 14
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-june-01-q04",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 4,
+      "marks": 11,
+      "paperPosition": 4,
+      "exam": {
+        "series": "June",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q04/question-01.svg",
+          "width": 521,
+          "height": 327
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q04/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 705
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-june-01-q05",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 14,
+      "paperPosition": 5,
+      "exam": {
+        "series": "June",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q05/question-01.svg",
+          "width": 521,
+          "height": 655
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q05/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 620
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-june-01-q06",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 6,
+      "marks": 11,
+      "paperPosition": 6,
+      "exam": {
+        "series": "June",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q06/question-01.svg",
+          "width": 521,
+          "height": 165
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q06/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-june-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 644
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q01",
+      "primaryTopicId": "wst01-representations-data",
+      "secondaryTopicIds": [
+        "wst01-measures-location-spread"
+      ],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 11,
+      "paperPosition": 1,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q01/question-01.svg",
+          "width": 521,
+          "height": 632
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q01/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 750
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q01/mark-scheme-02.svg",
+          "width": 595,
+          "height": 60
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q02",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 2,
+      "marks": 13,
+      "paperPosition": 2,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q02/question-01.svg",
+          "width": 521,
+          "height": 425
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q02/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 727
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q03",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 3,
+      "marks": 10,
+      "paperPosition": 3,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q03/question-01.svg",
+          "width": 521,
+          "height": 358
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q03/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 751
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q04",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 2,
+      "questionNumber": 4,
+      "marks": 4,
+      "paperPosition": 4,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q04/question-01.svg",
+          "width": 521,
+          "height": 118
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q04/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 454
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q05",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 5,
+      "marks": 12,
+      "paperPosition": 5,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q05/question-01.svg",
+          "width": 521,
+          "height": 374
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q05/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 598
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q06",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 6,
+      "marks": 11,
+      "paperPosition": 6,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q06/question-01.svg",
+          "width": 521,
+          "height": 439
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q06/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 700
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2022-october-01-q07",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 7,
+      "marks": 14,
+      "paperPosition": 7,
+      "exam": {
+        "series": "October",
+        "year": 2022,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q07/question-01.svg",
+          "width": 521,
+          "height": 426
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q07/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2022-october-01-q07/mark-scheme-01.svg",
+          "width": 595,
+          "height": 750
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-january-01-q01",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 10,
+      "paperPosition": 1,
+      "exam": {
+        "series": "January",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q01/question-01.svg",
+          "width": 521,
+          "height": 685
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q01/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 690
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-january-01-q02",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 2,
+      "marks": 10,
+      "paperPosition": 2,
+      "exam": {
+        "series": "January",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q02/question-01.svg",
+          "width": 521,
+          "height": 300
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q02/question-02.svg",
+          "width": 521,
+          "height": 546
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q02/question-03.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 760
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-january-01-q03",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 3,
+      "marks": 11,
+      "paperPosition": 3,
+      "exam": {
+        "series": "January",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q03/question-01.svg",
+          "width": 521,
+          "height": 263
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q03/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 678
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-january-01-q04",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 4,
+      "marks": 13,
+      "paperPosition": 4,
+      "exam": {
+        "series": "January",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q04/question-01.svg",
+          "width": 521,
+          "height": 439
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q04/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 745
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-january-01-q05",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-measures-location-spread"
+      ],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 17,
+      "paperPosition": 5,
+      "exam": {
+        "series": "January",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q05/question-01.svg",
+          "width": 521,
+          "height": 390
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q05/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 741
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-january-01-q06",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 6,
+      "marks": 14,
+      "paperPosition": 6,
+      "exam": {
+        "series": "January",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q06/question-01.svg",
+          "width": 521,
+          "height": 450
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q06/question-02.svg",
+          "width": 521,
+          "height": 288
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q06/question-03.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-january-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 735
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q01",
+      "primaryTopicId": "wst01-representations-data",
+      "secondaryTopicIds": [
+        "wst01-measures-location-spread"
+      ],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 8,
+      "paperPosition": 1,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q01/question-01.svg",
+          "width": 521,
+          "height": 545
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q01/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 675
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q02",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 2,
+      "marks": 13,
+      "paperPosition": 2,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q02/question-01.svg",
+          "width": 521,
+          "height": 465
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q02/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 741
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q03",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 3,
+      "questionNumber": 3,
+      "marks": 9,
+      "paperPosition": 3,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q03/question-01.svg",
+          "width": 521,
+          "height": 487
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q03/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 563
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q04",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 4,
+      "marks": 9,
+      "paperPosition": 4,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q04/question-01.svg",
+          "width": 521,
+          "height": 328
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q04/question-02.svg",
+          "width": 521,
+          "height": 711
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 692
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q05",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 13,
+      "paperPosition": 5,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q05/question-01.svg",
+          "width": 521,
+          "height": 395
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q05/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 742
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q06",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 6,
+      "marks": 9,
+      "paperPosition": 6,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q06/question-01.svg",
+          "width": 521,
+          "height": 233
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q06/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 700
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-june-01-q07",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 4,
+      "questionNumber": 7,
+      "marks": 14,
+      "paperPosition": 7,
+      "exam": {
+        "series": "June",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-05-11"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q07/question-01.svg",
+          "width": 521,
+          "height": 342
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q07/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-june-01-q07/mark-scheme-01.svg",
+          "width": 595,
+          "height": 746
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-october-01-q01",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 11,
+      "paperPosition": 1,
+      "exam": {
+        "series": "October",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q01/question-01.svg",
+          "width": 521,
+          "height": 396
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q01/question-02.svg",
+          "width": 521,
+          "height": 266
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q01/question-03.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 632
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-october-01-q02",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-representations-data"
+      ],
+      "difficulty": 4,
+      "questionNumber": 2,
+      "marks": 13,
+      "paperPosition": 2,
+      "exam": {
+        "series": "October",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-10-12"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q02/question-01.svg",
+          "width": 521,
+          "height": 637
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q02/question-02.svg",
+          "width": 521,
+          "height": 251
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q02/question-03.svg",
+          "width": 521,
+          "height": 303
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 659
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-october-01-q03",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 3,
+      "marks": 12,
+      "paperPosition": 3,
+      "exam": {
+        "series": "October",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-10-12"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q03/question-01.svg",
+          "width": 521,
+          "height": 719
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q03/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 774
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-october-01-q04",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 4,
+      "marks": 12,
+      "paperPosition": 4,
+      "exam": {
+        "series": "October",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-10-12"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q04/question-01.svg",
+          "width": 521,
+          "height": 370
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q04/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 748
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-october-01-q05",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [],
+      "difficulty": 4,
+      "questionNumber": 5,
+      "marks": 15,
+      "paperPosition": 5,
+      "exam": {
+        "series": "October",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-10-12"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q05/question-01.svg",
+          "width": 521,
+          "height": 446
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q05/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 756
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2023-october-01-q06",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 6,
+      "marks": 12,
+      "paperPosition": 6,
+      "exam": {
+        "series": "October",
+        "year": 2023,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2023-10-12"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q06/question-01.svg",
+          "width": 521,
+          "height": 354
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q06/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 680
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2023-october-01-q06/mark-scheme-02.svg",
+          "width": 595,
+          "height": 229
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q01",
+      "primaryTopicId": "wst01-representations-data",
+      "secondaryTopicIds": [
+        "wst01-measures-location-spread",
+        "wst01-probability"
+      ],
+      "difficulty": 3,
+      "questionNumber": 1,
+      "marks": 8,
+      "paperPosition": 1,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q01/question-01.svg",
+          "width": 521,
+          "height": 614
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q01/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q01/mark-scheme-01.svg",
+          "width": 595,
+          "height": 629
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q02",
+      "primaryTopicId": "wst01-measures-location-spread",
+      "secondaryTopicIds": [
+        "wst01-correlation-regression"
+      ],
+      "difficulty": 3,
+      "questionNumber": 2,
+      "marks": 12,
+      "paperPosition": 2,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q02/question-01.svg",
+          "width": 521,
+          "height": 556
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q02/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q02/mark-scheme-01.svg",
+          "width": 595,
+          "height": 697
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q03",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 3,
+      "marks": 8,
+      "paperPosition": 3,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q03/question-01.svg",
+          "width": 521,
+          "height": 575
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q03/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q03/mark-scheme-01.svg",
+          "width": 595,
+          "height": 512
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q04",
+      "primaryTopicId": "wst01-correlation-regression",
+      "secondaryTopicIds": [
+        "wst01-measures-location-spread"
+      ],
+      "difficulty": 3,
+      "questionNumber": 4,
+      "marks": 12,
+      "paperPosition": 4,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q04/question-01.svg",
+          "width": 521,
+          "height": 657
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q04/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q04/mark-scheme-01.svg",
+          "width": 595,
+          "height": 694
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q05",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [
+        "wst01-probability"
+      ],
+      "difficulty": 3,
+      "questionNumber": 5,
+      "marks": 7,
+      "paperPosition": 5,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q05/question-01.svg",
+          "width": 521,
+          "height": 233
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q05/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q05/mark-scheme-01.svg",
+          "width": 595,
+          "height": 390
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q06",
+      "primaryTopicId": "wst01-probability",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 6,
+      "marks": 9,
+      "paperPosition": 6,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q06/question-01.svg",
+          "width": 521,
+          "height": 286
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q06/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q06/mark-scheme-01.svg",
+          "width": 595,
+          "height": 635
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q07",
+      "primaryTopicId": "wst01-discrete-random-variables",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 7,
+      "marks": 10,
+      "paperPosition": 7,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q07/question-01.svg",
+          "width": 521,
+          "height": 291
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q07/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q07/mark-scheme-01.svg",
+          "width": 595,
+          "height": 698
+        }
+      ],
+      "qualificationCode": "WST01"
+    },
+    {
+      "id": "wst01-2024-january-01-q08",
+      "primaryTopicId": "wst01-normal-distribution",
+      "secondaryTopicIds": [],
+      "difficulty": 3,
+      "questionNumber": 8,
+      "marks": 9,
+      "paperPosition": 8,
+      "exam": {
+        "series": "January",
+        "year": 2024,
+        "paperCode": "WST01",
+        "variant": "01",
+        "printedQuestionPaperDate": "2024-01-10"
+      },
+      "questionSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q08/question-01.svg",
+          "width": 521,
+          "height": 235
+        },
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q08/question-02.svg",
+          "width": 521,
+          "height": 25
+        }
+      ],
+      "markSchemeSvgs": [
+        {
+          "src": "/question-bank/s1/assets/wst01-2024-january-01-q08/mark-scheme-01.svg",
+          "width": 595,
+          "height": 684
+        }
+      ],
+      "qualificationCode": "WST01"
+    }
+  ],
+  "publicationStatus": "published"
+}

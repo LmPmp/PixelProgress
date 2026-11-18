@@ -4,19 +4,23 @@ import Link from 'next/link';
 import { useAccount } from '@/components/AccountProvider';
 import { paperRequest } from '@/lib/papers/client';
 import { validMarks } from '@/lib/progress.mjs';
+import { defaultIalUnit, ialUnits, qualificationDestination } from '@/lib/qualification-routing.mjs';
+import type { IalUnit } from '@/lib/qualification-types';
 import type { PaperSpec } from '@/lib/papers/types';
 import PaperDownloads from '@/components/PaperDownloads';
-export default function MyPastPapers() {
+export default function MyPastPapers({ module }: { module: IalUnit }) {
   const { user, loading } = useAccount();
   if (loading || !user) return null;
-  return <PaperHistory key={user.uid} />;
+  return <PaperHistory key={`${user.uid}-${module}`} module={module} />;
 }
-function PaperHistory() {
+function PaperHistory({ module }: { module: IalUnit }) {
   const { user } = useAccount();
   const [papers, setPapers] = useState<PaperSpec[]>([]), [loading, setLoading] = useState(true);
   const [error, setError] = useState(''), [cursor, setCursor] = useState<string | null>(null);
   const [reload, setReload] = useState(0);
   const lock = useRef(false);
+  const unit = ialUnits[module];
+  const modulePapers = papers.filter(paper => (paper.module ?? defaultIalUnit) === module);
   useEffect(() => {
     let active = true;
     void paperRequest('/api/papers', user).then(data => { if (active) { setPapers(data.papers); setCursor(data.nextCursor); setError(''); } }).catch(e => { if (active) setError(e.message); }).finally(() => { if (active) setLoading(false); });
@@ -30,15 +34,15 @@ function PaperHistory() {
     finally { setLoading(false); lock.current = false; }
   }
   return <section id="my-past-papers" className="profile-past-papers surface-panel" aria-labelledby="my-past-papers-title">
-    <div className="profile-past-papers-heading"><h2 id="my-past-papers-title">My Past Papers</h2><Link className="pixel-button button-secondary" href="/ial/papers">Create a new paper <span aria-hidden="true">→</span></Link></div>
+    <div className="profile-past-papers-heading"><h2 id="my-past-papers-title">My Past Papers</h2><Link className="pixel-button button-secondary" href={qualificationDestination(module, 'papers')}>Create a new paper <span aria-hidden="true">→</span></Link></div>
     {loading && <p role="status">Loading papers…</p>}
     {error && <div role="alert"><p className="form-error">{error}</p><button className="pixel-button" onClick={() => { setLoading(true); setReload(n => n + 1); }}>Retry</button></div>}
-    {!loading && !error && !papers.length && <p>Your generated papers will appear here.</p>}
-    <div className="paper-history">{papers.map(paper => <SavedPaper key={paper.id} paper={paper} onSaved={updated => setPapers(old => old.map(p => p.id === updated.id ? updated : p))} />)}</div>
+    {!loading && !error && !modulePapers.length && <p>{cursor ? `No ${unit.shortName} papers among the records loaded so far.` : `Your generated ${unit.shortName} papers will appear here.`}</p>}
+    <div className="paper-history">{modulePapers.map(paper => <SavedPaper key={paper.id} paper={paper} unitName={unit.name} onSaved={updated => setPapers(old => old.map(p => p.id === updated.id ? updated : p))} />)}</div>
     {cursor && <button className="pixel-button" disabled={loading} onClick={() => void more()}>Load older papers</button>}
   </section>;
 }
-function SavedPaper({ paper, onSaved }: { paper: PaperSpec; onSaved: (paper: PaperSpec) => void }) {
+function SavedPaper({ paper, unitName, onSaved }: { paper: PaperSpec; unitName: string; onSaved: (paper: PaperSpec) => void }) {
   const { user } = useAccount();
   const [editing, setEditing] = useState(false), [score, setScore] = useState('');
   const [busy, setBusy] = useState(false), [error, setError] = useState('');
@@ -52,7 +56,7 @@ function SavedPaper({ paper, onSaved }: { paper: PaperSpec; onSaved: (paper: Pap
     finally { setBusy(false); lock.current = false; }
   }
   return <article className="saved-paper">
-    <div className="saved-paper-info"><h3>Pure Mathematics 1</h3><dl className="saved-paper-meta">
+    <div className="saved-paper-info"><h3>{unitName}</h3><dl className="saved-paper-meta">
       <div><dt>Difficulty</dt><dd className="paper-capitalise">{paper.difficulty}</dd></div>
       <div><dt>Date</dt><dd><time dateTime={paper.generatedAt}>{paper.generatedAt.slice(0, 10)}</time></dd></div>
       <div><dt>Total marks</dt><dd>{paper.totalMarks}</dd></div>

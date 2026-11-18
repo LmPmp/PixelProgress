@@ -1,15 +1,10 @@
 import type { Metadata } from 'next';
-import QualificationHome from '@/components/QualificationHome';
-import { qualificationBanks } from '@/lib/qualifications';
+import IALUnitChooser from '@/components/IALUnitChooser';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/ial' },
-  title: 'IAL Maths Dashboard | Pixel Progress',
-  description: 'Revise Edexcel International A Level Pure Mathematics 1 topics and track your progress.',
+  title: 'IAL Maths Units | Pixel Progress',
+  description: 'Choose an Edexcel International A Level Mathematics unit.',
 };
 
-export default function IALHome() {
-  const bank = qualificationBanks().find(item => item.id === 'wma11')!;
-  const questions = bank.questions.map(({ id, primaryTopicId, marks, exam, questionNumber }) => ({ id, primaryTopicId, marks, exam, questionNumber }));
-  return <QualificationHome qualification="wma11" questions={questions} />;
-}
+export default function IALHome() { return <IALUnitChooser />; }

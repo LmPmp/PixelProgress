@@ -2,12 +2,14 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { useAccount } from '@/components/AccountProvider';
-import { questionHref } from '@/lib/progress.mjs';
+import { areaQuestions, progressColour, progressSummary, questionHref } from '@/lib/progress.mjs';
+import { defaultIalUnit, ialUnitIds, ialUnits } from '@/lib/qualification-routing.mjs';
+import type { IalUnit, Qualification, QualificationBank } from '@/lib/qualification-types';
 
 type Topic = { id: string; name: string };
 type Area = { id: string; name: string; topics: Topic[] };
 type Question = { id: string; primaryTopicId: string; marks: number };
-type Bank = { id: string; label: string; areas: Area[]; questions: Question[] };
+type Bank = { id: QualificationBank['id']; areas: Area[]; questions: Question[] };
 
 type Student = {
   uid: string;
@@ -76,7 +78,8 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
   const [selectedUid, setSelectedUid] = useState<string | null>(null);
   const [detail, setDetail] = useState<StudentDetail | null>(null);
   const [search, setSearch] = useState('');
-  const [bankId, setBankId] = useState('4ma1');
+  const [qualification, setQualification] = useState<Qualification>('4ma1');
+  const [unit, setUnit] = useState<IalUnit>(defaultIalUnit);
   const [busy, setBusy] = useState(false);
   const [detailBusy, setDetailBusy] = useState(false);
   const [error, setError] = useState('');
@@ -170,7 +173,9 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
     );
   }, [students, search]);
 
-  const bank = banks.find(b => b.id === bankId) ?? banks[0];
+  const bankId = qualification === 'ial' ? unit : qualification;
+  const bank = banks.find(b => b.id === bankId);
+  const papers = detail?.papers.filter(paper => paper.module === bankId) ?? [];
 
   if (accountLoading) {
     return <main className="account-page surface-panel">Loading account…</main>;
@@ -231,10 +236,7 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
                   <button
                     className="pixel-button"
                     type="button"
-                    onClick={() => {
-                      setSelectedUid(student.uid);
-                      setBankId('4ma1');
-                    }}
+                    onClick={() => setSelectedUid(student.uid)}
                   >
                     View Progress
                   </button>
@@ -273,25 +275,29 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
           {detailBusy && <p role="status">Loading student progress…</p>}
           {detailError && <p role="alert" className="form-error">{detailError}</p>}
 
-          {detail && (
+          {detail && detail.user.uid === selectedUid && (
             <>
               <h2>{detail.user.displayName || detail.user.email || 'Student'}</h2>
               <p>{detail.user.email}</p>
 
               <h3>Question Progress</h3>
 
-              <div className="account-links">
-                {banks.map(item => (
-                  <button
-                    type="button"
-                    className="pixel-button"
-                    key={item.id}
-                    aria-pressed={item.id === bankId}
-                    onClick={() => setBankId(item.id)}
-                  >
-                    {item.label}
-                  </button>
-                ))}
+              <div className="paper-options">
+                <label>
+                  Qualification
+                  <select value={qualification} onChange={event => setQualification(event.target.value === 'ial' ? 'ial' : '4ma1')}>
+                    <option value="4ma1">IGCSE Maths</option>
+                    <option value="ial">IAL Maths</option>
+                  </select>
+                </label>
+                {qualification === 'ial' && <label>
+                  Unit
+                  <select value={unit} onChange={event => setUnit(event.target.value === 'wst01' ? 'wst01' : defaultIalUnit)}>
+                    {ialUnitIds.map(id => (
+                      <option key={id} value={id}>{ialUnits[id].name} ({ialUnits[id].shortName})</option>
+                    ))}
+                  </select>
+                </label>}
               </div>
 
               {bank && (
@@ -304,16 +310,14 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
 
               <h3>Generated Past Papers</h3>
 
-              {!detail.papers.length
-                ? <p>No saved past papers.</p>
+              {!papers.length
+                ? <p>No saved past papers for this selection{detail.papers.length === 100 ? ' among the 100 most recent records' : ''}.</p>
                 : (
                   <div className="paper-history">
-                    {detail.papers.map(paper => (
+                    {papers.map(paper => (
                       <article className="saved-paper" key={paper.id}>
                         <h4>
-                          {paper.module === 'wma11'
-                            ? 'Pure Mathematics 1'
-                            : paper.module}
+                          {qualification === 'ial' ? ialUnits[unit].name : 'IGCSE Maths'}
                           {' · '}
                           {paper.difficulty}
                         </h4>
@@ -332,8 +336,8 @@ export default function AdminDashboard({ banks }: { banks: Bank[] }) {
                   </div>
                 )}
 
-              {detail.papers.length === 100 && (
-                <p>Showing the 100 most recent saved papers.</p>
+              {papers.length > 0 && detail.papers.length === 100 && (
+                <p>Filtered from the 100 most recent saved papers.</p>
               )}
             </>
           )}
@@ -357,15 +361,17 @@ function StudentProgress({
     [bank.questions]
   );
 
-  const relevant = attempts
-    .filter(a => questionMap.has(a.questionId))
-    .sort((a, b) =>
-      (b.updatedAt || '').localeCompare(a.updatedAt || '')
-    );
-
-  const totalFull = relevant.filter(
-    a => a.maximumMarks > 0 && a.marksAwarded === a.maximumMarks
-  ).length;
+  const relevant = useMemo(() => {
+    const byQuestion = new Map<string, Attempt>();
+    const ordered = attempts.filter(a => questionMap.has(a.questionId))
+      .sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
+    for (const attempt of ordered) {
+      if (!byQuestion.has(attempt.questionId)) byQuestion.set(attempt.questionId, attempt);
+    }
+    return [...byQuestion.values()].filter(attempt => progressColour(attempt) !== 'neutral');
+  }, [attempts, questionMap]);
+  const results = Object.fromEntries(relevant.map(attempt => [attempt.questionId, attempt]));
+  const totals = progressSummary(bank.questions, results);
 
   const selectedArea = bank.areas.find(a => a.id === areaId);
 
@@ -382,20 +388,15 @@ function StudentProgress({
   return (
     <div>
       <dl className="progress-totals">
-        <div><dt>Attempted</dt><dd>{relevant.length}</dd></div>
-        <div><dt>Available</dt><dd>{bank.questions.length}</dd></div>
-        <div><dt>Full marks</dt><dd>{totalFull}</dd></div>
+        <div><dt>Attempted</dt><dd>{totals.attempted}</dd></div>
+        <div><dt>Available</dt><dd>{totals.available}</dd></div>
+        <div><dt>Full marks</dt><dd>{totals.fullMarks}</dd></div>
       </dl>
 
       <h4>Areas</h4>
       <div className="progress-areas">
         {bank.areas.map(area => {
-          const topics = new Set(area.topics.map(t => t.id));
-          const questions = bank.questions.filter(
-            q => topics.has(q.primaryTopicId)
-          );
-          const ids = new Set(questions.map(q => q.id));
-          const completed = relevant.filter(a => ids.has(a.questionId));
+          const counts = progressSummary(areaQuestions(bank.questions, area), results);
 
           return (
             <button
@@ -408,7 +409,7 @@ function StudentProgress({
             >
               <strong>{area.name}</strong>
               <span>
-                {completed.length} / {questions.length} attempted
+                {counts.attempted} / {counts.available} attempted
               </span>
             </button>
           );
@@ -426,12 +427,7 @@ function StudentProgress({
         <ul>
           {selectedAttempts.map(attempt => {
             const question = questionMap.get(attempt.questionId);
-            const ratio = attempt.maximumMarks > 0
-              ? attempt.marksAwarded / attempt.maximumMarks
-              : 0;
-            const colour = ratio === 1
-              ? 'green'
-              : ratio <= 0.25 ? 'red' : 'yellow';
+            const colour = progressColour(attempt);
 
             return (
               <li key={attempt.id}>

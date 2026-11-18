@@ -5,16 +5,28 @@ import { browserLocalPersistence, onAuthStateChanged, setPersistence, signOut, t
 import { collection, doc, onSnapshot, setDoc } from 'firebase/firestore';
 import { accountError, firebaseConfigured, getFirebaseClient } from '@/lib/firebase/client';
 import type { Results } from '@/lib/progress.mjs';
-import { isQualificationId, readStoredQualification, writeStoredQualification } from '@/lib/qualification-routing.mjs';
+import type { CourseSelection, IalUnit, Qualification } from '@/lib/qualification-types';
+import { defaultIalUnit, parseCourseSelection, qualificationSelectionKey, readStoredQualification, selectionFromLegacy, writeStoredQualification } from '@/lib/qualification-routing.mjs';
 
-export type QualificationId = '4ma1' | 'wma11';
-function readLocalPreference(): QualificationId | null {
+export type QualificationId = Qualification | IalUnit;
+function readLocalPreference(): CourseSelection | null {
   try {
-    return readStoredQualification(window.localStorage) as QualificationId | null;
+    const storage = window.localStorage;
+    const stored = storage.getItem(qualificationSelectionKey);
+    if (stored) {
+      try {
+        const selection = parseCourseSelection(JSON.parse(stored));
+        if (selection) return selection;
+      } catch { /* Fall back to the legacy preference if the JSON is malformed. */ }
+    }
+    return selectionFromLegacy(readStoredQualification(storage));
   } catch { return null; }
 }
-function writeLocalPreference(value: QualificationId) {
-  try { writeStoredQualification(window.localStorage, value); } catch { /* Browser storage can be disabled. */ }
+function writeLocalPreference(value: CourseSelection) {
+  try {
+    window.localStorage.setItem(qualificationSelectionKey, JSON.stringify(value));
+    writeStoredQualification(window.localStorage, value.qualification === '4ma1' ? '4ma1' : value.unit ?? defaultIalUnit);
+  } catch { /* Browser storage can be disabled. */ }
 }
 
 type Account = {
@@ -23,7 +35,8 @@ type Account = {
   configured: boolean;
   error: string;
   logout: () => Promise<void>;
-  preferredQualification: QualificationId | null;
+  preferredQualification: Qualification | null;
+  selectedUnit: IalUnit | null;
   preferenceLoading: boolean;
   setPreferredQualification: (value: QualificationId) => Promise<void>;
 };
@@ -38,6 +51,10 @@ export function useProgress() { return useContext(ProgressContext); }
 export function usePreferredQualification() {
   const { preferredQualification, preferenceLoading, setPreferredQualification } = useAccount();
   return { preferredQualification, preferenceLoading, setPreferredQualification };
+}
+export function useCourseSelection() {
+  const { preferredQualification, selectedUnit, preferenceLoading, setPreferredQualification } = useAccount();
+  return { qualification: preferredQualification, unit: selectedUnit, preferenceLoading, setPreferredQualification };
 }
 
 function PrivateProgress({ userId, children }: { userId: string | null; children: ReactNode }) {
@@ -63,11 +80,12 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(firebaseConfigured);
   const [error, setError] = useState('');
-  const [preferenceState, setPreferenceState] = useState<{ owner: string | null; value: QualificationId | null; loaded: boolean }>({ owner: null, value: null, loaded: false });
+  const [preferenceState, setPreferenceState] = useState<{ owner: string | null; value: CourseSelection | null; loaded: boolean }>({ owner: null, value: null, loaded: false });
   const migratedUsers = useRef(new Set<string>());
   const activeOwner = user?.uid ?? null;
   const preferenceLoading = loading || !preferenceState.loaded || preferenceState.owner !== activeOwner;
-  const preferredQualification = preferenceLoading ? null : preferenceState.value;
+  const preferredQualification = preferenceLoading ? null : preferenceState.value?.qualification ?? null;
+  const selectedUnit = preferenceLoading ? null : preferenceState.value?.unit ?? null;
   useEffect(() => {
     let active = true;
     let unsubscribe = () => {};
@@ -107,16 +125,22 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
     const preferenceRef = doc(client.db, 'users', user.uid, 'preferences', 'settings');
     const unsubscribe = onSnapshot(preferenceRef, snapshot => {
       if (!active) return;
-      const value = snapshot.data()?.preferredQualification;
-      if (isQualificationId(value)) {
+      const data = snapshot.data();
+      const savedSelection = parseCourseSelection(data?.selectedCourse);
+      const value = savedSelection ?? selectionFromLegacy(data?.preferredQualification);
+      if (value) {
         setPreferenceState({ owner: user.uid, value, loaded: true });
         writeLocalPreference(value);
+        const preferredQualification = value.qualification === '4ma1' ? '4ma1' : value.unit ?? defaultIalUnit;
+        if (!savedSelection || data?.preferredQualification !== preferredQualification) {
+          void setDoc(preferenceRef, { selectedCourse: value, preferredQualification }, { merge: true });
+        }
       } else {
         const local = readLocalPreference();
         setPreferenceState({ owner: user.uid, value: local, loaded: true });
         if (local && !migratedUsers.current.has(user.uid)) {
           migratedUsers.current.add(user.uid);
-          void setDoc(preferenceRef, { preferredQualification: local }).catch(() => {
+          void setDoc(preferenceRef, { selectedCourse: local, preferredQualification: local.qualification === '4ma1' ? '4ma1' : local.unit ?? defaultIalUnit }, { merge: true }).catch(() => {
             migratedUsers.current.delete(user.uid);
           });
         }
@@ -128,13 +152,17 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
   }, [loading, user]);
 
   async function setPreferredQualification(value: QualificationId) {
-    setPreferenceState({ owner: activeOwner, value, loaded: true });
-    writeLocalPreference(value);
+    const previous = preferenceState.value;
+    const selection: CourseSelection = value === '4ma1' ? { qualification: '4ma1', unit: null }
+      : value === 'ial' ? { qualification: 'ial', unit: previous?.qualification === 'ial' ? previous.unit : defaultIalUnit }
+      : { qualification: 'ial', unit: value };
+    setPreferenceState({ owner: activeOwner, value: selection, loaded: true });
+    writeLocalPreference(selection);
     if (!user) return;
     const client = getFirebaseClient();
     if (!client) return;
     try {
-      await setDoc(doc(client.db, 'users', user.uid, 'preferences', 'settings'), { preferredQualification: value });
+      await setDoc(doc(client.db, 'users', user.uid, 'preferences', 'settings'), { selectedCourse: selection, preferredQualification: selection.qualification === '4ma1' ? '4ma1' : selection.unit ?? defaultIalUnit }, { merge: true });
       migratedUsers.current.add(user.uid);
     } catch { /* The local preference remains available if the profile write is unavailable. */ }
   }
@@ -145,7 +173,7 @@ export default function AccountProvider({ children }: { children: ReactNode }) {
     setUser(null);
   }
   return (
-    <AccountContext.Provider value={{ user, loading, configured: firebaseConfigured, error, logout, preferredQualification, preferenceLoading, setPreferredQualification }}>
+    <AccountContext.Provider value={{ user, loading, configured: firebaseConfigured, error, logout, preferredQualification, selectedUnit, preferenceLoading, setPreferredQualification }}>
       {/* Remount immediately on account changes so another student's marks cannot flash. */}
       <PrivateProgress key={user?.uid ?? 'guest'} userId={user?.uid ?? null}>{children}</PrivateProgress>
     </AccountContext.Provider>

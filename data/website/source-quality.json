@@ -876,6 +876,72 @@
       "status": "quarantined",
       "path": "data/input/ial-p1/specimen-2018-qp.pdf",
       "reason": "Flattened raster handwriting, answers and worked solutions in all ten specimen questions. Replaced by clean official Pearson QP."
+    },
+    "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66": {
+      "status": "clean",
+      "path": "data/input/ial-s1/october-2023-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf": {
+      "status": "clean",
+      "path": "data/input/ial-s1/october-2020-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215": {
+      "status": "clean",
+      "path": "data/input/ial-s1/january-2021-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474": {
+      "status": "clean",
+      "path": "data/input/ial-s1/june-2021-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e": {
+      "status": "clean",
+      "path": "data/input/ial-s1/october-2021-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6": {
+      "status": "clean",
+      "path": "data/input/ial-s1/january-2022-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b": {
+      "status": "clean",
+      "path": "data/input/ial-s1/june-2022-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859": {
+      "status": "clean",
+      "path": "data/input/ial-s1/october-2022-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430": {
+      "status": "clean",
+      "path": "data/input/ial-s1/january-2023-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae": {
+      "status": "clean",
+      "path": "data/input/ial-s1/june-2023-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
+    },
+    "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd": {
+      "status": "clean",
+      "path": "data/input/ial-s1/january-2024-qp.pdf",
+      "reviewNote": "Reviewed WST01 source through rendered question segments. Exam furniture excluded from approved crops.",
+      "scanFindingsReviewed": []
     }
   },
   "questions": {
@@ -22664,6 +22730,1631 @@
           "sha256": "dc9b078f1c9b92589e9625082ea0086af895e5499299744895796d2580719100",
           "width": 455,
           "height": 474
+        }
+      }
+    },
+    "wst01-2023-october-01-q01": {
+      "status": "clean",
+      "sourceSha256": "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q01/reviewed-original/segment-01/page-002-1783378fb889/crop.pdf": "3a443e062bfa0c0f7ef235d69440ad847173c0f903f0c41d8ff3b4eb4dd303bb",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q01/reviewed-original/segment-01/page-002-1783378fb889/crop.svg": "bb2fcb97a569862b207d98d921c017f3bf929ba9afde558e0c60df20b0fef718",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q01/reviewed-original/segment-02/page-003-8cbb364a293b/crop.pdf": "a48216d715da5751cd3e5e23aadc2c7f6ac4798d7d35427c2fdcd96262d1544f",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q01/reviewed-original/segment-02/page-003-8cbb364a293b/crop.svg": "1fd932cb6eade161bbe17a8b8703c1d5201b587cf2fa7d19d13907820e49609e",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q01/reviewed-original/segment-03/page-005-6b179760884f/crop.pdf": "f3c149abd8175fc7bf741342d8679a5a4badabfbb0ccb2499a24b80d33af1737",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q01/reviewed-original/segment-03/page-005-6b179760884f/crop.svg": "cd319fa00837ea3da7a4bffbe2dffefe42eac8ac5cf65fec90f8c4d53e92b7b3"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-october-01-q01/question-01.svg": {
+          "sha256": "bb2fcb97a569862b207d98d921c017f3bf929ba9afde558e0c60df20b0fef718",
+          "width": 521,
+          "height": 396
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q01/question-02.svg": {
+          "sha256": "1fd932cb6eade161bbe17a8b8703c1d5201b587cf2fa7d19d13907820e49609e",
+          "width": 521,
+          "height": 266
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q01/question-03.svg": {
+          "sha256": "cd319fa00837ea3da7a4bffbe2dffefe42eac8ac5cf65fec90f8c4d53e92b7b3",
+          "width": 521,
+          "height": 25
+        }
+      }
+    },
+    "wst01-2020-october-01-q01": {
+      "status": "clean",
+      "sourceSha256": "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q01/corrected-without-marking-gutter/segment-01/page-002-83b59c4a4216/crop.svg": "c576690559b7f193c5701f006589e9c3d5272d26fa6a43f406cb67e353046783",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q01/corrected-without-marking-gutter/segment-01/page-002-83b59c4a4216/crop.pdf": "e0c93bcb41098d907f49be5e109157562818bdf44983f851db2114b9926c1a4d",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q01/corrected-without-marking-gutter/segment-02/page-003-09c890f237a1/crop.svg": "575682c62db9686bbc449050a48d52b00010f21a6070b34cb87c3a2e48e73366",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q01/corrected-without-marking-gutter/segment-02/page-003-09c890f237a1/crop.pdf": "c6291befa8d2dd7f0476e646ce3d3d7b82fa60557d49e535aa412c91513615f0"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2020-october-01-q01/question-01.svg": {
+          "width": 487,
+          "height": 140,
+          "sha256": "c576690559b7f193c5701f006589e9c3d5272d26fa6a43f406cb67e353046783"
+        },
+        "/question-bank/s1/assets/wst01-2020-october-01-q01/question-02.svg": {
+          "width": 487,
+          "height": 20,
+          "sha256": "575682c62db9686bbc449050a48d52b00010f21a6070b34cb87c3a2e48e73366"
+        }
+      }
+    },
+    "wst01-2020-october-01-q02": {
+      "status": "clean",
+      "sourceSha256": "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q02/corrected-without-marking-gutter/segment-01/page-004-ed0aa76b7dd2/crop.svg": "838928b34d8c668f95044f8a96830f130c5adb56f06a8b2e032ce20e5ea9e55c",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q02/corrected-without-marking-gutter/segment-01/page-004-ed0aa76b7dd2/crop.pdf": "bf9a73a50c0ebce77d7c2ed2bae37dde047af2b2d9d62cea480dd8e7d6e4faec",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q02/corrected-without-marking-gutter/segment-02/page-007-6c0612c618a1/crop.svg": "b0fad8ddbfdb55c635f9fcec467f5db4353af7d6ce8ec297e57171b12573784f",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q02/corrected-without-marking-gutter/segment-02/page-007-6c0612c618a1/crop.pdf": "53d039aef8f31647135e02a6915cbb4b391db96ec21401ca5c23f0d2febced38"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2020-october-01-q02/question-01.svg": {
+          "width": 487,
+          "height": 714,
+          "sha256": "838928b34d8c668f95044f8a96830f130c5adb56f06a8b2e032ce20e5ea9e55c"
+        },
+        "/question-bank/s1/assets/wst01-2020-october-01-q02/question-02.svg": {
+          "width": 487,
+          "height": 20,
+          "sha256": "b0fad8ddbfdb55c635f9fcec467f5db4353af7d6ce8ec297e57171b12573784f"
+        }
+      }
+    },
+    "wst01-2020-october-01-q03": {
+      "status": "clean",
+      "sourceSha256": "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q03/corrected-without-marking-gutter/segment-01/page-008-ddaae618cb8c/crop.svg": "8200d5ec458f11fdfed011d59c319ccb6736200dc4c7c31df2beb83f0fdfeeb4",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q03/corrected-without-marking-gutter/segment-01/page-008-ddaae618cb8c/crop.pdf": "23f3f19b9936ee676af30c80888cf47545b7d6e13ab58fa3d49a9a3cfbd9971f",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q03/corrected-without-marking-gutter/segment-02/page-011-4a1f9d8a4f9f/crop.svg": "3da7d8f224d208b41d0c81c4970dac47bd490eb92dba64e5c0233391316fd5fa",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q03/corrected-without-marking-gutter/segment-02/page-011-4a1f9d8a4f9f/crop.pdf": "c8dafb0d7f3874e24a8dfa05a94321bca21567be4b879c2b05fad857657e9842"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2020-october-01-q03/question-01.svg": {
+          "width": 487,
+          "height": 347,
+          "sha256": "8200d5ec458f11fdfed011d59c319ccb6736200dc4c7c31df2beb83f0fdfeeb4"
+        },
+        "/question-bank/s1/assets/wst01-2020-october-01-q03/question-02.svg": {
+          "width": 487,
+          "height": 20,
+          "sha256": "3da7d8f224d208b41d0c81c4970dac47bd490eb92dba64e5c0233391316fd5fa"
+        }
+      }
+    },
+    "wst01-2020-october-01-q04": {
+      "status": "clean",
+      "sourceSha256": "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q04/corrected-without-marking-gutter/segment-01/page-012-99c346dfb4fe/crop.svg": "414093316fd633cac9b84524727a2c12f261c0df82b1fe07120eb039f6757073",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q04/corrected-without-marking-gutter/segment-01/page-012-99c346dfb4fe/crop.pdf": "77a0db63dcaf50abec995b06031242e198ba3351642438af4d6cb622f323b770",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q04/corrected-without-marking-gutter/segment-02/page-015-cbced962ebb8/crop.svg": "8bd66d183f46932afdf244d3c49d6e3c4555b8eea58d36c9c2cfe8ac150a54ea",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q04/corrected-without-marking-gutter/segment-02/page-015-cbced962ebb8/crop.pdf": "b236624599e8ec3a13fe90be031c07ec145bd96902ec921e85cbda7bc6e6c97b"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2020-october-01-q04/question-01.svg": {
+          "width": 487,
+          "height": 700,
+          "sha256": "414093316fd633cac9b84524727a2c12f261c0df82b1fe07120eb039f6757073"
+        },
+        "/question-bank/s1/assets/wst01-2020-october-01-q04/question-02.svg": {
+          "width": 487,
+          "height": 340,
+          "sha256": "8bd66d183f46932afdf244d3c49d6e3c4555b8eea58d36c9c2cfe8ac150a54ea"
+        }
+      }
+    },
+    "wst01-2020-october-01-q05": {
+      "status": "clean",
+      "sourceSha256": "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q05/corrected-without-marking-gutter/segment-01/page-016-c31d8e162a65/crop.svg": "5c3903052659cfba861c96f8f578a90a760df733322503987a10610ac6949aba",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q05/corrected-without-marking-gutter/segment-01/page-016-c31d8e162a65/crop.pdf": "b8a5226def84b051359abd447cda6ca2dec40b5baba1457be4e2ad57e49fe7dd",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q05/corrected-without-marking-gutter/segment-02/page-019-472196d8a29d/crop.svg": "d6053fa006b86d505c5a91f7944b310ea51eb7e51c94f68277bd4a83503d2ad8",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q05/corrected-without-marking-gutter/segment-02/page-019-472196d8a29d/crop.pdf": "218aba3bc33c3f12f75b1c681eb52e37426dcea942f9257b77239946bc7ef464"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2020-october-01-q05/question-01.svg": {
+          "width": 487,
+          "height": 495,
+          "sha256": "5c3903052659cfba861c96f8f578a90a760df733322503987a10610ac6949aba"
+        },
+        "/question-bank/s1/assets/wst01-2020-october-01-q05/question-02.svg": {
+          "width": 487,
+          "height": 20,
+          "sha256": "d6053fa006b86d505c5a91f7944b310ea51eb7e51c94f68277bd4a83503d2ad8"
+        }
+      }
+    },
+    "wst01-2020-october-01-q06": {
+      "status": "clean",
+      "sourceSha256": "a2d8752adeaf07c9b2c507ca60f0df73506ba492797419ff2bf13e41067018cf",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q06/corrected-without-marking-gutter/segment-01/page-020-b69e0326b9bb/crop.svg": "51a3a435cda559bd0922e267f169e8a31fe9c4b8cd46340f6803d454217d24f1",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q06/corrected-without-marking-gutter/segment-01/page-020-b69e0326b9bb/crop.pdf": "1398bfbbf81290f2dba8e52fa536d090e4da9f8af13c7e438beddf3da08ef2c5",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q06/corrected-without-marking-gutter/segment-02/page-024-26c0edab574c/crop.svg": "e2b7e043cd2a1ea7ab21e47c66dbad35580b0648f5bdee3c4fd74113219714a7",
+        "data/output/ial-s1/papers/october-2020/wst01-2020-october-01-q06/corrected-without-marking-gutter/segment-02/page-024-26c0edab574c/crop.pdf": "7488bf3c01638171d4c097b657d977bcd7329b1e338dc0930b19f0e086187773"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2020-october-01-q06/question-01.svg": {
+          "width": 487,
+          "height": 635,
+          "sha256": "51a3a435cda559bd0922e267f169e8a31fe9c4b8cd46340f6803d454217d24f1"
+        },
+        "/question-bank/s1/assets/wst01-2020-october-01-q06/question-02.svg": {
+          "width": 487,
+          "height": 20,
+          "sha256": "e2b7e043cd2a1ea7ab21e47c66dbad35580b0648f5bdee3c4fd74113219714a7"
+        }
+      }
+    },
+    "wst01-2021-january-01-q01": {
+      "status": "clean",
+      "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q01/corrected-original/segment-01/page-002-8740b500685d/crop.svg": "da399daefc6aaec5aa5c71bc8ca15d4a1d661255e7b8a47f122728d7d0c6a67c",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q01/corrected-original/segment-01/page-002-8740b500685d/crop.pdf": "bab695b7b0760761447f82250f6e1054b15b2f5b44f552c62a9650464043de40",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q01/corrected-original/segment-02/page-003-9f2322a16653/crop.svg": "8699daa3fe25de32b33289a0fd02f606947b89caf37da8ca1e6650a124153cdc",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q01/corrected-original/segment-02/page-003-9f2322a16653/crop.pdf": "3a9505c7d4b947349f7eb7378925e32939ee4eda250cad8f7437162db26d491b"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-january-01-q01/question-01.svg": {
+          "width": 487,
+          "height": 350,
+          "sha256": "da399daefc6aaec5aa5c71bc8ca15d4a1d661255e7b8a47f122728d7d0c6a67c"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q01/question-02.svg": {
+          "width": 487,
+          "height": 36,
+          "sha256": "8699daa3fe25de32b33289a0fd02f606947b89caf37da8ca1e6650a124153cdc"
+        }
+      }
+    },
+    "wst01-2021-january-01-q02": {
+      "status": "clean",
+      "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q02/corrected-original/segment-01/page-004-97ce1a164b2b/crop.svg": "8b20d09c514dfc19b47dd56d481f8563a4ced2447c30163d99c3984ebd90cc9b",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q02/corrected-original/segment-01/page-004-97ce1a164b2b/crop.pdf": "9e67fbe1b642120bc7a1c8b4ca92af2044df6298d3c511c4c165ada245054fa9",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q02/corrected-original/segment-02/page-005-1fbd55b45139/crop.svg": "bb9f2200e9bf563d98d4c42021ba9be728513076265f9bf825fa54cab18e6d2c",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q02/corrected-original/segment-02/page-005-1fbd55b45139/crop.pdf": "332049ac07692e7a45c8b6548e1326e63e0e102b75a2d616587ad94a831db903"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-january-01-q02/question-01.svg": {
+          "width": 487,
+          "height": 425,
+          "sha256": "8b20d09c514dfc19b47dd56d481f8563a4ced2447c30163d99c3984ebd90cc9b"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q02/question-02.svg": {
+          "width": 487,
+          "height": 132,
+          "sha256": "bb9f2200e9bf563d98d4c42021ba9be728513076265f9bf825fa54cab18e6d2c"
+        }
+      }
+    },
+    "wst01-2021-january-01-q03": {
+      "status": "clean",
+      "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q03/corrected-original/segment-01/page-006-2414fb3a868d/crop.svg": "8c0d74f9db99353c42de45417070cec3d5b1c79ba122f1a654a9aef465017a1d",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q03/corrected-original/segment-01/page-006-2414fb3a868d/crop.pdf": "e068321726970f5340e34a845e39efbd4eac413b46e75e748f451523089e7872",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q03/corrected-original/segment-02/page-009-12f9059dc5e0/crop.svg": "b704ed9aea4b941ddc1c6bb23f4602a60cf9c5a453934aca19e2be62dcdca5ce",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q03/corrected-original/segment-02/page-009-12f9059dc5e0/crop.pdf": "a5a5de4344aa4d2fd8d7b58bde88d56a6dffe848b3d518b221b966c852479f26"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-january-01-q03/question-01.svg": {
+          "width": 487,
+          "height": 290,
+          "sha256": "8c0d74f9db99353c42de45417070cec3d5b1c79ba122f1a654a9aef465017a1d"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q03/question-02.svg": {
+          "width": 487,
+          "height": 36,
+          "sha256": "b704ed9aea4b941ddc1c6bb23f4602a60cf9c5a453934aca19e2be62dcdca5ce"
+        }
+      }
+    },
+    "wst01-2021-january-01-q04": {
+      "status": "clean",
+      "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q04/corrected-original/segment-01/page-010-5f57b3e54662/crop.svg": "d7b66998fab12c5d4c9ec21331705d2517709295ee17d16cddb13608206e5384",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q04/corrected-original/segment-01/page-010-5f57b3e54662/crop.pdf": "da30b44a9630c8283a7922d8de7ffad5a1e80b7d7bbb4827263fce96ae5697f4",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q04/corrected-original/segment-02/page-013-beec855965bf/crop.svg": "f3979aea26b0616d9bc8186b32f74f659b1e91d19349e4f9cec66b85b0ae78ed",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q04/corrected-original/segment-02/page-013-beec855965bf/crop.pdf": "3b6c7747aaf61e7c7eea9164a8167c33dfd2635f6532b55a9bcdfc505f0a7123"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-january-01-q04/question-01.svg": {
+          "width": 487,
+          "height": 549,
+          "sha256": "d7b66998fab12c5d4c9ec21331705d2517709295ee17d16cddb13608206e5384"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q04/question-02.svg": {
+          "width": 487,
+          "height": 36,
+          "sha256": "f3979aea26b0616d9bc8186b32f74f659b1e91d19349e4f9cec66b85b0ae78ed"
+        }
+      }
+    },
+    "wst01-2021-january-01-q05": {
+      "status": "clean",
+      "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q05/corrected-original/segment-01/page-014-6c46bfefe87e/crop.svg": "3cc0df685879bd393bc3185cd665b89435e7f4f70f906e7e286be5571f21c039",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q05/corrected-original/segment-01/page-014-6c46bfefe87e/crop.pdf": "281bd08cc687ba8d6f269af1f4ca8607ac339e6487418abdfcecdcf2727de4dd",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q05/corrected-original/segment-02/page-015-2fc0f7cf15e7/crop.svg": "b315fbad3ef9678d3ae8b876b319f46a2f0ef92e3166ec0ba9a2c3ad96476cd7",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q05/corrected-original/segment-02/page-015-2fc0f7cf15e7/crop.pdf": "aac58d8cc5cab9c4e0e18d20c60a441a0635f57acd8688255aa4639ab05dc066",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q05/corrected-original/segment-03/page-017-1c786281dacd/crop.svg": "7c57c573f688ca21a91f7d2f47401344616ee2421c76ff0a4f40dd15d03020c9",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q05/corrected-original/segment-03/page-017-1c786281dacd/crop.pdf": "99fe97dbb7136da30d10e8b6766f78d9c01b119bb50ca3b7cf0ffb52392a833a"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-january-01-q05/question-01.svg": {
+          "width": 487,
+          "height": 664,
+          "sha256": "3cc0df685879bd393bc3185cd665b89435e7f4f70f906e7e286be5571f21c039"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q05/question-02.svg": {
+          "width": 487,
+          "height": 438,
+          "sha256": "b315fbad3ef9678d3ae8b876b319f46a2f0ef92e3166ec0ba9a2c3ad96476cd7"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q05/question-03.svg": {
+          "width": 487,
+          "height": 703,
+          "sha256": "7c57c573f688ca21a91f7d2f47401344616ee2421c76ff0a4f40dd15d03020c9"
+        }
+      }
+    },
+    "wst01-2021-january-01-q06": {
+      "status": "clean",
+      "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q06/corrected-with-total/segment-01/page-018-56d1e5037480/crop.svg": "5ae9e855583740c7845361429aef1b1beadd8bfaad4b59da9df7440bfe242a75",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q06/corrected-with-total/segment-01/page-018-56d1e5037480/crop.pdf": "398e36a622938f2815edbfb96995f32bd77b4c6801ddb76703ab5615fe6a01f5",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q06/corrected-with-total/segment-02/page-020-40159be87a5c/crop.svg": "37a8c86a36f4f9e72715c35bde8955c615c106e7a400f7b0666ce58433c39928",
+        "data/output/ial-s1/papers/january-2021/wst01-2021-january-01-q06/corrected-with-total/segment-02/page-020-40159be87a5c/crop.pdf": "66dc6f2a391343b826b398351faca2e4f6c2214f59a498593e49986331c6848e"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-january-01-q06/question-01.svg": {
+          "width": 487,
+          "height": 474,
+          "sha256": "5ae9e855583740c7845361429aef1b1beadd8bfaad4b59da9df7440bfe242a75"
+        },
+        "/question-bank/s1/assets/wst01-2021-january-01-q06/question-02.svg": {
+          "width": 487,
+          "height": 21,
+          "sha256": "37a8c86a36f4f9e72715c35bde8955c615c106e7a400f7b0666ce58433c39928"
+        }
+      }
+    },
+    "wst01-2021-june-01-q01": {
+      "status": "clean",
+      "sourceSha256": "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q01/corrected-original/segment-01/page-002-25fd55c5dd5e/crop.svg": "1fad23edd7f8eb35b66a79ccc4123ea68abf314cef73238b4c4ab08844d9b21f",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q01/corrected-original/segment-01/page-002-25fd55c5dd5e/crop.pdf": "0ab1d965034e97fd1aef33fc657948ff5cb24bfba357b797556555048716aee0",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q01/corrected-original/segment-02/page-003-ee43365927f9/crop.svg": "4858638fddf0f8f6d8f886d21dc3942d2c1d2e22ae1e07d038f17eff614a602c",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q01/corrected-original/segment-02/page-003-ee43365927f9/crop.pdf": "dcdc67ad10708d4e194bf14514923e991713b479278c152e88ec1c266c80c974"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-june-01-q01/question-01.svg": {
+          "width": 488,
+          "height": 539,
+          "sha256": "1fad23edd7f8eb35b66a79ccc4123ea68abf314cef73238b4c4ab08844d9b21f"
+        },
+        "/question-bank/s1/assets/wst01-2021-june-01-q01/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "4858638fddf0f8f6d8f886d21dc3942d2c1d2e22ae1e07d038f17eff614a602c"
+        }
+      }
+    },
+    "wst01-2021-june-01-q02": {
+      "status": "clean",
+      "sourceSha256": "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q02/corrected-original/segment-01/page-004-82388297665b/crop.svg": "6b9451fc381a9c98a88e0489b37642435c7c73c43decd0f302c83303feb8c335",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q02/corrected-original/segment-01/page-004-82388297665b/crop.pdf": "411e892e6e6bfbdca8146d5eede53300a6f6280ae4abbbe8afce72e13045f980",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q02/corrected-original/segment-02/page-005-53e4a631793c/crop.svg": "3960507d0286263fc7d0b5d038a10c904a3b901f3223eaebc730707fb6f58022",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q02/corrected-original/segment-02/page-005-53e4a631793c/crop.pdf": "b7066097303e63cbd2a73b086c7a26848388ca1595492eeaabbb6d841b854607"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-june-01-q02/question-01.svg": {
+          "width": 488,
+          "height": 327,
+          "sha256": "6b9451fc381a9c98a88e0489b37642435c7c73c43decd0f302c83303feb8c335"
+        },
+        "/question-bank/s1/assets/wst01-2021-june-01-q02/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "3960507d0286263fc7d0b5d038a10c904a3b901f3223eaebc730707fb6f58022"
+        }
+      }
+    },
+    "wst01-2021-june-01-q03": {
+      "status": "clean",
+      "sourceSha256": "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q03/corrected-original/segment-01/page-006-df9e44b73b9e/crop.svg": "80cf4a23f736fe3bdd4e81be9668a74c2932d7567e13e2a2e4ad39778d694131",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q03/corrected-original/segment-01/page-006-df9e44b73b9e/crop.pdf": "74b6cda9e4bf4fac2ca5697c18a4d779d6ae23f59b2d6d0e343277e083d3cc22",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q03/corrected-original/segment-02/page-009-75c78b0869c3/crop.svg": "6214c43d8f494c330459befb561079d410f13d4b565ec3f5e1280857c88e61f9",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q03/corrected-original/segment-02/page-009-75c78b0869c3/crop.pdf": "f4fa3b72b99f8c97518661cd9d30ab96bd2c8485ea1805d70012d7606ddd9195"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-june-01-q03/question-01.svg": {
+          "width": 488,
+          "height": 625,
+          "sha256": "80cf4a23f736fe3bdd4e81be9668a74c2932d7567e13e2a2e4ad39778d694131"
+        },
+        "/question-bank/s1/assets/wst01-2021-june-01-q03/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "6214c43d8f494c330459befb561079d410f13d4b565ec3f5e1280857c88e61f9"
+        }
+      }
+    },
+    "wst01-2021-june-01-q04": {
+      "status": "clean",
+      "sourceSha256": "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q04/corrected-original/segment-01/page-010-8b87657a99a5/crop.svg": "0b9e9898c4e6c13e0f7765801d9ed6edc1b69ea8ae700da720c7103c02a45c2e",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q04/corrected-original/segment-01/page-010-8b87657a99a5/crop.pdf": "32ca1c1452021585205cd70a3c4dcca15d78d75ed05206ae59bdc34d193af048",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q04/corrected-original/segment-02/page-013-1ecc04b84d5d/crop.svg": "10f35ad34e6e2aafae0121892bcd13de7c86143dd2e14f98b04c9e3851f22d58",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q04/corrected-original/segment-02/page-013-1ecc04b84d5d/crop.pdf": "555be4ca925bf16d8f60ec3e9654eca1749f06fbc59884ece8e99d57db97b275"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-june-01-q04/question-01.svg": {
+          "width": 488,
+          "height": 319,
+          "sha256": "0b9e9898c4e6c13e0f7765801d9ed6edc1b69ea8ae700da720c7103c02a45c2e"
+        },
+        "/question-bank/s1/assets/wst01-2021-june-01-q04/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "10f35ad34e6e2aafae0121892bcd13de7c86143dd2e14f98b04c9e3851f22d58"
+        }
+      }
+    },
+    "wst01-2021-june-01-q05": {
+      "status": "clean",
+      "sourceSha256": "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q05/corrected-original/segment-01/page-014-8abad8ef219b/crop.svg": "d4d35f1c1a4044037dc19dc13b1e43220d208f75a62dbf8256684c6f17e61fef",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q05/corrected-original/segment-01/page-014-8abad8ef219b/crop.pdf": "d8487374e2a2ad168bb4c062d37897457c261aba821f72f902b9989a7b64d440",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q05/corrected-original/segment-02/page-017-1833dc6096ea/crop.svg": "231bcf4e632b6538f1a0a9907e25fc25202e439973c78c32d7bb120b8f3cef9e",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q05/corrected-original/segment-02/page-017-1833dc6096ea/crop.pdf": "6a1364bf685e0558f5ce063f49dd3c06564b3158295aa7498793120724152430"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-june-01-q05/question-01.svg": {
+          "width": 488,
+          "height": 360,
+          "sha256": "d4d35f1c1a4044037dc19dc13b1e43220d208f75a62dbf8256684c6f17e61fef"
+        },
+        "/question-bank/s1/assets/wst01-2021-june-01-q05/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "231bcf4e632b6538f1a0a9907e25fc25202e439973c78c32d7bb120b8f3cef9e"
+        }
+      }
+    },
+    "wst01-2021-june-01-q06": {
+      "status": "clean",
+      "sourceSha256": "a6419473f96286d131149d582d09ad21b961416e4bc272b1fca0334ea808b474",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q06/corrected-original/segment-01/page-018-21c43484bed9/crop.svg": "19112710fe258a8bb0505d4f4b92492964a95bdff26bb616850dbd3b8d4c7606",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q06/corrected-original/segment-01/page-018-21c43484bed9/crop.pdf": "a8ea10ae573e93d2864df3df4c827ec81326689e508d0aa327c82c8707cea862",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q06/corrected-original/segment-02/page-020-258128edb102/crop.svg": "1d78e79259cc57a8c64926359a6820e30c97cf2d7437f402aadef0bf3e968d5d",
+        "data/output/ial-s1/papers/june-2021/wst01-2021-june-01-q06/corrected-original/segment-02/page-020-258128edb102/crop.pdf": "9f6fd960e766dcae7c9cef09517ecb3dbb7b231013a626ed48cc1d58fa8aac83"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-june-01-q06/question-01.svg": {
+          "width": 488,
+          "height": 582,
+          "sha256": "19112710fe258a8bb0505d4f4b92492964a95bdff26bb616850dbd3b8d4c7606"
+        },
+        "/question-bank/s1/assets/wst01-2021-june-01-q06/question-02.svg": {
+          "width": 488,
+          "height": 34,
+          "sha256": "1d78e79259cc57a8c64926359a6820e30c97cf2d7437f402aadef0bf3e968d5d"
+        }
+      }
+    },
+    "wst01-2021-october-01-q01": {
+      "status": "clean",
+      "sourceSha256": "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q01/corrected-original/segment-01/page-002-2a37c9557c7e/crop.svg": "cd7b68354c21eb6142f0a9b4494246712d82a74ef30582438c9bff4b1d1a486f",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q01/corrected-original/segment-01/page-002-2a37c9557c7e/crop.pdf": "cb3bdaf832962de092da2cf3139df883886fe2f7e3594eef06b3842cc1bcc9d4",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q01/corrected-original/segment-02/page-003-da074549caf6/crop.svg": "5dd92e07379a4f6164ea0ab002a05a531a50c0b67252792d38fae2293649c308",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q01/corrected-original/segment-02/page-003-da074549caf6/crop.pdf": "215a0202a8d5bc026872e46486719394e3835f813d468c7bd40cfa01761f1b7d"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-october-01-q01/question-01.svg": {
+          "width": 488,
+          "height": 489,
+          "sha256": "cd7b68354c21eb6142f0a9b4494246712d82a74ef30582438c9bff4b1d1a486f"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q01/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "5dd92e07379a4f6164ea0ab002a05a531a50c0b67252792d38fae2293649c308"
+        }
+      }
+    },
+    "wst01-2021-october-01-q02": {
+      "status": "clean",
+      "sourceSha256": "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q02/corrected-original/segment-01/page-004-d7aea3b8f7e7/crop.svg": "c188d4a97f54521dd39b2d3b4ae11b6489c73818a8df7e0059d5f8220ba7769a",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q02/corrected-original/segment-01/page-004-d7aea3b8f7e7/crop.pdf": "a25c969840f8e9ba0e8a645a359a54ef109ead95a0c9ad8d3a90fd9e3659f978",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q02/corrected-original/segment-02/page-007-1f4e358cf513/crop.svg": "4f980aadb8bdb6bbecfab0e395ed3a2d5802f150ea36fd7a4db91501187d82ff",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q02/corrected-original/segment-02/page-007-1f4e358cf513/crop.pdf": "28ece07755f375cc404380cdd72620fb04e4eee3e04887b353c54af85c503f92"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-october-01-q02/question-01.svg": {
+          "width": 488,
+          "height": 456,
+          "sha256": "c188d4a97f54521dd39b2d3b4ae11b6489c73818a8df7e0059d5f8220ba7769a"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q02/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "4f980aadb8bdb6bbecfab0e395ed3a2d5802f150ea36fd7a4db91501187d82ff"
+        }
+      }
+    },
+    "wst01-2021-october-01-q03": {
+      "status": "clean",
+      "sourceSha256": "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q03/corrected-original/segment-01/page-008-6fd74fc007f1/crop.svg": "b136e4107e4f678d38a6399f878bb712bf03a6f378010b9bd0ad87045b6daa43",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q03/corrected-original/segment-01/page-008-6fd74fc007f1/crop.pdf": "1832dd6dc6499b7cae520d69f64844e3833d244b44abd85fce782ba5e9e2f585",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q03/corrected-original/segment-02/page-009-e378d00ddbab/crop.svg": "befa52e204b9d28d1109ee6290d346f9da64bf9e0d33630dce124fa5948cdec8",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q03/corrected-original/segment-02/page-009-e378d00ddbab/crop.pdf": "0ce2e8448d17e444bc18f70428bd7e72a7cddc8300c16019633b999e02f6f042",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q03/corrected-original/segment-03/page-011-b6be006699dd/crop.svg": "392f97e4fb962ed09759bc0a71b01f3340d052a50966a1dfb325af57a466c92b",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q03/corrected-original/segment-03/page-011-b6be006699dd/crop.pdf": "ad2a5be19959b1c5db91e601575d680713889fef8787f33fde3109ffdbdaf537"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-october-01-q03/question-01.svg": {
+          "width": 488,
+          "height": 725,
+          "sha256": "b136e4107e4f678d38a6399f878bb712bf03a6f378010b9bd0ad87045b6daa43"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q03/question-02.svg": {
+          "width": 488,
+          "height": 322,
+          "sha256": "befa52e204b9d28d1109ee6290d346f9da64bf9e0d33630dce124fa5948cdec8"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q03/question-03.svg": {
+          "width": 488,
+          "height": 368,
+          "sha256": "392f97e4fb962ed09759bc0a71b01f3340d052a50966a1dfb325af57a466c92b"
+        }
+      }
+    },
+    "wst01-2021-october-01-q04": {
+      "status": "clean",
+      "sourceSha256": "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q04/corrected-original/segment-01/page-012-8d3fc89e5860/crop.svg": "d0cc28113a682e1428139be570980204b33ad963a30a59d9ffab1ccdff0c2558",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q04/corrected-original/segment-01/page-012-8d3fc89e5860/crop.pdf": "8ab584f03fcc6b3c2d8d836eab9aa5d2e18480a1d05974725f1f410985d43d07",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q04/corrected-original/segment-02/page-013-46046acd0727/crop.svg": "6cbfa01220bec9bc40e63dc0983418ec8d149279c7f36f9df49f5ded94f69ca5",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q04/corrected-original/segment-02/page-013-46046acd0727/crop.pdf": "7eb8cbce0bdbe40b6bd773c6af3c34c612031199cb84d558a0dd9fb7306d8f4e",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q04/corrected-original/segment-03/page-015-1fee29a0dfba/crop.svg": "795264c83dffd66c4d158c785fee662f2279665d2847aa307630d3676d51c2d8",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q04/corrected-original/segment-03/page-015-1fee29a0dfba/crop.pdf": "da8bfb3de14ab4559608203d98e5bc5ebc2233b7850e7b0ef666f6d5cdda2cd1"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-october-01-q04/question-01.svg": {
+          "width": 488,
+          "height": 475,
+          "sha256": "d0cc28113a682e1428139be570980204b33ad963a30a59d9ffab1ccdff0c2558"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q04/question-02.svg": {
+          "width": 488,
+          "height": 256,
+          "sha256": "6cbfa01220bec9bc40e63dc0983418ec8d149279c7f36f9df49f5ded94f69ca5"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q04/question-03.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "795264c83dffd66c4d158c785fee662f2279665d2847aa307630d3676d51c2d8"
+        }
+      }
+    },
+    "wst01-2021-october-01-q05": {
+      "status": "clean",
+      "sourceSha256": "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q05/corrected-original/segment-01/page-016-a5e1c15b8091/crop.svg": "2f5247bab0fa7b1dc2845adafee90e293924378a0fd1a947a90608e300ee449b",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q05/corrected-original/segment-01/page-016-a5e1c15b8091/crop.pdf": "b44987fa17b241ca123161935ae32540897d02ad8b5c4c336c6289762fc46223",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q05/corrected-original/segment-02/page-019-a0d761574abc/crop.svg": "72b5692cee8050942ab7c19f7631d6d13244de47be613f64fd53ee3f476eb552",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q05/corrected-original/segment-02/page-019-a0d761574abc/crop.pdf": "3ee313287bb8f18cf081707e1044353a18f56cdeb20b13c85e627ef9f5a0e771"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-october-01-q05/question-01.svg": {
+          "width": 488,
+          "height": 455,
+          "sha256": "2f5247bab0fa7b1dc2845adafee90e293924378a0fd1a947a90608e300ee449b"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q05/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "72b5692cee8050942ab7c19f7631d6d13244de47be613f64fd53ee3f476eb552"
+        }
+      }
+    },
+    "wst01-2021-october-01-q06": {
+      "status": "clean",
+      "sourceSha256": "667db32fb3d8bf87cf05c5f79b2333cb387d09e2db6fbc38ab1db9414f5f5c8e",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q06/corrected-original/segment-01/page-020-b2bfb9965e11/crop.svg": "c0aaaf8f63465c379f920fa7253d848e024e101600980ef25b7d31eac86a6c9e",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q06/corrected-original/segment-01/page-020-b2bfb9965e11/crop.pdf": "1826eeabc2c111c15503d2868b739ea78e6eba12b3c2bf74e840e3cb9a2bc5a7",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q06/corrected-original/segment-02/page-024-e4658a29cf2f/crop.svg": "2341c711f63741503703876c6fdd01b5208b621261f806413d2071d2362091e8",
+        "data/output/ial-s1/papers/october-2021/wst01-2021-october-01-q06/corrected-original/segment-02/page-024-e4658a29cf2f/crop.pdf": "b715bbaec2014105d1f7ce3679bc004b3da5a26a230e885f86c22aeb7216f79b"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2021-october-01-q06/question-01.svg": {
+          "width": 488,
+          "height": 431,
+          "sha256": "c0aaaf8f63465c379f920fa7253d848e024e101600980ef25b7d31eac86a6c9e"
+        },
+        "/question-bank/s1/assets/wst01-2021-october-01-q06/question-02.svg": {
+          "width": 488,
+          "height": 34,
+          "sha256": "2341c711f63741503703876c6fdd01b5208b621261f806413d2071d2362091e8"
+        }
+      }
+    },
+    "wst01-2022-january-01-q01": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q01/corrected-original/segment-01/page-002-fedaa3c845a9/crop.svg": "52c920aa44b5f9cbd8289c62cc4036736299317d59f57ecb5e2e813f3a70b24d",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q01/corrected-original/segment-01/page-002-fedaa3c845a9/crop.pdf": "70070c1745d73dd7d4b797bdda14477f345f180d40fe7f7f23057caedbad4078",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q01/corrected-original/segment-02/page-005-74444a0fff33/crop.svg": "71f2ec381649818a6485e9f38d0dacdc592d2f44f691e46494702c7352a678dd",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q01/corrected-original/segment-02/page-005-74444a0fff33/crop.pdf": "b12817fc39868c8ff5b2ffa6ecdbe2fe27c5a08bf849f8756b560909f89725d3"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q01/question-01.svg": {
+          "width": 488,
+          "height": 632,
+          "sha256": "52c920aa44b5f9cbd8289c62cc4036736299317d59f57ecb5e2e813f3a70b24d"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q01/question-02.svg": {
+          "width": 488,
+          "height": 702,
+          "sha256": "71f2ec381649818a6485e9f38d0dacdc592d2f44f691e46494702c7352a678dd"
+        }
+      }
+    },
+    "wst01-2022-january-01-q02": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q02/corrected-original/segment-01/page-006-36649beeae5d/crop.svg": "91eca7c786c8b787ea9f057339ae64cbfae7c7b47b6a70e94072da8eb2baecab",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q02/corrected-original/segment-01/page-006-36649beeae5d/crop.pdf": "195b56207bbaa10294f8689db65dc6835b923804f9b0f81c5737502987eb60cb",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q02/corrected-original/segment-02/page-009-879a2e59e117/crop.svg": "7fc02a6b770de73044896604bcc7bc21b2d312dacbd40f33e6fe6f907e3cfdf2",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q02/corrected-original/segment-02/page-009-879a2e59e117/crop.pdf": "892224b30a4e4dcd472f80ac8c3d16e1982879d908ac53862be4da166ebcf12f"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q02/question-01.svg": {
+          "width": 488,
+          "height": 319,
+          "sha256": "91eca7c786c8b787ea9f057339ae64cbfae7c7b47b6a70e94072da8eb2baecab"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q02/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "7fc02a6b770de73044896604bcc7bc21b2d312dacbd40f33e6fe6f907e3cfdf2"
+        }
+      }
+    },
+    "wst01-2022-january-01-q03": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q03/corrected-original/segment-01/page-010-700312a7c12e/crop.svg": "ecfd5b30555e7e369083d6a9fcf7d65964e0aa874ecc3d0ad696b91fce4d7777",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q03/corrected-original/segment-01/page-010-700312a7c12e/crop.pdf": "f7489c3e0b81dba3ca22b12eaac2182422b19419b4047c62f83491853ae87a3a",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q03/corrected-original/segment-02/page-013-301dffe3b58c/crop.svg": "56533709b181d62fca9211e5d2c055da3164a0b02c23d791438122d4bfb6068b",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q03/corrected-original/segment-02/page-013-301dffe3b58c/crop.pdf": "e1b1574f39c2c948fe72bb8580dad5cf0026052c8f383fe6162bcd964a7e89ef"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q03/question-01.svg": {
+          "width": 488,
+          "height": 648,
+          "sha256": "ecfd5b30555e7e369083d6a9fcf7d65964e0aa874ecc3d0ad696b91fce4d7777"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q03/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "56533709b181d62fca9211e5d2c055da3164a0b02c23d791438122d4bfb6068b"
+        }
+      }
+    },
+    "wst01-2022-january-01-q04": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q04/corrected-original/segment-01/page-014-1843267af9b8/crop.svg": "6efc8816eea16366ae87863927a4b2f0fb83b3f12ede656c1acf4c25d4c71c3f",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q04/corrected-original/segment-01/page-014-1843267af9b8/crop.pdf": "4d11a2fa28714c90f66bf879619a7bc843e3940169a4c5e8898feb997c4b8816",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q04/corrected-original/segment-02/page-017-f7ae00084818/crop.svg": "dd7ea56538efbd8f4dcadbfcf89add2dfb2ff459549043329db66455d2e9c7c2",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q04/corrected-original/segment-02/page-017-f7ae00084818/crop.pdf": "666d135a41d9fadc512bce07acbf539d60f06cc1c1c51e5a582a169f88c2c185"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q04/question-01.svg": {
+          "width": 488,
+          "height": 365,
+          "sha256": "6efc8816eea16366ae87863927a4b2f0fb83b3f12ede656c1acf4c25d4c71c3f"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q04/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "dd7ea56538efbd8f4dcadbfcf89add2dfb2ff459549043329db66455d2e9c7c2"
+        }
+      }
+    },
+    "wst01-2022-january-01-q05": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q05/corrected-original/segment-01/page-018-1c5ee37b9a01/crop.svg": "23c08ff76b4917aed411ce53fc7384057a0728d7cb8ab35937986c5bd1841074",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q05/corrected-original/segment-01/page-018-1c5ee37b9a01/crop.pdf": "0a17a612c696450748119704178d324193a6af11f7bc0fe71a0823d9e4d9e1a5",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q05/corrected-original/segment-02/page-021-fa053b2da367/crop.svg": "608eeded523b9df6d1c1860e632f1d351cd536d88a2f62c70b2d98a655f742eb",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q05/corrected-original/segment-02/page-021-fa053b2da367/crop.pdf": "7dafecce589c0730e884f2d6ac2653ce7b845c3c21e818feec2fde4f68fbf816"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q05/question-01.svg": {
+          "width": 488,
+          "height": 324,
+          "sha256": "23c08ff76b4917aed411ce53fc7384057a0728d7cb8ab35937986c5bd1841074"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q05/question-02.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "608eeded523b9df6d1c1860e632f1d351cd536d88a2f62c70b2d98a655f742eb"
+        }
+      }
+    },
+    "wst01-2022-january-01-q06": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q06/corrected-original/segment-01/page-022-802d96f17c7f/crop.svg": "ae8a3b7aa8e833bcfd9014ada3c0398270643d2881eb8fef0c7ab34684e27c8a",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q06/corrected-original/segment-01/page-022-802d96f17c7f/crop.pdf": "dcd430c7f7f61b0e017dcb97ec92cd789a375f6b46017b9e4044c2ae43394353",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q06/corrected-original/segment-02/page-024-56dd3229ade1/crop.svg": "04d6f3f2154b666925fc49d1bc88a6e7dc199ae815e8464daabe1ddf703427e9",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q06/corrected-original/segment-02/page-024-56dd3229ade1/crop.pdf": "52829cfe4d39d23256a17d82af5d0fea1f4309ad8f4f13a0c6a8f403983ddd0b",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q06/corrected-original/segment-03/page-025-986a9782880c/crop.svg": "ce451dd030f79d15bbdd47dd6190737ac68d416a7bf15266ee23817ed5f709cc",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q06/corrected-original/segment-03/page-025-986a9782880c/crop.pdf": "99a6cfdcc0a53e935e2f8265eb502b1b8388743ebb733bc135fec5557899e7a3"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q06/question-01.svg": {
+          "width": 488,
+          "height": 695,
+          "sha256": "ae8a3b7aa8e833bcfd9014ada3c0398270643d2881eb8fef0c7ab34684e27c8a"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q06/question-02.svg": {
+          "width": 488,
+          "height": 233,
+          "sha256": "04d6f3f2154b666925fc49d1bc88a6e7dc199ae815e8464daabe1ddf703427e9"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q06/question-03.svg": {
+          "width": 488,
+          "height": 36,
+          "sha256": "ce451dd030f79d15bbdd47dd6190737ac68d416a7bf15266ee23817ed5f709cc"
+        }
+      }
+    },
+    "wst01-2022-january-01-q07": {
+      "status": "clean",
+      "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q07/corrected-with-total/segment-01/page-026-4047592c1430/crop.svg": "1105ba8220975d2f589bf50a7a79a3f382d50272a2931030231ec5fa648edb58",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q07/corrected-with-total/segment-01/page-026-4047592c1430/crop.pdf": "d1450bf416ff5b31836d4a46a8f12904fa2fb6c2757987291f40e8590cb15b8c",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q07/corrected-with-total/segment-02/page-028-790e131ef707/crop.svg": "046d392d16b38adf7ce5b5a284dec3a6f18c5165dbbb36637e3d301992f7772f",
+        "data/output/ial-s1/papers/january-2022/wst01-2022-january-01-q07/corrected-with-total/segment-02/page-028-790e131ef707/crop.pdf": "5a39d355a56906eab7ac7d7c3de33ae65e72f6ffa0d0f9b7af372e6585e15a97"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-january-01-q07/question-01.svg": {
+          "width": 488,
+          "height": 332,
+          "sha256": "1105ba8220975d2f589bf50a7a79a3f382d50272a2931030231ec5fa648edb58"
+        },
+        "/question-bank/s1/assets/wst01-2022-january-01-q07/question-02.svg": {
+          "width": 488,
+          "height": 21,
+          "sha256": "046d392d16b38adf7ce5b5a284dec3a6f18c5165dbbb36637e3d301992f7772f"
+        }
+      }
+    },
+    "wst01-2022-june-01-q01": {
+      "status": "clean",
+      "sourceSha256": "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q01/corrected-original/segment-01/page-002-d3ccce3f1262/crop.svg": "b8f37737f620e40525252f7614af90b17c7d03e87e3293e6fc269c1079fe925b",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q01/corrected-original/segment-01/page-002-d3ccce3f1262/crop.pdf": "cea16dfd087fab22cfc5bd0ea26c0c426ac9050339fa67e1867a5f2d4b0bd8ce",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q01/corrected-original/segment-02/page-003-4f82609f582f/crop.svg": "40d05cd12b088ff9122f0675e91afbe84ff33e156cdec9b7f8da58b0db833d51",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q01/corrected-original/segment-02/page-003-4f82609f582f/crop.pdf": "5d1982bc0af9460908343c1f2431cab9566b1738cdd7e2f9cc74b5a192d55eec",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q01/corrected-original/segment-03/page-005-10a482719525/crop.svg": "2d0346950c6a9061af6c2b54bbe57bf359d6ff348abdadf0d2f0af5873e3bf3c",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q01/corrected-original/segment-03/page-005-10a482719525/crop.pdf": "2363ff7604dcd10c96230c92e0b35093856e91cba1d93473756ec066adc4d867"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-june-01-q01/question-01.svg": {
+          "width": 521,
+          "height": 734,
+          "sha256": "b8f37737f620e40525252f7614af90b17c7d03e87e3293e6fc269c1079fe925b"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q01/question-02.svg": {
+          "width": 521,
+          "height": 143,
+          "sha256": "40d05cd12b088ff9122f0675e91afbe84ff33e156cdec9b7f8da58b0db833d51"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q01/question-03.svg": {
+          "width": 521,
+          "height": 212,
+          "sha256": "2d0346950c6a9061af6c2b54bbe57bf359d6ff348abdadf0d2f0af5873e3bf3c"
+        }
+      }
+    },
+    "wst01-2022-june-01-q02": {
+      "status": "clean",
+      "sourceSha256": "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q02/corrected-original/segment-01/page-006-9816b32be60f/crop.svg": "40ecbd1f369623d797d199ad9fe58a776f549d7a7c1ebde6577ec99d95d83472",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q02/corrected-original/segment-01/page-006-9816b32be60f/crop.pdf": "f9f627e0d21a1cd02cab7e51f60c0563fd2d279b7f642accc33b8ef2b14140a0",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q02/corrected-original/segment-02/page-009-383cb7a5627f/crop.svg": "d76cf29644c7d3600b495b83d01c44365dc7479013b7b9cb483993874cff5a65",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q02/corrected-original/segment-02/page-009-383cb7a5627f/crop.pdf": "5c8a10d229ee1002ca991c6018585538806609bd5bf3049753e3a14fc25e7d7f"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-june-01-q02/question-01.svg": {
+          "width": 521,
+          "height": 464,
+          "sha256": "40ecbd1f369623d797d199ad9fe58a776f549d7a7c1ebde6577ec99d95d83472"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q02/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "d76cf29644c7d3600b495b83d01c44365dc7479013b7b9cb483993874cff5a65"
+        }
+      }
+    },
+    "wst01-2022-june-01-q03": {
+      "status": "clean",
+      "sourceSha256": "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q03/corrected-original/segment-01/page-010-5ba3e44468b6/crop.svg": "c5fc193c8b131faba61ac9414271095d2a36ffe4d00be0e240d38a03602dcfcd",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q03/corrected-original/segment-01/page-010-5ba3e44468b6/crop.pdf": "90e77248a509c884d839599635a87696d67b5d9faeca563afccd3bb220a414ac",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q03/corrected-original/segment-02/page-013-dc2a0a34bd5a/crop.svg": "19b925ed38e20401563038b806da6d088edb7b8b5ad10ae396f34d42d93e9645",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q03/corrected-original/segment-02/page-013-dc2a0a34bd5a/crop.pdf": "b99282136ffd8e66e7f750801bd7eea3f9c10b935844016848f183026cb5868e"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-june-01-q03/question-01.svg": {
+          "width": 521,
+          "height": 671,
+          "sha256": "c5fc193c8b131faba61ac9414271095d2a36ffe4d00be0e240d38a03602dcfcd"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q03/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "19b925ed38e20401563038b806da6d088edb7b8b5ad10ae396f34d42d93e9645"
+        }
+      }
+    },
+    "wst01-2022-june-01-q04": {
+      "status": "clean",
+      "sourceSha256": "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q04/corrected-original/segment-01/page-014-d6df443e19b2/crop.svg": "0623b827a802dde05c9b7b2843457108258a77bfedc90da40b84330b5a737d6a",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q04/corrected-original/segment-01/page-014-d6df443e19b2/crop.pdf": "97cc957532e9b56df4dee9e1e92404cbe5926850721b828d718d2cffcea34aad",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q04/corrected-original/segment-02/page-017-7d1f1f652c01/crop.svg": "efaf0d1a4c79c14d1aea80ee2980440618379ce26d5eba7a95b9ed1eeaab032f",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q04/corrected-original/segment-02/page-017-7d1f1f652c01/crop.pdf": "2c063ea30845668236aae95b4a47ea707460c479416e09ef92dfff969c62ea58"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-june-01-q04/question-01.svg": {
+          "width": 521,
+          "height": 327,
+          "sha256": "0623b827a802dde05c9b7b2843457108258a77bfedc90da40b84330b5a737d6a"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q04/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "efaf0d1a4c79c14d1aea80ee2980440618379ce26d5eba7a95b9ed1eeaab032f"
+        }
+      }
+    },
+    "wst01-2022-june-01-q05": {
+      "status": "clean",
+      "sourceSha256": "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q05/corrected-original/segment-01/page-018-f2b308127e47/crop.svg": "1c2bf6638fb4f555c0630285ed1116a9cbb183b96176ab29be5672721d96bdfd",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q05/corrected-original/segment-01/page-018-f2b308127e47/crop.pdf": "8f90bb4a6b19311a2798e6f72d26df75047e7ceae881210f6bead47efdd8f697",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q05/corrected-original/segment-02/page-021-dd72a2967ec1/crop.svg": "bcb372f40eea70db8dedacf3c5353c4e66751661edeadd0b8577f5a45a40ae3f",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q05/corrected-original/segment-02/page-021-dd72a2967ec1/crop.pdf": "dd13c76b17c292511541acbc7e9e727737a966829ed71865486d54c5d1dc544c"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-june-01-q05/question-01.svg": {
+          "width": 521,
+          "height": 655,
+          "sha256": "1c2bf6638fb4f555c0630285ed1116a9cbb183b96176ab29be5672721d96bdfd"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q05/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "bcb372f40eea70db8dedacf3c5353c4e66751661edeadd0b8577f5a45a40ae3f"
+        }
+      }
+    },
+    "wst01-2022-june-01-q06": {
+      "status": "clean",
+      "sourceSha256": "9efa7955a1509e9ae7047f6edc0e3b0805a52294706a79ab2ac3ac4b779ad96b",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q06/corrected-original/segment-01/page-022-7e1b303dfe8b/crop.svg": "bf2b8d4c26b2a142f3aa489260737c5317a40e2a995b53c4619def84456bc7be",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q06/corrected-original/segment-01/page-022-7e1b303dfe8b/crop.pdf": "631fb460e0e6e55b15f6a98bf2baccf30dde2d481491a9986418dba23842b89f",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q06/corrected-original/segment-02/page-024-b492c08f8955/crop.svg": "c4540e39e71a09778e85f712c3fd970e447031ea139700bf471c29f7326bf96f",
+        "data/output/ial-s1/papers/june-2022/wst01-2022-june-01-q06/corrected-original/segment-02/page-024-b492c08f8955/crop.pdf": "b19634bfb027fd3ca29211415f175503fb154389c8e50fbd0346d237bf245448"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-june-01-q06/question-01.svg": {
+          "width": 521,
+          "height": 165,
+          "sha256": "bf2b8d4c26b2a142f3aa489260737c5317a40e2a995b53c4619def84456bc7be"
+        },
+        "/question-bank/s1/assets/wst01-2022-june-01-q06/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "c4540e39e71a09778e85f712c3fd970e447031ea139700bf471c29f7326bf96f"
+        }
+      }
+    },
+    "wst01-2022-october-01-q01": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q01/corrected-original/segment-01/page-002-38a3d25e8c5e/crop.svg": "30b4c21ecd020f9f2d0d82da47e7c2a7121bcb8d8935071832db37589ae46026",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q01/corrected-original/segment-01/page-002-38a3d25e8c5e/crop.pdf": "f8ca026d0395ebef5ad8b1d930e2b045d59543d65f2dcf78085144e9aa15229e",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q01/corrected-original/segment-02/page-005-68fb96f57519/crop.svg": "a7e69cdbc65b353a9feb51c6bf1aed9b529943257112450b38560c32934294b0",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q01/corrected-original/segment-02/page-005-68fb96f57519/crop.pdf": "c9294ea11fc7b69fbbbbf19f7d347df7ff733a20decd96043b554bf7128f59a4"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q01/question-01.svg": {
+          "width": 521,
+          "height": 632,
+          "sha256": "30b4c21ecd020f9f2d0d82da47e7c2a7121bcb8d8935071832db37589ae46026"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q01/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "a7e69cdbc65b353a9feb51c6bf1aed9b529943257112450b38560c32934294b0"
+        }
+      }
+    },
+    "wst01-2022-october-01-q02": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q02/corrected-original/segment-01/page-006-a27a7d564bf1/crop.svg": "5a3789698b146c15e6efd166622e638dda6a95e1bfaf72a55dba898ffd1c37a7",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q02/corrected-original/segment-01/page-006-a27a7d564bf1/crop.pdf": "8a666f04891738fe36e6a217846bc9a029ce231198f47ba78fd82cc45b457aa6",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q02/corrected-original/segment-02/page-009-9e1c3d50a55f/crop.svg": "2976d86fae8534e2ec3721be00b609e9fe748a631e3bb338fcf78c34e3c6bc28",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q02/corrected-original/segment-02/page-009-9e1c3d50a55f/crop.pdf": "fb415e4bee3a9649dee9e431aadf3ae83d62134e5ed7992a52dd1ecc922fa66a"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q02/question-01.svg": {
+          "width": 521,
+          "height": 425,
+          "sha256": "5a3789698b146c15e6efd166622e638dda6a95e1bfaf72a55dba898ffd1c37a7"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q02/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "2976d86fae8534e2ec3721be00b609e9fe748a631e3bb338fcf78c34e3c6bc28"
+        }
+      }
+    },
+    "wst01-2022-october-01-q03": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q03/corrected-original/segment-01/page-010-9172f0f54566/crop.svg": "e6487db331b7a6d47cc712ac212f23e5d867a50d6a1d6c1814db7f72ca1132c7",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q03/corrected-original/segment-01/page-010-9172f0f54566/crop.pdf": "1ea69cadbabe70abd606485b8d3716f7f466b08461d528dab1b8a2d435f2e45a",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q03/corrected-original/segment-02/page-013-d5d2bc914574/crop.svg": "6247ee5e7cffe9496b718391b5d18e40e1f30c2926f8371af3d34393a1cac98c",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q03/corrected-original/segment-02/page-013-d5d2bc914574/crop.pdf": "825f09e4c982b9e87942b16ea6f5181b46ecf97998acdf1e85eddcb2d249de1d"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q03/question-01.svg": {
+          "width": 521,
+          "height": 358,
+          "sha256": "e6487db331b7a6d47cc712ac212f23e5d867a50d6a1d6c1814db7f72ca1132c7"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q03/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "6247ee5e7cffe9496b718391b5d18e40e1f30c2926f8371af3d34393a1cac98c"
+        }
+      }
+    },
+    "wst01-2022-october-01-q04": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q04/corrected-original/segment-01/page-014-73d1ef4c7534/crop.svg": "e3d3e3b41dd5203c3e057277c4c28c88f7c3737f4c891631e55d44efb5ecdbf6",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q04/corrected-original/segment-01/page-014-73d1ef4c7534/crop.pdf": "aa592fdceec0936f23df36b1a9658dbe7f104e81dc285e9e626db7ad96fe84a8",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q04/corrected-original/segment-02/page-015-85e80dd3d9e4/crop.svg": "137057c6ae94adb3f9a17d5a1ae71f461a9dd9865954d8a2443d2f045b283c90",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q04/corrected-original/segment-02/page-015-85e80dd3d9e4/crop.pdf": "db134f2a7c337fc85a36929abe89cb1466039155da2b20462b2fa9ba5f014007"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q04/question-01.svg": {
+          "width": 521,
+          "height": 118,
+          "sha256": "e3d3e3b41dd5203c3e057277c4c28c88f7c3737f4c891631e55d44efb5ecdbf6"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q04/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "137057c6ae94adb3f9a17d5a1ae71f461a9dd9865954d8a2443d2f045b283c90"
+        }
+      }
+    },
+    "wst01-2022-october-01-q05": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q05/corrected-original/segment-01/page-016-7d30823258d7/crop.svg": "f6b46cc58aba308c14dc799afd6d2306a5dbb562f4f7b3def9dc82246d17c50f",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q05/corrected-original/segment-01/page-016-7d30823258d7/crop.pdf": "f3a208c2d8aa80ed5ea7b14de4632c412d10f3a6fbca3a9e654fdf7f303742e4",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q05/corrected-original/segment-02/page-019-1ba8c0a30c9f/crop.svg": "74fe34deec17b1dbafe8f0235a283942024eb5bf208f6a4e865e0829d3782b50",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q05/corrected-original/segment-02/page-019-1ba8c0a30c9f/crop.pdf": "3cebc3e54cdf4d79e6861db891a8581279ee95eb92b6744ce4bb63b5cddcedb6"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q05/question-01.svg": {
+          "width": 521,
+          "height": 374,
+          "sha256": "f6b46cc58aba308c14dc799afd6d2306a5dbb562f4f7b3def9dc82246d17c50f"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q05/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "74fe34deec17b1dbafe8f0235a283942024eb5bf208f6a4e865e0829d3782b50"
+        }
+      }
+    },
+    "wst01-2022-october-01-q06": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q06/corrected-original/segment-01/page-020-1d88465637c4/crop.svg": "e58046ef6e685ca44a919e4d5e136f5b3d98cba53a15f62a50a825a172b2bd3d",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q06/corrected-original/segment-01/page-020-1d88465637c4/crop.pdf": "de057f18d7e22ee007353d00ded4290e94b19a4d342b9467fe090bd5141f69d0",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q06/corrected-original/segment-02/page-023-36c6f9606a5e/crop.svg": "54590bbea63a3ed70637fddb3e1cb1298cef47a7a6c2456b90d41f16127c8de6",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q06/corrected-original/segment-02/page-023-36c6f9606a5e/crop.pdf": "3828b342a21b5b3947e7aa148c825b646633e5d752143299b73c82bd07b818a1"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q06/question-01.svg": {
+          "width": 521,
+          "height": 439,
+          "sha256": "e58046ef6e685ca44a919e4d5e136f5b3d98cba53a15f62a50a825a172b2bd3d"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q06/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "54590bbea63a3ed70637fddb3e1cb1298cef47a7a6c2456b90d41f16127c8de6"
+        }
+      }
+    },
+    "wst01-2022-october-01-q07": {
+      "status": "clean",
+      "sourceSha256": "840eb0e4b5ba3cccee8edf3b183702b1f8215b242291b475a3e1475a9ec14859",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q07/corrected-original/segment-01/page-024-663b13c8b636/crop.svg": "9d086fd32ba0e3cef95931471cea4711bb722bac69348c79f667d35b8f97403c",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q07/corrected-original/segment-01/page-024-663b13c8b636/crop.pdf": "0dce5bcac3799c2ee0641a4337b930d4bbe51d16fbdb6fca6fa7137acf67f4fe",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q07/corrected-original/segment-02/page-028-c201b7316a00/crop.svg": "085d871bb70ce4e744a60deb1e3a8c61ae76c37bc04de2b07a168a640e195000",
+        "data/output/ial-s1/papers/october-2022/wst01-2022-october-01-q07/corrected-original/segment-02/page-028-c201b7316a00/crop.pdf": "adf45d6a0b9435ac43d6d89c90a33356326f58d86d374da060c53756308892dd"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2022-october-01-q07/question-01.svg": {
+          "width": 521,
+          "height": 426,
+          "sha256": "9d086fd32ba0e3cef95931471cea4711bb722bac69348c79f667d35b8f97403c"
+        },
+        "/question-bank/s1/assets/wst01-2022-october-01-q07/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "085d871bb70ce4e744a60deb1e3a8c61ae76c37bc04de2b07a168a640e195000"
+        }
+      }
+    },
+    "wst01-2023-january-01-q01": {
+      "status": "clean",
+      "sourceSha256": "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q01/corrected-original/segment-01/page-002-852dd582ffa0/crop.svg": "fe918220969d621787091cabc45442ffcd6ebdb849acf7e8350dca96ef10fc8e",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q01/corrected-original/segment-01/page-002-852dd582ffa0/crop.pdf": "a299dff428a4f2c1bca1cf8036da00afc75d9e2d968027d25c257948f2754056",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q01/corrected-original/segment-02/page-005-646799faf78d/crop.svg": "ad12bea0deaa45dc402404f5fd7c6254227e160cbf36202cb3fc22e6033a612c",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q01/corrected-original/segment-02/page-005-646799faf78d/crop.pdf": "566452af7aa0ad8662ceda76699efb9736fb20c97b4a9ba2ef50c15ababf2fbc"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-january-01-q01/question-01.svg": {
+          "width": 521,
+          "height": 685,
+          "sha256": "fe918220969d621787091cabc45442ffcd6ebdb849acf7e8350dca96ef10fc8e"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q01/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "ad12bea0deaa45dc402404f5fd7c6254227e160cbf36202cb3fc22e6033a612c"
+        }
+      }
+    },
+    "wst01-2023-january-01-q02": {
+      "status": "clean",
+      "sourceSha256": "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q02/corrected-original/segment-01/page-006-c295c2fb35ed/crop.svg": "dff9ccc75934fa3a7c57de10690ddf75e92a63fd8cd5af15a8c5d07403438d22",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q02/corrected-original/segment-01/page-006-c295c2fb35ed/crop.pdf": "368ff8a03f7cda2977c151213eb986974bd3d4d5592185cb28a7059ab6f16cd2",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q02/corrected-original/segment-02/page-007-c5b532f7338b/crop.svg": "3594e7d28e49adf8009f963cf453b78c8be10b13ba9b54a8697fc84ddec1206e",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q02/corrected-original/segment-02/page-007-c5b532f7338b/crop.pdf": "dacca6cde6d2de08519685bd40ec0952b5e663702d7d6a28ec8bd3a66687840c",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q02/corrected-original/segment-03/page-009-349c6a9f57b6/crop.svg": "a47a502025bf189005116b193ca9bb221ce16348bf281c10ec7ab27eb891118f",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q02/corrected-original/segment-03/page-009-349c6a9f57b6/crop.pdf": "0549fad25a45c92330ede21e85114148e4f0598cd5ed894b65047347b6bafbaa"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-january-01-q02/question-01.svg": {
+          "width": 521,
+          "height": 300,
+          "sha256": "dff9ccc75934fa3a7c57de10690ddf75e92a63fd8cd5af15a8c5d07403438d22"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q02/question-02.svg": {
+          "width": 521,
+          "height": 546,
+          "sha256": "3594e7d28e49adf8009f963cf453b78c8be10b13ba9b54a8697fc84ddec1206e"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q02/question-03.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "a47a502025bf189005116b193ca9bb221ce16348bf281c10ec7ab27eb891118f"
+        }
+      }
+    },
+    "wst01-2023-january-01-q03": {
+      "status": "clean",
+      "sourceSha256": "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q03/corrected-original/segment-01/page-010-3df652853e2d/crop.svg": "75fcdb59079763703dbd5c0a5c0b9f0dbad266e25b55d17ced2836010d127604",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q03/corrected-original/segment-01/page-010-3df652853e2d/crop.pdf": "7fbe351113a88b78d41eb16b3942743105560d887a5d1cb97b963033947c0f31",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q03/corrected-original/segment-02/page-011-6b063e2437f2/crop.svg": "837f4329020111c15ddae33f6c0a29025b98cc430cfac4cf1acd588b39a1bc0c",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q03/corrected-original/segment-02/page-011-6b063e2437f2/crop.pdf": "a228dd1166a6d1c8d5ee196d5cdd0c205cbdde7aa1564681a2d9e46de663c772"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-january-01-q03/question-01.svg": {
+          "width": 521,
+          "height": 263,
+          "sha256": "75fcdb59079763703dbd5c0a5c0b9f0dbad266e25b55d17ced2836010d127604"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q03/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "837f4329020111c15ddae33f6c0a29025b98cc430cfac4cf1acd588b39a1bc0c"
+        }
+      }
+    },
+    "wst01-2023-january-01-q04": {
+      "status": "clean",
+      "sourceSha256": "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q04/corrected-original/segment-01/page-012-eea7fa2ad4af/crop.svg": "9778136ba68f1d21509d630325c2a838a675ee95a17b10103639d92b41e3796a",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q04/corrected-original/segment-01/page-012-eea7fa2ad4af/crop.pdf": "901fb82b3f659410c089b0e3a87154ffc2f49c91c5f164c23ca65eb67726d9d2",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q04/corrected-original/segment-02/page-015-9b0c0f308f7a/crop.svg": "b4209d1fdf13107a393541e63ed50b597c09410889dc0b84b1f01d689ed4e84b",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q04/corrected-original/segment-02/page-015-9b0c0f308f7a/crop.pdf": "48d8d7592f60cc6d6024f18d413fb0a8e8cc13aa01486318da17d9fe2d54be3d"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-january-01-q04/question-01.svg": {
+          "width": 521,
+          "height": 439,
+          "sha256": "9778136ba68f1d21509d630325c2a838a675ee95a17b10103639d92b41e3796a"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q04/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "b4209d1fdf13107a393541e63ed50b597c09410889dc0b84b1f01d689ed4e84b"
+        }
+      }
+    },
+    "wst01-2023-january-01-q05": {
+      "status": "clean",
+      "sourceSha256": "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q05/corrected-original/segment-01/page-016-7e506e19841d/crop.svg": "c3afa46da7590d4f71e85dbc2c5f44dff12a9152fcb7ad9ba695afca853b6326",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q05/corrected-original/segment-01/page-016-7e506e19841d/crop.pdf": "69079787daf38f503f1ebebaf8598f929599d67088968ed787386de7ef337a14",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q05/corrected-original/segment-02/page-019-d453cc3fb872/crop.svg": "c91d6f87bc875b2a4806831183d16a5700e3c158092beec3092e6528ace07ab6",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q05/corrected-original/segment-02/page-019-d453cc3fb872/crop.pdf": "d35842c0fa064bb5f81d8a8f71719d31fb47d8d8d4e0f765b90116a143d40f8d"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-january-01-q05/question-01.svg": {
+          "width": 521,
+          "height": 390,
+          "sha256": "c3afa46da7590d4f71e85dbc2c5f44dff12a9152fcb7ad9ba695afca853b6326"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q05/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "c91d6f87bc875b2a4806831183d16a5700e3c158092beec3092e6528ace07ab6"
+        }
+      }
+    },
+    "wst01-2023-january-01-q06": {
+      "status": "clean",
+      "sourceSha256": "ed6c15ee3cb5442d253f3073b0032d7154144d3b6431127af44889d44fd3d430",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q06/corrected-original/segment-01/page-020-b0ec77f80755/crop.svg": "7b73a0974e9865c177e80adf44e89284c02e3845ecfeb1b9940438804502fe8e",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q06/corrected-original/segment-01/page-020-b0ec77f80755/crop.pdf": "4fb4bb8e6c96be334111b2e0042b47a632daf113027464ccd7d5ec9f47574944",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q06/corrected-original/segment-02/page-023-591b1352c308/crop.svg": "13380d86df3887fbdf54ddec6e31ab8c100d9ec882d46556ef40bc510ab2d880",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q06/corrected-original/segment-02/page-023-591b1352c308/crop.pdf": "aa23dc7808f6f13dd1f271c702c580c5b2c07872d9142144c1b6b71b449f7f7f",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q06/corrected-original/segment-03/page-024-567b944a14bd/crop.svg": "0d03f679caa9e7ba3dedb8f629491147bd2cc2311cad603d959461457162bac6",
+        "data/output/ial-s1/papers/january-2023/wst01-2023-january-01-q06/corrected-original/segment-03/page-024-567b944a14bd/crop.pdf": "a5f0f0a8adba8158c42388b91898f472afacbfa3932e19ba65b8aea0df31042b"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-january-01-q06/question-01.svg": {
+          "width": 521,
+          "height": 450,
+          "sha256": "7b73a0974e9865c177e80adf44e89284c02e3845ecfeb1b9940438804502fe8e"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q06/question-02.svg": {
+          "width": 521,
+          "height": 288,
+          "sha256": "13380d86df3887fbdf54ddec6e31ab8c100d9ec882d46556ef40bc510ab2d880"
+        },
+        "/question-bank/s1/assets/wst01-2023-january-01-q06/question-03.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "0d03f679caa9e7ba3dedb8f629491147bd2cc2311cad603d959461457162bac6"
+        }
+      }
+    },
+    "wst01-2023-june-01-q01": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q01/corrected-original/segment-01/page-002-3c8d1b12cd06/crop.svg": "9af7a0436f41eeffb674f3c3ddfd3b2418ee8e85f4cad55b67e8e4ea86163b77",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q01/corrected-original/segment-01/page-002-3c8d1b12cd06/crop.pdf": "1bd3ad454fe7050ff50f820618d720c71e059f1eca2d7500e47cc2725151422b",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q01/corrected-original/segment-02/page-005-9c2ea396c46a/crop.svg": "d3206bb30008c94642689ed631a193a16dc921ef88225d9e13bdaaab5162cfe7",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q01/corrected-original/segment-02/page-005-9c2ea396c46a/crop.pdf": "0be91615f94f797ac06a982c560221d29c65bcab045b03c603def15e004358dc"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q01/question-01.svg": {
+          "width": 521,
+          "height": 545,
+          "sha256": "9af7a0436f41eeffb674f3c3ddfd3b2418ee8e85f4cad55b67e8e4ea86163b77"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q01/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "d3206bb30008c94642689ed631a193a16dc921ef88225d9e13bdaaab5162cfe7"
+        }
+      }
+    },
+    "wst01-2023-june-01-q02": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q02/corrected-original/segment-01/page-006-df655a663495/crop.svg": "13b9ea35d314ed0f07d4620b237c4204bbda525fe924cedb898ad91e3bbaa7d3",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q02/corrected-original/segment-01/page-006-df655a663495/crop.pdf": "012ef0b997ed71a6422d31d31778071ebf1aea8ffb726cb54eac07fdc6be26c6",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q02/corrected-original/segment-02/page-009-141f6dcd87aa/crop.svg": "67fe2f5782b742eec22f7a9c6d4052f32450cb318e9c6d1c2548c1be22c8fbb0",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q02/corrected-original/segment-02/page-009-141f6dcd87aa/crop.pdf": "d9680d2f5845ae9f1bcd81ca1229e000a33d240e94e9b90374634b87ec519696"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q02/question-01.svg": {
+          "width": 521,
+          "height": 465,
+          "sha256": "13b9ea35d314ed0f07d4620b237c4204bbda525fe924cedb898ad91e3bbaa7d3"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q02/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "67fe2f5782b742eec22f7a9c6d4052f32450cb318e9c6d1c2548c1be22c8fbb0"
+        }
+      }
+    },
+    "wst01-2023-june-01-q03": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q03/corrected-original/segment-01/page-010-33b54987d3bc/crop.svg": "23f53a6cba9206050123ad710ad94de2439a5a057246df8a71900193bdde745d",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q03/corrected-original/segment-01/page-010-33b54987d3bc/crop.pdf": "0863eb4f489a97d06ff64e2248bfafa2b869ae5829c24fcf66a77acdcefa0e63",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q03/corrected-original/segment-02/page-013-a35436e96758/crop.svg": "6bd13b13a6c0a59b2830ff3263c494f8720aae45262eb2a7642d25c8ec717b69",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q03/corrected-original/segment-02/page-013-a35436e96758/crop.pdf": "9d2fa05ed901e21a157ad220efba564a2d74889927ecd2465ee9e5f77fc064a0"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q03/question-01.svg": {
+          "width": 521,
+          "height": 487,
+          "sha256": "23f53a6cba9206050123ad710ad94de2439a5a057246df8a71900193bdde745d"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q03/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "6bd13b13a6c0a59b2830ff3263c494f8720aae45262eb2a7642d25c8ec717b69"
+        }
+      }
+    },
+    "wst01-2023-june-01-q04": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q04/corrected-original/segment-01/page-014-ff5ca1d1c2f9/crop.svg": "508bf8c7612ee3bece25793edd8ab8d4645a7475c3643ff438cccdefaeb21948",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q04/corrected-original/segment-01/page-014-ff5ca1d1c2f9/crop.pdf": "2d72fcac1b9b62c1b5fa3a3a3d46fcc12e637644e7a14709a3cb9e6452d4f28b",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q04/corrected-original/segment-02/page-015-8bf5c41ee195/crop.svg": "b9ca838f37ef672bed8de4314cf9c052382468eb72dd60bf394b8e6d98076e5f",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q04/corrected-original/segment-02/page-015-8bf5c41ee195/crop.pdf": "1f0fa9127584251a7e0b928cc91fb8342821cd0a74132ed41cbb22b89f44a02e"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q04/question-01.svg": {
+          "width": 521,
+          "height": 328,
+          "sha256": "508bf8c7612ee3bece25793edd8ab8d4645a7475c3643ff438cccdefaeb21948"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q04/question-02.svg": {
+          "width": 521,
+          "height": 711,
+          "sha256": "b9ca838f37ef672bed8de4314cf9c052382468eb72dd60bf394b8e6d98076e5f"
+        }
+      }
+    },
+    "wst01-2023-june-01-q05": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q05/corrected-original/segment-01/page-016-f4e14d4159a7/crop.svg": "fb72a9e72d9738eb666ebd525dfab646cc52978408d92ae068cbb27c14d63402",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q05/corrected-original/segment-01/page-016-f4e14d4159a7/crop.pdf": "85119151ef674f1787577a70804b8968fd0141b89b10946f0e679b4f2d0010d6",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q05/corrected-original/segment-02/page-019-dbb7e90e50f0/crop.svg": "ebbf30ad8633e85224faa2cc8f94b63895a5cbca0c9c13194c187c5a14bca20e",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q05/corrected-original/segment-02/page-019-dbb7e90e50f0/crop.pdf": "85651a129f8e8c5e3b661bd03563e005d8ec212811010881421dbd5337b9e5fc"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q05/question-01.svg": {
+          "width": 521,
+          "height": 395,
+          "sha256": "fb72a9e72d9738eb666ebd525dfab646cc52978408d92ae068cbb27c14d63402"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q05/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "ebbf30ad8633e85224faa2cc8f94b63895a5cbca0c9c13194c187c5a14bca20e"
+        }
+      }
+    },
+    "wst01-2023-june-01-q06": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q06/corrected-original/segment-01/page-020-662c8a8d564e/crop.svg": "09ea5af273d0a8699ce1f63896c9a8ae7c4a2bbbdb2cdae5c3bad1c72fc07ae9",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q06/corrected-original/segment-01/page-020-662c8a8d564e/crop.pdf": "f37877afe90e30e6cb401bf290511c5399753f90ef2ac96c8a3915fa408b1542",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q06/corrected-original/segment-02/page-023-bb0a012d283b/crop.svg": "2255eeb69a0c8524147d80ac54778a9ada05405ed7403cefbfe4ec41b6584c81",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q06/corrected-original/segment-02/page-023-bb0a012d283b/crop.pdf": "7a0451ef5bc5a256458ddbe261fd3f3943c5f76a1fadeedfc64a3d99250faea2"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q06/question-01.svg": {
+          "width": 521,
+          "height": 233,
+          "sha256": "09ea5af273d0a8699ce1f63896c9a8ae7c4a2bbbdb2cdae5c3bad1c72fc07ae9"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q06/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "2255eeb69a0c8524147d80ac54778a9ada05405ed7403cefbfe4ec41b6584c81"
+        }
+      }
+    },
+    "wst01-2023-june-01-q07": {
+      "status": "clean",
+      "sourceSha256": "b327374d985a5785bcbc2c189d3f1fc4bbaba3056657df9478529c8ca11aaeae",
+      "extracted": {
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q07/corrected-original/segment-01/page-024-605155d4b051/crop.svg": "9094f3025efb6a02e7b4fcad77cf3e56f207ce24270f953296e179917b8022c1",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q07/corrected-original/segment-01/page-024-605155d4b051/crop.pdf": "da6edf7fd14f61f12160818223f4351a1dd904e051b01161ebe879224976289a",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q07/corrected-original/segment-02/page-028-2fa0794ab31f/crop.svg": "f839cfcba55d9dd114d7c0215ccb5ab0a23803d86c8883f239c68fb936df5719",
+        "data/output/ial-s1/papers/june-2023/wst01-2023-june-01-q07/corrected-original/segment-02/page-028-2fa0794ab31f/crop.pdf": "b31fdb665c8ceb964c7c8ff4e1739940be0fbdddfbcd859693bafcd6b2b211ef"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-june-01-q07/question-01.svg": {
+          "width": 521,
+          "height": 342,
+          "sha256": "9094f3025efb6a02e7b4fcad77cf3e56f207ce24270f953296e179917b8022c1"
+        },
+        "/question-bank/s1/assets/wst01-2023-june-01-q07/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "f839cfcba55d9dd114d7c0215ccb5ab0a23803d86c8883f239c68fb936df5719"
+        }
+      }
+    },
+    "wst01-2023-october-01-q02": {
+      "status": "clean",
+      "sourceSha256": "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q02/corrected-original/segment-01/page-006-85fb1b28ca58/crop.svg": "45994a37e04c45fc29df4fb2335fa21b49dff7013b4a2b97ffebf7c89f11cb2a",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q02/corrected-original/segment-01/page-006-85fb1b28ca58/crop.pdf": "93511fdf7e0ade2e6f43a83bbe76fc30593512eb6d15ba4fedb712f9f9065f82",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q02/corrected-original/segment-02/page-007-dec7f59691ef/crop.svg": "52652ddaee23562f172d83924eb8d86bf813ea305468d7e0d319f61ee3238da6",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q02/corrected-original/segment-02/page-007-dec7f59691ef/crop.pdf": "626cbc5772be1863439eca601c7582678e629969150bc75ef119c55ebeb666b0",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q02/corrected-original/segment-03/page-009-b1b14f2d2bde/crop.svg": "91d1335eee41a19a81e789fd0d18b650ede611b9121efa6ab59b007510c05346",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q02/corrected-original/segment-03/page-009-b1b14f2d2bde/crop.pdf": "288f83e4734f7f88da584c974b5d84759f75c3ccb855528e3b0d195f9fee5c72"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-october-01-q02/question-01.svg": {
+          "width": 521,
+          "height": 637,
+          "sha256": "45994a37e04c45fc29df4fb2335fa21b49dff7013b4a2b97ffebf7c89f11cb2a"
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q02/question-02.svg": {
+          "width": 521,
+          "height": 251,
+          "sha256": "52652ddaee23562f172d83924eb8d86bf813ea305468d7e0d319f61ee3238da6"
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q02/question-03.svg": {
+          "width": 521,
+          "height": 303,
+          "sha256": "91d1335eee41a19a81e789fd0d18b650ede611b9121efa6ab59b007510c05346"
+        }
+      }
+    },
+    "wst01-2023-october-01-q03": {
+      "status": "clean",
+      "sourceSha256": "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q03/corrected-original/segment-01/page-010-3e7ce4bc33b4/crop.svg": "669634c8ea95b78e6a1f77aeeddb7e1ed2615311b50fd183fa7d29a0930a9012",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q03/corrected-original/segment-01/page-010-3e7ce4bc33b4/crop.pdf": "712616744f2c7a6ce31417621de4065a64df0d06fcdf68feb3ede2b7191f696c",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q03/corrected-original/segment-02/page-013-bd0d98a38ea6/crop.svg": "74852bc0f506f9fc447fa47d64a6363bed07340a1702780fea608cec3019a9af",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q03/corrected-original/segment-02/page-013-bd0d98a38ea6/crop.pdf": "8696f9251f702426178d4eb10cc37b45fbe31402f4b6a15340688ed5c9060891"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-october-01-q03/question-01.svg": {
+          "width": 521,
+          "height": 719,
+          "sha256": "669634c8ea95b78e6a1f77aeeddb7e1ed2615311b50fd183fa7d29a0930a9012"
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q03/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "74852bc0f506f9fc447fa47d64a6363bed07340a1702780fea608cec3019a9af"
+        }
+      }
+    },
+    "wst01-2023-october-01-q04": {
+      "status": "clean",
+      "sourceSha256": "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q04/corrected-original/segment-01/page-014-d9b4f1cb5d17/crop.svg": "840427fcaa5e68579cd42a726f129cd3890c45258c9e5decc2e425ff6d414675",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q04/corrected-original/segment-01/page-014-d9b4f1cb5d17/crop.pdf": "22c8885c84b577deeaa944ff097fcd74e44947719288697d051bf6809f3b41f6",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q04/corrected-original/segment-02/page-017-8d8fc6a95be3/crop.svg": "1d5975e2bc358b81791816a05834f82b313ca37bacec1d50a90d9e6b3b549c71",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q04/corrected-original/segment-02/page-017-8d8fc6a95be3/crop.pdf": "5b5a9d7df4986ca56eaee9df27cde2b5a7149a70ff2c68140de88a83d1666def"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-october-01-q04/question-01.svg": {
+          "width": 521,
+          "height": 370,
+          "sha256": "840427fcaa5e68579cd42a726f129cd3890c45258c9e5decc2e425ff6d414675"
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q04/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "1d5975e2bc358b81791816a05834f82b313ca37bacec1d50a90d9e6b3b549c71"
+        }
+      }
+    },
+    "wst01-2023-october-01-q05": {
+      "status": "clean",
+      "sourceSha256": "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q05/corrected-original/segment-01/page-018-cfe64880a576/crop.svg": "3a52ccae398683398620889e0fad86c5e2ecf37cafc335baa1bcfb1fa75b623c",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q05/corrected-original/segment-01/page-018-cfe64880a576/crop.pdf": "8eda4dc5559f64675890398400720741984996dc04ecc8c26f58064228a5e0e2",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q05/corrected-original/segment-02/page-021-da57d4b8995f/crop.svg": "6ce425194aaafff0028374058bd24362567f2c0af6330a9326232cb9d7afb111",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q05/corrected-original/segment-02/page-021-da57d4b8995f/crop.pdf": "caa07bf56d3253e164d45a2d8cc85d8eb4db76be7793423974de839448b9c73c"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-october-01-q05/question-01.svg": {
+          "width": 521,
+          "height": 446,
+          "sha256": "3a52ccae398683398620889e0fad86c5e2ecf37cafc335baa1bcfb1fa75b623c"
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q05/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "6ce425194aaafff0028374058bd24362567f2c0af6330a9326232cb9d7afb111"
+        }
+      }
+    },
+    "wst01-2023-october-01-q06": {
+      "status": "clean",
+      "sourceSha256": "35fe7fa1f858a9e86961ce8228db265a3fa950844598c88722d6216445cace66",
+      "extracted": {
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q06/corrected-original/segment-01/page-022-12315910412b/crop.svg": "931fbf96b22f7c2fd59a8e576ec28085edde5271aa5f3559a234f230996b511a",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q06/corrected-original/segment-01/page-022-12315910412b/crop.pdf": "09b8e723ce5291d3667fe2bd3db5578c25896483ace5f121b826a395c8d4e3f2",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q06/corrected-original/segment-02/page-024-fb22a2c8ebb8/crop.svg": "54c7b4499793d01db84fa7e83d5a2cb7ce04173dd381f56a769507dfd9558211",
+        "data/output/ial-s1/papers/october-2023/wst01-2023-october-01-q06/corrected-original/segment-02/page-024-fb22a2c8ebb8/crop.pdf": "7093606a4926a982b83ffbbfa3df7c982100b70a9e891337049c5a34b28ecaf0"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2023-october-01-q06/question-01.svg": {
+          "width": 521,
+          "height": 354,
+          "sha256": "931fbf96b22f7c2fd59a8e576ec28085edde5271aa5f3559a234f230996b511a"
+        },
+        "/question-bank/s1/assets/wst01-2023-october-01-q06/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "54c7b4499793d01db84fa7e83d5a2cb7ce04173dd381f56a769507dfd9558211"
+        }
+      }
+    },
+    "wst01-2024-january-01-q01": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q01/corrected-original/segment-01/page-002-7f647cbb9c33/crop.svg": "dd43cd686b712c7bed7530268bc1db01ea7360f92bb800ddccc429287e47101a",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q01/corrected-original/segment-01/page-002-7f647cbb9c33/crop.pdf": "a8a6694c01789b1999b4b7411273b62d59be9259728231fb9adf5d4887eb3c92",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q01/corrected-original/segment-02/page-005-777042f4fb77/crop.svg": "b084ee9ede675e4f598b4cb57e20990fe3559713ef3acc5d3032d9e645432158",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q01/corrected-original/segment-02/page-005-777042f4fb77/crop.pdf": "f4438caba1aee7482282403889d1f9208be65a9a3ac64003c04a78e04e0ddf04"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q01/question-01.svg": {
+          "width": 521,
+          "height": 614,
+          "sha256": "dd43cd686b712c7bed7530268bc1db01ea7360f92bb800ddccc429287e47101a"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q01/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "b084ee9ede675e4f598b4cb57e20990fe3559713ef3acc5d3032d9e645432158"
+        }
+      }
+    },
+    "wst01-2024-january-01-q02": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q02/corrected-original/segment-01/page-006-9392b32edec1/crop.svg": "0f861cc9fb5ef7238199eea9899fedadcc2ef6ed7e10d517f94c061930b73daa",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q02/corrected-original/segment-01/page-006-9392b32edec1/crop.pdf": "4b673d5c3b7094cca6681003ac8bbf48fe21176c8d41f51be844ae2510824106",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q02/corrected-original/segment-02/page-009-502023554dfa/crop.svg": "dc4879e12c6dc4699b1bbb5479d26fff2e0cba39ba606556c20564eb6fc318e4",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q02/corrected-original/segment-02/page-009-502023554dfa/crop.pdf": "9cd04ccbe3bb86179e8e450f7faf7a8bf435911600fd100b88e7a1ea116fddfb"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q02/question-01.svg": {
+          "width": 521,
+          "height": 556,
+          "sha256": "0f861cc9fb5ef7238199eea9899fedadcc2ef6ed7e10d517f94c061930b73daa"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q02/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "dc4879e12c6dc4699b1bbb5479d26fff2e0cba39ba606556c20564eb6fc318e4"
+        }
+      }
+    },
+    "wst01-2024-january-01-q03": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q03/corrected-original/segment-01/page-010-877646c222f9/crop.svg": "f9aa4fdb5518dc01d318fdd0431bd19ccf907c03d282ea9ed56dfd64c92feece",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q03/corrected-original/segment-01/page-010-877646c222f9/crop.pdf": "6bcf8544937bcf59680a4d738a4e0b9bd7fe1cea8de52614756ace989732fb96",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q03/corrected-original/segment-02/page-011-b17a9af75f7e/crop.svg": "ed795394383c9a0963ef659803fdf440257a9223169e98985e57a00ade986620",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q03/corrected-original/segment-02/page-011-b17a9af75f7e/crop.pdf": "62dc94744c1e6aa0fddcdfa9d6575438bd9c603e8210b2e478f0be4fda7756b0"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q03/question-01.svg": {
+          "width": 521,
+          "height": 575,
+          "sha256": "f9aa4fdb5518dc01d318fdd0431bd19ccf907c03d282ea9ed56dfd64c92feece"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q03/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "ed795394383c9a0963ef659803fdf440257a9223169e98985e57a00ade986620"
+        }
+      }
+    },
+    "wst01-2024-january-01-q04": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q04/corrected-original/segment-01/page-012-48b8d885ed59/crop.svg": "e59ec97aacd5f9975f746f9d55dc6c8b218f1d5d1cc9ca2723c822ae214a6a7a",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q04/corrected-original/segment-01/page-012-48b8d885ed59/crop.pdf": "40ebc3f90305cec0af9620b0c3c90f487df794aaf4f926e57e50362049d336cd",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q04/corrected-original/segment-02/page-015-539f6265b0f4/crop.svg": "dc1df4cef72dd70b4fdccdf91c17d5483d755fba2e26c52d5b63da08db60e2c8",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q04/corrected-original/segment-02/page-015-539f6265b0f4/crop.pdf": "5b41c6805393a8e8ab83d8929cd968064702e3bb9d896304c349fa5e11d728cd"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q04/question-01.svg": {
+          "width": 521,
+          "height": 657,
+          "sha256": "e59ec97aacd5f9975f746f9d55dc6c8b218f1d5d1cc9ca2723c822ae214a6a7a"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q04/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "dc1df4cef72dd70b4fdccdf91c17d5483d755fba2e26c52d5b63da08db60e2c8"
+        }
+      }
+    },
+    "wst01-2024-january-01-q05": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q05/corrected-original/segment-01/page-016-f36e20868075/crop.svg": "406a6ab826785796dfc76e145acffffb6f3c3a5ff30eb92af522d577ec689e73",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q05/corrected-original/segment-01/page-016-f36e20868075/crop.pdf": "dbd2d4b59f4be79cbb0d3a34b9e8381bdc221d9d6458b69dca736661354a6184",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q05/corrected-original/segment-02/page-017-1d0ee97007a7/crop.svg": "44e76b16d0cc34c2111c588f00ada7cccdde061b95b086f6a972c5815751666b",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q05/corrected-original/segment-02/page-017-1d0ee97007a7/crop.pdf": "e40a7bbdf7cdf28ebcd1685df294958151b23fc8f0a8be02ffc320cc2da294da"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q05/question-01.svg": {
+          "width": 521,
+          "height": 233,
+          "sha256": "406a6ab826785796dfc76e145acffffb6f3c3a5ff30eb92af522d577ec689e73"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q05/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "44e76b16d0cc34c2111c588f00ada7cccdde061b95b086f6a972c5815751666b"
+        }
+      }
+    },
+    "wst01-2024-january-01-q06": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q06/corrected-original/segment-01/page-018-c0b82f3c3e90/crop.svg": "0a7c12b0d06db3dea1433631136632749c58d4f80257ea5da46b1382d1c0f980",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q06/corrected-original/segment-01/page-018-c0b82f3c3e90/crop.pdf": "e6e4634824119a338b7dbe8689664d869fe31c49c4f3df174691959e1903ad4f",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q06/corrected-original/segment-02/page-021-489542e97464/crop.svg": "97e817e1db4f6d12338d1bb3754b276d048ee34a1e3946d6e95ddc3bfc958016",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q06/corrected-original/segment-02/page-021-489542e97464/crop.pdf": "624c47494caf1de682c357d0ab874b5621973fe4b39f6456b467bb136331f7fb"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q06/question-01.svg": {
+          "width": 521,
+          "height": 286,
+          "sha256": "0a7c12b0d06db3dea1433631136632749c58d4f80257ea5da46b1382d1c0f980"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q06/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "97e817e1db4f6d12338d1bb3754b276d048ee34a1e3946d6e95ddc3bfc958016"
+        }
+      }
+    },
+    "wst01-2024-january-01-q07": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q07/corrected-original/segment-01/page-022-137117770cfc/crop.svg": "bcb93c8ca2985be69b386b0130b8c670f209a110548df17f233a1b8fcb29b9c2",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q07/corrected-original/segment-01/page-022-137117770cfc/crop.pdf": "497a309afa7d2be39a5d67f13a89d3e95e5ab5d1b22c5d2fe1b748558e5ab0f7",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q07/corrected-original/segment-02/page-025-734a442264d0/crop.svg": "d6b7a587958bd3b4fc0c54ec3b6ea04ccf181bc272efcc4f8ae27d30d343cbef",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q07/corrected-original/segment-02/page-025-734a442264d0/crop.pdf": "3d68799bd777014c683e12a426980502970cea43ea99cf463f161b1832b6f285"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q07/question-01.svg": {
+          "width": 521,
+          "height": 291,
+          "sha256": "bcb93c8ca2985be69b386b0130b8c670f209a110548df17f233a1b8fcb29b9c2"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q07/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "d6b7a587958bd3b4fc0c54ec3b6ea04ccf181bc272efcc4f8ae27d30d343cbef"
+        }
+      }
+    },
+    "wst01-2024-january-01-q08": {
+      "status": "clean",
+      "sourceSha256": "05c558cf82da682bac59fa301282a331f0e8fe2fd3ce48e9eb1e833e2e22cfcd",
+      "extracted": {
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q08/corrected-original/segment-01/page-026-1ad069b69abf/crop.svg": "51581c144172f1dc72b96ee68ce91217486b4e31d28120399d15a778fcfd32d9",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q08/corrected-original/segment-01/page-026-1ad069b69abf/crop.pdf": "68784de72f31beeda830bdf9126cd3c417747e1c7c7d45a42c6ea7ec7100302a",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q08/corrected-original/segment-02/page-028-4ec3b6f06255/crop.svg": "3936e354bc9a15d1714b731bc1f2c5f877b1f9557d4daf0689129559ce3879ca",
+        "data/output/ial-s1/papers/january-2024/wst01-2024-january-01-q08/corrected-original/segment-02/page-028-4ec3b6f06255/crop.pdf": "2c8c8f9478d2f82d7625be54d09f7bb3928539e7c37207f6d16feb45447f873c"
+      },
+      "assets": {
+        "/question-bank/s1/assets/wst01-2024-january-01-q08/question-01.svg": {
+          "width": 521,
+          "height": 235,
+          "sha256": "51581c144172f1dc72b96ee68ce91217486b4e31d28120399d15a778fcfd32d9"
+        },
+        "/question-bank/s1/assets/wst01-2024-january-01-q08/question-02.svg": {
+          "width": 521,
+          "height": 25,
+          "sha256": "3936e354bc9a15d1714b731bc1f2c5f877b1f9557d4daf0689129559ce3879ca"
         }
       }
     }

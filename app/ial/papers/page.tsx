@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
-import PaperGenerator from '@/components/PaperGenerator';
-import { approvedCatalog } from '@/lib/papers/catalog.mjs';
+import QualificationPapers from '@/components/QualificationPapers';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/ial/papers' },
@@ -9,6 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function IALPapers() {
-  const catalog = approvedCatalog();
-  return <PaperGenerator questions={catalog.historyQuestions} config={{ areaByTopic: catalog.areaByTopic, historyThreshold: catalog.historyThreshold }} />;
+  return <QualificationPapers module="wma11" />;
 }
