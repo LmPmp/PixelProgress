@@ -10,8 +10,9 @@ export default function SiteHeader() {
   const onIal = pathname === '/ial' || pathname.startsWith('/ial/');
   const onIgcse = pathname === '/igcse' || pathname.startsWith('/igcse/');
   const privateRoute = ['/account', '/login', '/signup', '/reset-password'].includes(pathname);
-  const qualification = onIal ? 'wma11' : onIgcse ? '4ma1' : privateRoute ? preferredQualification : null;
-  const base = qualification === 'wma11' ? '/ial' : qualification === '4ma1' ? '/igcse' : '';
+  const s1 = pathname === '/ial/s1' || pathname.startsWith('/ial/s1/');
+  const qualification = onIal ? (s1 ? 'wst01' : 'wma11') : onIgcse ? '4ma1' : privateRoute ? preferredQualification : null;
+  const base = qualification === 'wma11' || qualification === 'wst01' ? '/ial' : qualification === '4ma1' ? '/igcse' : '';
   return (
     <header className="app-header">
       <div className="header-inner">
@@ -19,12 +20,12 @@ export default function SiteHeader() {
         <div className="header-actions">
           {(base || privateRoute) && <nav className="site-nav" aria-label="Main navigation">
             {base && <>
-              <Link href={base}>Home</Link>
-              <Link href={`${base}/topics`}>Revise Topics</Link>
+              {qualification === 'wma11' || qualification === 'wst01' ? <Link href="/ial">Change unit</Link> : <Link href={base}>Home</Link>}
+              <Link href={qualification === 'wst01' ? '/ial/s1/topics' : `${base}/topics`}>Revise Topics</Link>
               {qualification === 'wma11' && <Link href="/ial/papers">Create Paper</Link>}
-              <Link href={`${base}/progress`}>My Progress</Link>
+              <Link href={qualification === 'wst01' ? '/ial/s1/progress' : `${base}/progress`}>My Progress</Link>
               <Link href="/account">My Account</Link>
-              <Link className="change-qualification-nav" href="/?change=1">Change Qualification</Link>
+              <Link className="change-qualification-nav" href={qualification === 'wma11' || qualification === 'wst01' ? '/ial' : '/?change=1'}>{qualification === 'wma11' || qualification === 'wst01' ? 'Change unit' : 'Change qualification'}</Link>
             </>}
             {!base && privateRoute && <Link href="/account">My Account</Link>}
           </nav>}

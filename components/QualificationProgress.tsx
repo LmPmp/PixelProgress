@@ -7,11 +7,12 @@ export default function QualificationProgress({ qualification, areas, questions 
   areas: QuestionArea[];
   questions: ProgressQuestion[];
 }) {
-  const isIal = qualification === 'wma11';
+  const isIal = qualification === 'wma11' || qualification === 'wst01';
+  const unit = qualification === 'wst01' ? 'Statistics 1' : qualification === 'wma11' ? 'Pure Mathematics 1' : 'Mathematics A (4MA1)';
   return <ProgressDashboard
-    qualificationLabel={isIal ? 'IAL Maths · Pure Mathematics 1' : 'IGCSE Maths · Mathematics A (4MA1)'}
-    loginHref={`/login?next=${encodeURIComponent(isIal ? '/ial/progress' : '/igcse/progress')}`}
-    practiceHref={isIal ? '/ial/topics' : '/igcse/topics'}
+    qualificationLabel={`IAL Maths · ${unit}`}
+    loginHref={`/login?next=${encodeURIComponent(qualification === 'wst01' ? '/ial/s1/progress' : isIal ? '/ial/progress' : '/igcse/progress')}`}
+    practiceHref={qualification === 'wst01' ? '/ial/s1/topics' : isIal ? '/ial/topics' : '/igcse/topics'}
     areas={areas}
     questions={questions}
   />;

@@ -1,0 +1,496 @@
+{
+  "wst01-2020-october-01-q01": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 2
+  },
+  "wst01-2020-october-01-q02": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2020-october-01-q03": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2020-october-01-q04": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2020-october-01-q05": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2020-october-01-q06": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [
+      "wst01-discrete-distributions",
+      "wst01-normal-distribution"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-january-01-q01": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 2
+  },
+  "wst01-2021-january-01-q02": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2021-january-01-q03": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-january-01-q04": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [
+      "wst01-discrete-distributions"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-january-01-q05": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-january-01-q06": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-june-01-q01": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 2
+  },
+  "wst01-2021-june-01-q02": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2021-june-01-q03": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-june-01-q04": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-june-01-q05": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-june-01-q06": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [
+      "wst01-measures-location-spread"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-october-01-q01": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2021-october-01-q02": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2021-october-01-q03": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-october-01-q04": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [
+      "wst01-discrete-random-variables"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-october-01-q05": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2021-october-01-q06": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-january-01-q01": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [
+      "wst01-discrete-random-variables"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-january-01-q02": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 2
+  },
+  "wst01-2022-january-01-q03": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data",
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-january-01-q04": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [
+      "wst01-discrete-distributions"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-january-01-q05": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-january-01-q06": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-january-01-q07": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-june-01-q01": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-june-01-q02": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-june-01-q03": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data",
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-june-01-q04": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-june-01-q05": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-june-01-q06": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-october-01-q01": {
+    "primaryTopicId": "wst01-representations-data",
+    "secondaryTopicIds": [
+      "wst01-measures-location-spread"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-october-01-q02": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2022-october-01-q03": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-october-01-q04": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 2
+  },
+  "wst01-2022-october-01-q05": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-october-01-q06": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2022-october-01-q07": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-january-01-q01": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-january-01-q02": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-january-01-q03": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-january-01-q04": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-january-01-q05": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-measures-location-spread"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-january-01-q06": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-june-01-q01": {
+    "primaryTopicId": "wst01-representations-data",
+    "secondaryTopicIds": [
+      "wst01-measures-location-spread"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-june-01-q02": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-june-01-q03": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-june-01-q04": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-june-01-q05": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-june-01-q06": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-june-01-q07": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-october-01-q01": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-october-01-q02": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-representations-data"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-october-01-q03": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-october-01-q04": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2023-october-01-q05": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 4
+  },
+  "wst01-2023-october-01-q06": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q01": {
+    "primaryTopicId": "wst01-representations-data",
+    "secondaryTopicIds": [
+      "wst01-measures-location-spread",
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q02": {
+    "primaryTopicId": "wst01-measures-location-spread",
+    "secondaryTopicIds": [
+      "wst01-correlation-regression"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q03": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q04": {
+    "primaryTopicId": "wst01-correlation-regression",
+    "secondaryTopicIds": [
+      "wst01-measures-location-spread"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q05": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [
+      "wst01-probability"
+    ],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q06": {
+    "primaryTopicId": "wst01-probability",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q07": {
+    "primaryTopicId": "wst01-discrete-random-variables",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  },
+  "wst01-2024-january-01-q08": {
+    "primaryTopicId": "wst01-normal-distribution",
+    "secondaryTopicIds": [],
+    "reviewStatus": "approved",
+    "difficulty": 3
+  }
+}
