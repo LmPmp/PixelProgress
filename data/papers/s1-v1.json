@@ -16,7 +16,6 @@
     "wst01-probability": "s1-area-probability",
     "wst01-correlation-regression": "s1-area-correlation-regression",
     "wst01-discrete-random-variables": "s1-area-discrete-random-variables",
-    "wst01-discrete-distributions": "s1-area-discrete-distributions",
     "wst01-normal-distribution": "s1-area-normal-distribution"
   },
   "normalDistribution": {
@@ -576,7 +575,6 @@
       "originalNumber": 6,
       "topic": "wst01-discrete-random-variables",
       "secondaryTopics": [
-        "wst01-discrete-distributions",
         "wst01-normal-distribution"
       ],
       "sourcePaper": "october-2020",
@@ -609,7 +607,6 @@
           ],
           "parts": 7,
           "linkedTopics": [
-            "wst01-discrete-distributions",
             "wst01-normal-distribution"
           ]
         },
@@ -845,9 +842,7 @@
       "marks": 16,
       "originalNumber": 4,
       "topic": "wst01-discrete-random-variables",
-      "secondaryTopics": [
-        "wst01-discrete-distributions"
-      ],
+      "secondaryTopics": [],
       "sourcePaper": "january-2021",
       "sourceSha256": "e76ee2988439e3415e0841daa93cf569f0fda2b81cff54d1b8e017d0099ac215",
       "sourceAssets": {
@@ -877,9 +872,7 @@
             "constant"
           ],
           "parts": 5,
-          "linkedTopics": [
-            "wst01-discrete-distributions"
-          ]
+          "linkedTopics": []
         },
         "status": "heuristic-estimate"
       },
@@ -2446,9 +2439,7 @@
       "marks": 13,
       "originalNumber": 4,
       "topic": "wst01-discrete-random-variables",
-      "secondaryTopics": [
-        "wst01-discrete-distributions"
-      ],
+      "secondaryTopics": [],
       "sourcePaper": "january-2022",
       "sourceSha256": "20f02ad443f0ca9623b34725b1ca39fab84fd7c4be8eb72c2692ed22dd7e24c6",
       "sourceAssets": {
@@ -2475,9 +2466,7 @@
         "score": 2,
         "evidence": {
           "parts": 5,
-          "linkedTopics": [
-            "wst01-discrete-distributions"
-          ]
+          "linkedTopics": []
         },
         "status": "heuristic-estimate"
       },
