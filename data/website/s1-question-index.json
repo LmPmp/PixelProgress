@@ -191,7 +191,6 @@
       "id": "wst01-2020-october-01-q06",
       "primaryTopicId": "wst01-discrete-random-variables",
       "secondaryTopicIds": [
-        "wst01-discrete-distributions",
         "wst01-normal-distribution"
       ],
       "difficulty": 4,
@@ -341,9 +340,7 @@
     {
       "id": "wst01-2021-january-01-q04",
       "primaryTopicId": "wst01-discrete-random-variables",
-      "secondaryTopicIds": [
-        "wst01-discrete-distributions"
-      ],
+      "secondaryTopicIds": [],
       "difficulty": 4,
       "questionNumber": 4,
       "marks": 16,
@@ -1023,9 +1020,7 @@
     {
       "id": "wst01-2022-january-01-q04",
       "primaryTopicId": "wst01-discrete-random-variables",
-      "secondaryTopicIds": [
-        "wst01-discrete-distributions"
-      ],
+      "secondaryTopicIds": [],
       "difficulty": 4,
       "questionNumber": 4,
       "marks": 13,
